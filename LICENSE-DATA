@@ -1,0 +1,46 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Innolytics Group
+
+The project texts and original data of Math singularity radar are licensed
+under the Creative Commons Attribution 4.0 International License.
+
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:         https://creativecommons.org/licenses/by/4.0/
+
+You may share and adapt this material for any purpose, including commercially,
+provided that you give appropriate credit, link to the licence and indicate
+whether changes were made. The full legal text governs; this notice does not
+replace it.
+
+Suggested credit:
+
+    Math singularity radar, Innolytics Group,
+    https://math.innolyticsgroup.com, CC BY 4.0
+
+Scope
+-----
+
+This licence covers the project texts and original data in:
+
+    data/cards/
+    data/notable.json
+    data/releases.json
+    data/openai_families.json
+    data/anthropic_statements.json
+    data/overviews.json
+    docs/data.json (generated from the files above and from data/source/)
+
+Not covered
+-----------
+
+Third-party data in data/source/ remains subject to its upstream licences and
+terms (Apache License 2.0, CC BY 4.0, or the terms of the original source).
+The same applies to the parts of docs/data.json that are taken from
+data/source/, and to any names, titles and quotations from other works. The
+sources are listed in README.md under "Sources" and "Third-party data".
+
+The code is licensed separately under the MIT License. See LICENSE.
+
+The material is provided as is, without warranties of any kind, as set out in
+section 5 of the licence.

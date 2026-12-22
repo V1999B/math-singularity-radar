@@ -3,6 +3,8 @@
 An open dashboard of long-standing problems in mathematics and computer science for which solutions were announced
 in 2026, mostly by AI systems. It records what was shown, how the result was verified, its significance, and what remains open.
 
+Live at <https://math.innolyticsgroup.com>, published by [Innolytics Group](https://innolyticsgroup.com).
+
 - **Radar.** Millennium Prize Problems at the centre, the 100 most-studied problems around them, other named problems outside.
 - **Releases.** Every notable release by OpenAI, Anthropic, Google and other groups since October 2025, and the OpenAI and Anthropic collections result by result.
 - **Library.** One record per problem, with links to the announcement, paper, code and formal proof.
@@ -62,3 +64,8 @@ original sources; these entries have `"from": "vibemathed"` in `data/notable.jso
 - Entries marked `"from": "vibemathed"` were located through [VibeMathed](https://vibemathed.com), CC BY 4.0. Their descriptions were written for this project.
 
 If you are the author of any of this data and would like something changed or removed, please open an issue.
+
+## Licence
+
+Code is under the [MIT License](LICENSE). Project texts and data are under [CC BY 4.0](LICENSE-DATA).
+Third-party data in `data/source/` keeps its upstream licences, as listed above.
