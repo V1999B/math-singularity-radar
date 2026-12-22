@@ -1,0 +1,36 @@
+{
+  "id": "simple-stochastic-games-in-p",
+  "name": "Simple stochastic games in P",
+  "field": "CS",
+  "posed": 1992,
+  "posed_by": "Anne Condon",
+  "plain": "Two players push a token around a board; some squares belong to one player, some to the other, and some move it by coin flip. Can a computer always work out quickly who is favoured, and by how much?",
+  "why": "Such games model decisions against an opponent under chance, and are used in checking that software behaves correctly. The question was a rare natural problem that looked easy but had no fast algorithm.",
+  "impact": "indirect",
+  "status": "expert",
+  "outcome": "proved",
+  "result": "The games section of OpenAI's linear programming paper gives an exact polynomial-time algorithm for turn-based mean-payoff games with chance moves. Simple stochastic games are a special case, as are parity games. So the usual question is answered yes.",
+  "caveat": "The games part is not in OpenAI's Lean files. John Fearnley's human-written account re-derives the key step, but uses four AI-written lemmas and is not refereed. The method is far from practical.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unreleased internal model",
+      "by": "AI",
+      "date": "2026-11-24",
+      "scope": "full",
+      "what": "Polynomial-time algorithm for stochastic turn-based games, as part of the strongly polynomial linear programming paper.",
+      "links": {
+        "announcement": null,
+        "paper": "https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/games.tex",
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://arxiv.org/abs/2612.02217",
+    "https://arxiv.org/abs/2612.15390",
+    "https://github.com/openai/math/blob/main/lean/docs/380.md"
+  ],
+  "checked": "2026-12-22"
+}

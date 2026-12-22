@@ -1,0 +1,36 @@
+{
+  "id": "unique-games-conjecture",
+  "name": "Unique games conjecture",
+  "field": "CS",
+  "posed": 2002,
+  "posed_by": "Subhash Khot",
+  "plain": "You must colour the points of a network so that rules on its links are obeyed; each rule fixes one end's colour from the other's. Even if 99% of rules can be satisfied, is it hopelessly hard to satisfy just 1%?",
+  "why": "It pins down how close fast algorithms can get to the best answer for a large family of optimisation problems, such as splitting a network in two or choosing a smallest covering set of points. It says when to stop looking for better approximations.",
+  "impact": "indirect",
+  "status": "lean",
+  "outcome": "proved",
+  "result": "For every fixed error level, ordinary 3SAT reduces in polynomial time to nearly satisfiable versus almost unsatisfiable unique games. That is the usual full statement. Hardness is NP-hardness, so it means no fast algorithm only if P differs from NP.",
+  "caveat": "OpenAI's Lean statement covers the whole conjecture, but we found no published independent replay of this file and no expert who says they checked the argument. Specialist Dana Moshkovitz found the paper very hard to read.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unreleased internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "full",
+      "what": "Proof that unique games are NP-hard to approximate for all errors, with companion hardness results for Max-Cut and Vertex Cover.",
+      "links": {
+        "announcement": null,
+        "paper": "https://github.com/openai/math/blob/main/preprints/The-Unique-Games-Theorem-September-23-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/102.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/UniqueGamesTheorem.lean#L231"
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Unique_games_conjecture",
+    "https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/",
+    "https://www.implicator.ai/openai-372-math-results-mathematicians-race-to-read/"
+  ],
+  "checked": "2026-12-22"
+}

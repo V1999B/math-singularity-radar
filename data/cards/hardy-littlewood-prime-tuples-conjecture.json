@@ -1,0 +1,19 @@
+{
+  "id": "hardy-littlewood-prime-tuples-conjecture",
+  "name": "Hardy-Littlewood prime tuples conjecture",
+  "field": "NT",
+  "posed": 1923,
+  "posed_by": "G. H. Hardy and J. E. Littlewood",
+  "plain": "Primes sometimes come in patterns, such as pairs two apart (11 and 13). The conjecture says every pattern not ruled out by simple divisibility occurs infinitely often, and gives a formula for how often.",
+  "why": "It contains the twin prime conjecture and predicts prime patterns with high numerical accuracy. Some algorithms that search for primes rely on such predictions as rules of thumb. No other known practical use.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": null,
+  "claims": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/First_Hardy%E2%80%93Littlewood_conjecture"
+  ],
+  "checked": "2026-12-22"
+}

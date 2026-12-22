@@ -1,0 +1,48 @@
+{
+  "id": "waring-s-problem",
+  "name": "Waring's problem",
+  "field": "NT",
+  "posed": 1770,
+  "posed_by": "Edward Waring",
+  "plain": "Every whole number is a sum of four squares. For cubes, fourth powers and so on, how many are needed? This version asks for the smallest number that works for all sufficiently large whole numbers.",
+  "why": "It helped create the circle method, one of the main tools for counting solutions of equations in whole numbers. The exact answer is known only for squares and fourth powers. No known practical use.",
+  "impact": "theory",
+  "status": "partial",
+  "outcome": null,
+  "result": "In November 2026 Chow and Dietmann showed the number needed grows in proportion to the power k (at most 1922k+1), removing a logarithmic factor in the bounds since 1934. Davidson then posted 6.873k. The exact values, which the problem asks for, remain unknown.",
+  "caveat": "These are recent, unrefereed preprints. Chow and Dietmann state that the work was carried out by GPT-6.2 Astra and rewritten by them.",
+  "claims": [
+    {
+      "who": "Sam Chow and Rainer Dietmann",
+      "model": "GPT-6.2 Astra",
+      "by": "human+AI",
+      "date": "2026-11-22",
+      "scope": "partial",
+      "what": "First bound proportional to k for the number of k-th powers needed.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2611.29821",
+        "code": null,
+        "lean": null
+      }
+    },
+    {
+      "who": "Morley Davidson",
+      "model": "GPT-6",
+      "by": "human+AI",
+      "date": "2026-11-27",
+      "scope": "partial",
+      "what": "Improves the constant to 6.873 and gives new bounds for eighth and ninth powers.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2611.38306",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Waring's_problem"
+  ],
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "hodge-conjecture",
+  "name": "Hodge conjecture",
+  "field": "AG",
+  "posed": 1950,
+  "posed_by": "W. V. D. Hodge",
+  "plain": "Shapes defined by polynomial equations can be probed with calculus, which detects certain hidden features. The conjecture says that features of one special kind always come from smaller shapes that are themselves defined by polynomial equations.",
+  "why": "It would link two very different ways of describing a shape: by continuous measurement and by equations. It guides much of modern algebraic geometry. There is no known practical use.",
+  "impact": "theory",
+  "status": "partial",
+  "outcome": null,
+  "result": "Clay asks for every smooth projective complex variety. OpenAI claims only CM abelian varieties: higher-dimensional relatives of elliptic curves with exceptionally many symmetries, in every dimension. A Lean proof of that special case is posted. Nothing is claimed for general abelian varieties or for varieties in general, so the problem is open.",
+  "caveat": "No independent check of this special case was found. In October OpenAI withdrew three related manuscripts after a sign error, whose source Yankı Lekili and Nick Sheridan have explained. The CM paper was not among them.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "partial",
+      "what": "Every rational Hodge class on a complex CM abelian variety is algebraic; Lean formalization added on 26 October.",
+      "links": {
+        "announcement": null,
+        "paper": "https://github.com/openai/math/blob/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf",
+        "code": "https://github.com/openai/math",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/HodgeConjectureCMAbelianVarieties/Challenge.lean"
+      }
+    }
+  ],
+  "sources": [
+    "https://www.claymath.org/millennium/hodge-conjecture/",
+    "https://github.com/openai/math/blob/main/lean/docs/032.md",
+    "https://github.com/openai/math/blob/main/history.md",
+    "https://fourweekmba.com/ai-openais-ai-hodge-proof-is-still-unverified-ft-reports/",
+    "https://arxiv.org/abs/2610.30976"
+  ],
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "de-giorgi-conjecture",
+  "name": "De Giorgi conjecture",
+  "field": "PDE",
+  "posed": 1978,
+  "posed_by": "Ennio De Giorgi",
+  "plain": "An equation describes how a material passes between two states, such as liquid and solid. If the state only ever increases in one direction, must the boundary between the states be perfectly flat, in spaces of up to eight dimensions?",
+  "why": "It links models of phase change to soap-film geometry, where flatness also breaks down only in high dimensions. The equation is used in materials modelling, but this question is about pure theory.",
+  "impact": "theory",
+  "status": "claimed",
+  "outcome": "proved",
+  "result": "A written proof in dimension eight, which also covers dimensions four to seven, for the standard form of the equation. Dimensions two and three were known, and curved examples exist from nine up. It also classifies all stable solutions in seven dimensions, a stronger statement.",
+  "caveat": "No Lean proof, and we found no independent check. In September two teams of mathematicians, both acknowledging AI tools, separately posted proofs of dimension four only.",
+  "claims": [
+    {
+      "who": "Yong Liu, Tianci Luo, Kelei Wang, Juncheng Wei, Yong Wei and Ke Wu",
+      "model": "unspecified AI tools",
+      "by": "human+AI",
+      "date": "2026-09-18",
+      "scope": "partial",
+      "what": "Bounded stable solutions in three dimensions are one-dimensional, so the conjecture holds in dimension four.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2609.21680",
+        "code": null,
+        "lean": null
+      }
+    },
+    {
+      "who": "Hardy Chan, Xavier Fernández-Real, Alessio Figalli, Enric Florit-Simon and Joaquim Serra",
+      "model": "ChatGPT 6 Pro (one estimate)",
+      "by": "human+AI",
+      "date": "2026-09-24",
+      "scope": "partial",
+      "what": "Independent proof of the three-dimensional stable classification and the dimension-four conjecture.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2609.30194",
+        "code": null,
+        "lean": null
+      }
+    },
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "full",
+      "what": "Proof of the conjecture in dimension eight, the highest dimension where it can hold.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/README.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/De-Giorgis-conjecture-in-dimension-eight-September-26-2026/article.pdf",
+        "code": "https://github.com/openai/math/blob/main/CONTENTS.md",
+        "lean": null
+      }
+    }
+  ],
+  "sources": [],
+  "checked": "2026-12-22"
+}

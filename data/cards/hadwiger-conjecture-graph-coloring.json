@@ -1,0 +1,38 @@
+{
+  "id": "hadwiger-conjecture-graph-coloring",
+  "name": "Hadwiger conjecture (graph coloring)",
+  "field": "COMB",
+  "posed": 1943,
+  "posed_by": "Hugo Hadwiger",
+  "plain": "Colour the dots of a network so that linked dots differ. If many colours are unavoidable, must the network contain, after merging linked dots and deleting others, that many dots all linked to one another? Hadwiger said yes.",
+  "why": "It would have been a broad generalisation of the four-colour theorem for maps, explaining why some networks need many colours. It was among the best-known open questions in graph theory. No known practical use.",
+  "impact": "theory",
+  "status": "lean",
+  "outcome": "disproved",
+  "result": "Arbitrarily large networks violate the conjecture, even though no three of their dots are mutually unlinked. The full ordinary statement is refuted in Lean. The paper's stronger version, for fractional colourings, is not part of that check. The smallest cases, up to t = 6, remain true theorems, and a weaker linear bound has been proved.",
+  "caveat": "Carlos Toledo re-ran the Lean check independently, which confirms the formal proof but not a human understanding of it. We found no published review of the argument by a named graph theorist.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "full",
+      "what": "Constructs arbitrarily large counterexample graphs with independence number at most two; the refutation is checked in Lean.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/README.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/A-counterexample-to-Hadwigers-conjecture-September-23-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/157.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/HadwigerCounterexample.lean"
+      }
+    }
+  ],
+  "sources": [
+    "https://mathworld.wolfram.com/HadwigerConjecture.html",
+    "https://github.com/carlostoledo1891/cert-machine/blob/9814e4c06281e34a113ce853d7d99ccce160b750/certs/openai-math-kernel.json",
+    "https://arxiv.org/abs/2610.05291",
+    "https://arxiv.org/abs/2612.07294",
+    "https://en.wikipedia.org/wiki/Hadwiger_conjecture_(graph_theory)"
+  ],
+  "checked": "2026-12-22"
+}

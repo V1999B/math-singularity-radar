@@ -1,0 +1,14 @@
+{
+ "source": "https://lefttosolve.com/",
+ "as_of": "2026-12-22",
+ "catalogue": 62782,
+ "accepted_proofs": 74083,
+ "by_outcome": {
+  "step": 32402,
+  "pending": 23685,
+  "known": 9183,
+  "misstated": 4810,
+  "open": 3921,
+  "warmup": 82
+ }
+}

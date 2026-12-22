@@ -1,0 +1,37 @@
+{
+  "id": "hadwiger-nelson-problem",
+  "name": "Hadwiger-Nelson problem",
+  "field": "COMB",
+  "posed": 1950,
+  "posed_by": "Edward Nelson",
+  "plain": "Colour every point of an infinite flat sheet so that no two points exactly one unit apart share a colour. What is the smallest number of colours that works?",
+  "why": "It is easy to state and has resisted attack since 1950. It drives work on networks and computer-assisted search. No practical use is known.",
+  "impact": "theory",
+  "status": "partial",
+  "outcome": null,
+  "result": "OpenAI claims that five colours are never enough, for completely arbitrary colourings. As seven colours were long known to work, the answer would be six or seven. Which of the two is still unknown.",
+  "caveat": "OpenAI’s Lean proof covers the exact statement “five do not suffice”. We found no independent re-run and no named expert check.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "partial",
+      "what": "Proves that every five-colouring of the plane has two points of the same colour at distance one.",
+      "links": {
+        "announcement": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+        "paper": "https://github.com/openai/math/blob/main/preprints/The-Euclidean-plane-is-not-five-colorable-September-23-2026/paper.pdf",
+        "code": null,
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/EuclideanFiveColor.lean"
+      }
+    }
+  ],
+  "sources": [
+    "https://github.com/openai/math/blob/main/lean/docs/158.md",
+    "https://github.com/openai/math/blob/main/CONTENTS.md",
+    "https://en.wikipedia.org/wiki/Hadwiger%E2%80%93Nelson_problem",
+    "https://arxiv.org/abs/1804.02385"
+  ],
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "lang-conjectures",
+  "name": "Bombieri–Lang conjecture",
+  "field": "AG",
+  "posed": 1974,
+  "posed_by": "Enrico Bombieri and Serge Lang",
+  "plain": "Some equations have fraction solutions scattered all over the shape they describe. The conjecture says that for sufficiently complicated shapes, in any number of dimensions, all such solutions are squeezed onto a smaller sub-shape.",
+  "why": "It would extend a 1983 theorem of Faltings about curves to higher dimensions, where almost nothing general was known. It matters within number theory; there is no known practical use.",
+  "impact": "theory",
+  "status": "lean",
+  "outcome": "proved",
+  "result": "Both releases prove the strong form: outside one fixed smaller sub-shape there are only finitely many solutions, over any finitely generated number system of characteristic zero. This implies the usual statement. The result comes out of proofs of the broader Vojta conjecture.",
+  "caveat": "The checks cover the formal statements; whether those match the textbook definitions was not settled by them. We found no specialist who says they have followed the argument.",
+  "claims": [
+    {
+      "who": "Levent Alpöge (Anthropic) and an unnamed colleague",
+      "model": "Claude",
+      "by": "human+AI",
+      "date": "2026-12-07",
+      "scope": "full",
+      "what": "Announced with formal statements on 7 December; Lean proofs followed on 12 December.",
+      "links": {
+        "announcement": "https://x.com/__alpoge__/status/2130080183470411888",
+        "paper": null,
+        "code": "https://github.com/AndrewVSutherland/alpoge-anon-claude",
+        "lean": "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/main/statements/BombieriLangConjecture.lean"
+      }
+    },
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-12-12",
+      "scope": "full",
+      "what": "Deduces strong Bombieri–Lang from an effective form of Vojta’s conjecture, with a paper and Lean proof.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/history.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf",
+        "code": null,
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/TruncatedVojta.lean#L406"
+      }
+    }
+  ],
+  "sources": [
+    "https://github.com/openai/math/blob/main/lean/docs/383.md",
+    "https://math.mit.edu/~drew/vojta/",
+    "https://math.mit.edu/~drew/alpoge-anon-claude/",
+    "https://github.com/lsernau/abc-lean",
+    "https://golem.ph/category/2026/12/vojtas_conjecture.html",
+    "https://en.wikipedia.org/wiki/Bombieri%E2%80%93Lang_conjecture"
+  ],
+  "checked": "2026-12-22"
+}

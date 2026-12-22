@@ -1,0 +1,19 @@
+{
+  "id": "gauss-circle-problem",
+  "name": "Gauss circle problem",
+  "field": "NT",
+  "posed": 1834,
+  "posed_by": "Carl Friedrich Gauss",
+  "plain": "Draw a circle on squared paper, centred on a grid corner. The number of grid corners inside is close to the circle's area. How large can the error be as the circle grows?",
+  "why": "It is a basic test of how well smooth shapes can be compared with grids of points, and drove the development of methods for estimating wave-like sums. No known practical use.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": null,
+  "claims": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gauss_circle_problem"
+  ],
+  "checked": "2026-12-22"
+}

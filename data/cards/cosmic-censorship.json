@@ -1,0 +1,36 @@
+{
+  "id": "cosmic-censorship",
+  "name": "Cosmic censorship",
+  "field": "MP",
+  "posed": 1969,
+  "posed_by": "Roger Penrose",
+  "plain": "Einstein’s equations allow points where gravity becomes infinite. Does nature always hide them inside black holes, and does the present always determine the future, except in infinitely fine-tuned situations?",
+  "why": "If it fails, general relativity could stop making predictions in places we could see. It matters for basic physics; there is no practical use.",
+  "impact": "theory",
+  "status": "partial",
+  "outcome": null,
+  "result": "OpenAI claims a local result for the “strong” form: for typical small disturbances of a rotating black hole, spacetime cannot be continued past its predictable region with even modest smoothness. It covers only data near such black holes. The “weak” form, about hiding singularities, is not addressed.",
+  "caveat": "Written manuscripts only, with no formal proof or independent check that we found. The strictest version of strong censorship was already undermined by Dafermos and Luk’s earlier work.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "partial",
+      "what": "Claims generic inextendibility for vacuum data near rotating two-ended Kerr black holes, with no symmetry assumed.",
+      "links": {
+        "announcement": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+        "paper": "https://github.com/openai/math/blob/main/preprints/Generic-Future-Inextendibility-with-Square-Integrable-Connection-Near-a-Fixed-Kerr-Spacetime-September-23-2026/paper.pdf",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://github.com/openai/math/blob/main/CONTENTS.md",
+    "https://arxiv.org/abs/1710.01722",
+    "https://en.wikipedia.org/wiki/Cosmic_censorship_hypothesis"
+  ],
+  "checked": "2026-12-22"
+}

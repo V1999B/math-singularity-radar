@@ -1,0 +1,46 @@
+{
+  "id": "alperin-weight-conjecture",
+  "name": "Alperin weight conjecture",
+  "field": "GT",
+  "posed": 1986,
+  "posed_by": "Jonathan Alperin",
+  "plain": "A finite group describes a system of symmetries. The conjecture says that one basic count of the building blocks of its representations, in arithmetic modulo a prime, can be read off from certain smaller symmetry groups inside it.",
+  "why": "It is one of the central \"local controls global\" predictions about finite symmetry: big, complicated groups governed by small pieces. Mathematicians spent decades checking it family by family. No known practical use.",
+  "impact": "theory",
+  "status": "lean",
+  "outcome": "proved",
+  "result": "The numerical conjecture for every finite group and prime, in the finer block-by-block form, which implies the original count. OpenAI gave a written proof in October; Jerome Queck's project turned the argument into a full Lean proof in December. It gives equal counts, not a natural matching, and does not establish the stronger \"inductive\" condition.",
+  "caveat": "The Lean project itself says independent human review of the full proof remains open. We found no published assessment by specialists in the field.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "full",
+      "what": "Written proof of the numerical blockwise conjecture; no Lean proof in OpenAI's own repository.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/README.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/The-Blockwise-Alperin-Weight-Conjecture-September-23-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/CONTENTS.md",
+        "lean": null
+      }
+    },
+    {
+      "who": "Jerome Queck, with OpenAI models in Codex",
+      "model": "OpenAI models in Codex",
+      "by": "human+AI",
+      "date": "2026-12-14",
+      "scope": "full",
+      "what": "Lean proof of the blockwise conjecture following OpenAI's strategy, with a cross-check against OpenAI's own definitions.",
+      "links": {
+        "announcement": "https://jerome-queck.github.io/alperins-weight-conjecture/",
+        "paper": "https://github.com/jerome-queck/alperins-weight-conjecture/blob/main/alperins-weight-conjecture.pdf",
+        "code": "https://github.com/jerome-queck/alperins-weight-conjecture",
+        "lean": "https://github.com/jerome-queck/alperins-weight-conjecture/blob/main/lean/Block/Theorem.lean"
+      }
+    }
+  ],
+  "sources": [],
+  "checked": "2026-12-22"
+}

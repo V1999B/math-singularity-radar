@@ -1,0 +1,19 @@
+{
+  "id": "lehmer-conjecture",
+  "name": "Lehmer conjecture",
+  "field": "NT",
+  "posed": 1933,
+  "posed_by": "Derrick Henry Lehmer",
+  "plain": "Each polynomial with whole-number coefficients has a size computed from its solutions, never below 1. Is there a gap just above 1 that no polynomial can fall into? The smallest known value above 1 is about 1.176.",
+  "why": "The same measure appears in geometry, knot theory and the study of chaotic systems, where a gap would mean complexity cannot be arbitrarily small. No known practical use.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": null,
+  "claims": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lehmer's_conjecture"
+  ],
+  "checked": "2026-12-22"
+}

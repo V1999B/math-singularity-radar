@@ -1,0 +1,74 @@
+{
+  "id": "navier-stokes-regularity",
+  "name": "Navier–Stokes regularity",
+  "field": "PDE",
+  "posed": 1934,
+  "posed_by": "Jean Leray; Clay version by Charles Fefferman, 2000",
+  "plain": "The Navier–Stokes equations describe how water and air move. The question is whether a flow that starts out smooth always stays smooth, or whether the equations can drive the speed to infinity in a finite time.",
+  "why": "The equations are used for aircraft, weather and blood flow. A blow-up would mean that they stop describing a real fluid in extreme cases. It would not make everyday simulations wrong.",
+  "impact": "indirect",
+  "status": "expert",
+  "outcome": "resolved",
+  "result": "Clay accepts any one of four statements. OpenAI proved (C) and (D), breakdown under a smooth outside force, in space and on a torus, with a full Lean proof. Zhen Lei and Xiao Ren published their own proof of (C). Smoothness without a force, (A) and (B), is not refuted by this; Alpöge and Buckmaster claim that separately.",
+  "caveat": "Nothing is refereed. The expert proof concerns the forced case only. The unforced proof relies on a numerical certificate not found in public. A preprint shows that OpenAI's Lean and written proofs differ, without disputing the theorem.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-09-08",
+      "scope": "full",
+      "what": "Finite-time blow-up from rest under a smooth, compactly supported force, giving Clay’s alternatives (C) and (D).",
+      "links": {
+        "announcement": "https://openai.com/index/navier-stokes-solution/",
+        "paper": "https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf",
+        "code": "https://github.com/openai/NavierStokesAndEuler",
+        "lean": "https://github.com/openai/NavierStokesAndEuler/blob/main/ComparatorChallenges/NavierStokes.lean"
+      }
+    },
+    {
+      "who": "Levent Alpöge (Anthropic) and Tristan Buckmaster (NYU)",
+      "model": null,
+      "by": "human+AI",
+      "date": "2026-11-20",
+      "scope": "full",
+      "what": "Blow-up with no outside force, which would refute (A) and (B) as well; it depends on a computed certificate that the authors say will be released.",
+      "links": {
+        "announcement": null,
+        "paper": "https://github.com/tristanbuckmaster/navier-stokes/blob/main/paper/finite-time-blow-up-navier-stokes.pdf",
+        "code": "https://github.com/tristanbuckmaster/navier-stokes",
+        "lean": "https://github.com/tristanbuckmaster/navier-stokes/blob/main/lean/README.md"
+      }
+    },
+    {
+      "who": "Zhen Lei and Xiao Ren",
+      "model": null,
+      "by": "human+AI",
+      "date": "2026-11-30",
+      "scope": "full",
+      "what": "Self-contained simplified proof of blow-up from rest in three-dimensional space under a smooth, compactly supported force, Clay's alternative (C).",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2611.41379",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf",
+    "https://www.claymath.org/millennium/navier-stokes-equation/",
+    "https://www.claymath.org/news/navier-stokes-announcement/",
+    "https://www.claymath.org/news/millennium-prize-problems-update/",
+    "https://arxiv.org/abs/2610.08144",
+    "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/",
+    "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little",
+    "https://cims.nyu.edu/~tristanb/statement.pdf",
+    "https://arxiv.org/abs/2609.35406",
+    "https://arxiv.org/abs/2611.06869",
+    "https://arxiv.org/abs/2612.23519",
+    "https://serfatysylvia.github.io/AI-proofs-commentary/vicol-navier-stokes.html",
+    "https://serfatysylvia.github.io/AI-proofs-commentary/novack-navier-stokes.html"
+  ],
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "dirichlet-divisor-problem",
+  "name": "Dirichlet divisor problem",
+  "field": "NT",
+  "posed": 1849,
+  "posed_by": "Peter Gustav Lejeune Dirichlet",
+  "plain": "Count how many divisors each number up to x has and add them up. A simple formula comes very close to the total. How small is the leftover error, at worst, as x grows?",
+  "why": "It is the same type of question as counting grid points inside a circle, and a standard test for tools that measure cancellation in sums. No known practical use.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": "Progress is numerical: late-2026 preprints claim to lower the error exponent from about 0.3145 to about 0.311. The conjectured value is 0.25. The Riemann hypothesis is not known to settle it.",
+  "claims": [],
+  "sources": [
+    "https://arxiv.org/abs/2612.02554",
+    "https://arxiv.org/abs/2611.41762",
+    "https://arxiv.org/abs/2506.21823",
+    "https://en.wikipedia.org/wiki/Divisor_summatory_function"
+  ],
+  "checked": "2026-12-22"
+}

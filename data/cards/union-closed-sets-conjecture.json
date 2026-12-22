@@ -1,0 +1,19 @@
+{
+  "id": "union-closed-sets-conjecture",
+  "name": "Union-closed sets conjecture",
+  "field": "COMB",
+  "posed": 1979,
+  "posed_by": "Péter Frankl",
+  "plain": "Take a collection of sets where combining any two gives another set in the collection. Must some single item belong to at least half of the sets?",
+  "why": "It is easy to state and has been difficult to prove. In 2022 Justin Gilmer showed some item is always in at least 1% of the sets, later raised to about 38%. No known practical use.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": null,
+  "claims": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Union-closed_sets_conjecture"
+  ],
+  "checked": "2026-12-22"
+}

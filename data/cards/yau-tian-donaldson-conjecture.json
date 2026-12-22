@@ -1,0 +1,50 @@
+{
+  "id": "yau-tian-donaldson-conjecture",
+  "name": "Yau-Tian-Donaldson conjecture",
+  "field": "GEO",
+  "posed": 1997,
+  "posed_by": "Shing-Tung Yau, Gang Tian and Simon Donaldson",
+  "plain": "Can a curved space described by polynomial equations be given a perfectly balanced shape, with the same average curvature everywhere? The conjecture says a purely algebraic test, called stability, tells you exactly when.",
+  "why": "It would turn a hard question about solving differential equations into algebra. Related stability ideas are used to organise families of geometric shapes. There is no known practical use.",
+  "impact": "theory",
+  "status": "expert",
+  "outcome": "resolved",
+  "result": "Trusiani proves the version using a stronger, “uniform” stability test: it holds exactly when a balanced metric exists. Liu claims the original version, using plain K-polystability, is false, with a five-dimensional counterexample. The special case of Fano manifolds was already settled in the 2010s.",
+  "caveat": "Trusiani’s third version repaired a gap; Boucksom contributed an appendix proving the main results. Liu’s AI-assisted counterexample has no independent check that we found.",
+  "claims": [
+    {
+      "who": "Antonio Trusiani; appendix by Sébastien Boucksom",
+      "model": null,
+      "by": "human",
+      "date": "2026-05-28",
+      "scope": "variant",
+      "what": "Proves that constant scalar curvature metrics exist exactly when the uniform stability condition holds.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2605.30063",
+        "code": null,
+        "lean": null
+      }
+    },
+    {
+      "who": "Jihao Liu; AI-use appendix with Bin Dong and Guoxiong Gao",
+      "model": "GPT-5.6-sol, Fable 5 and the Danus system",
+      "by": "human+AI",
+      "date": "2026-08-19",
+      "scope": "full",
+      "what": "Claims a smooth fivefold that is K-polystable but has no constant scalar curvature metric.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2608.19301",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/K-stability",
+    "https://arxiv.org/abs/2602.10800",
+    "https://arxiv.org/abs/2509.15016"
+  ],
+  "checked": "2026-12-22"
+}

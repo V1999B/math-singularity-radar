@@ -1,0 +1,63 @@
+{
+  "id": "cohen-lenstra-heuristics",
+  "name": "Cohen-Lenstra heuristics",
+  "field": "NT",
+  "posed": 1984,
+  "posed_by": "Henri Cohen and Hendrik Lenstra",
+  "plain": "In many extended number systems, unique factorisation into primes breaks down. A finite object called the class group measures how badly. These conjectures predict how often each possible class group appears.",
+  "why": "They explain regular patterns in computed tables. Some cryptographic proposals built on class groups use these predictions when choosing secure sizes.",
+  "impact": "indirect",
+  "status": "partial",
+  "outcome": null,
+  "result": "For quadratic fields, the average size of the 5-torsion part of the class group is claimed to be 2 (imaginary) and 6/5 (real), and the second moment of the 3-torsion part 6 (imaginary) and 22/9 (real). All values agree with the prediction.",
+  "caveat": "These results concern the primes 3 and 5 in quadratic fields. The Lean proof for the prime 3 covers imaginary quadratic fields only. Alexander Smith’s earlier theorems settle the matching prediction for the prime 2. The general prediction remains open.",
+  "claims": [
+    {
+      "who": "Google DeepMind and Google Research, with Carlo Pagano",
+      "model": "Cogentic and Aletheia 2 with Gemini 4",
+      "by": "human+AI",
+      "date": "2026-12-02",
+      "scope": "partial",
+      "what": "Average size of the 5-torsion, and a bound for the second moment of the 3-torsion, in class groups of quadratic fields.",
+      "links": {
+        "announcement": null,
+        "paper": "https://github.com/google-deepmind/superhuman/blob/main/cohen_lenstra/average_5_torsion.pdf",
+        "code": "https://github.com/google-deepmind/superhuman/tree/main/cohen_lenstra",
+        "lean": null
+      }
+    },
+    {
+      "who": "Manjul Bhargava",
+      "model": "Claude Fable and ChatGPT",
+      "by": "human+AI",
+      "date": "2026-12-16",
+      "scope": "partial",
+      "what": "The second moment of the 3-torsion equals the predicted value: 22/9 for real and 6 for imaginary quadratic fields.",
+      "links": {
+        "announcement": null,
+        "paper": "https://hexagonmath.org/2612.02815",
+        "code": null,
+        "lean": null
+      }
+    },
+    {
+      "who": "Manjul Bhargava and Fatemehzahra Janbazi",
+      "model": "Claude Fable and ChatGPT",
+      "by": "human+AI",
+      "date": "2026-12-16",
+      "scope": "partial",
+      "what": "The average size of the 5-torsion in class groups of real quadratic fields is 6/5.",
+      "links": {
+        "announcement": null,
+        "paper": "https://hexagonmath.org/2612.02827",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://arxiv.org/abs/2606.06024",
+    "https://github.com/google-deepmind/superhuman/tree/main/cohen_lenstra"
+  ],
+  "checked": "2026-12-22"
+}

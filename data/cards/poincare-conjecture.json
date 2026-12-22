@@ -1,0 +1,36 @@
+{
+  "id": "poincare-conjecture",
+  "name": "Poincaré conjecture",
+  "field": "GT",
+  "posed": 1904,
+  "posed_by": "Henri Poincaré",
+  "plain": "On a ball’s surface, any loop of string can be shrunk to a point; on a doughnut’s, some cannot. The conjecture says that a finite three-dimensional space without edges in which every loop shrinks must be a three-dimensional sphere.",
+  "why": "It is a basic test of whether we can recognise the simplest three-dimensional space. The proof also led to a classification of all such spaces. It has no known practical use.",
+  "impact": "theory",
+  "status": "accepted",
+  "outcome": "proved",
+  "result": "The full conjecture, exactly as Clay states it. Perelman also proved Thurston’s wider geometrization conjecture, using Richard Hamilton’s Ricci flow. Clay awarded the prize in 2010 and he declined it. This is the only Millennium Problem that Clay lists as solved.",
+  "caveat": null,
+  "claims": [
+    {
+      "who": "Grigori Perelman",
+      "model": null,
+      "by": "human",
+      "date": "2002-11-11",
+      "scope": "full",
+      "what": "Three preprints, posted in 2002 and 2003, that prove the Poincaré conjecture and geometrization using Ricci flow with surgery.",
+      "links": {
+        "announcement": "https://www.claymath.org/millennium/poincare-conjecture/",
+        "paper": "https://arxiv.org/abs/math/0211159",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://www.claymath.org/millennium/poincare-conjecture/",
+    "https://arxiv.org/abs/math/0303109",
+    "https://arxiv.org/abs/math/0307245"
+  ],
+  "checked": "2026-12-22"
+}

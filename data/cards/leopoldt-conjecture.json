@@ -1,0 +1,36 @@
+{
+  "id": "leopoldt-conjecture",
+  "name": "Leopoldt conjecture",
+  "field": "NT",
+  "posed": 1962,
+  "posed_by": "Heinrich-Wolfgang Leopoldt",
+  "plain": "In number systems that extend the fractions, certain special numbers called units come in a fixed number of independent families. The conjecture says they stay just as independent when measured with a prime-based (p-adic) yardstick instead of ordinary size.",
+  "why": "It controls how many independent ways a number field can be extended in p-adic towers, a basic input to Iwasawa theory and many results conditional on it. No known practical use.",
+  "impact": "theory",
+  "status": "lean",
+  "outcome": "proved",
+  "result": "Claimed for every number field and every prime, with the Gross–Kuz'min conjecture, as a consequence of a new p-adic transcendence theorem. The Lean statement is the standard rank formula for p-adic logarithms of fundamental units; outside checks found the Lean proof accepted.",
+  "caveat": "The written argument rests on OpenAI's new 'arithmetic tensor geometry' papers, all posted the same week and unreviewed. The Lean statement is OpenAI's own wording; no independent formal statement was compared.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-12-12",
+      "scope": "full",
+      "what": "Leopoldt's rank formula and the Gross–Kuz'min formula for all number fields and primes, with Lean proofs.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/history.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/382.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/PadicLogarithms.lean"
+      }
+    }
+  ],
+  "sources": [
+    "https://math.mit.edu/~drew/leopoldt/",
+    "https://en.wikipedia.org/wiki/Leopoldt's_conjecture",
+    "https://mathworld.wolfram.com/LeopoldtsConjecture.html"
+  ],
+  "checked": "2026-12-22"
+}

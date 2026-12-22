@@ -1,0 +1,17 @@
+{
+  "id": "broue-conjecture",
+  "name": "Broué conjecture",
+  "field": "GT",
+  "posed": 1988,
+  "posed_by": "Michel Broué",
+  "plain": "Finite collections of symmetries can be studied one prime number at a time. When one key piece is commutative, does the large system share its structure with a much smaller, simpler one inside it?",
+  "why": "It would give a structural reason for many numerical coincidences seen in tables of finite symmetry groups. It has been checked in many families but not in general. No known practical use.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": null,
+  "claims": [],
+  "sources": [],
+  "checked": "2026-12-22"
+}

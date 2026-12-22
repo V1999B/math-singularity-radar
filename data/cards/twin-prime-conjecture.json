@@ -1,0 +1,21 @@
+{
+  "id": "twin-prime-conjecture",
+  "name": "Twin prime conjecture",
+  "field": "NT",
+  "posed": 1849,
+  "posed_by": "Alphonse de Polignac",
+  "plain": "Pairs of primes that differ by two, such as 11 and 13 or 29 and 31, keep turning up. Do they go on forever?",
+  "why": "It is one of the oldest simple questions about primes that nobody can answer. Methods developed for it are used throughout number theory, but it has no direct practical use.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": "Infinitely many prime pairs differ by at most 246. A run of 2026 papers, many AI-assisted and unrefereed, claims smaller gaps, down to 156. None reaches 2.",
+  "claims": [],
+  "sources": [
+    "https://mathworld.wolfram.com/BoundedGapsBetweenPrimes.html",
+    "https://www.sciencenews.org/article/human-math-record-twin-primes-openai",
+    "https://en.wikipedia.org/wiki/Twin_prime"
+  ],
+  "checked": "2026-12-22"
+}

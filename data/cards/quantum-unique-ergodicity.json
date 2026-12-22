@@ -1,0 +1,20 @@
+{
+  "id": "quantum-unique-ergodicity",
+  "name": "Quantum unique ergodicity",
+  "field": "DS",
+  "posed": 1994,
+  "posed_by": "Zeev Rudnick and Peter Sarnak",
+  "plain": "Picture a drum whose shape makes a rolling ball move chaotically. At very high pitch, does every pure vibration spread evenly over the drum, or can some stay concentrated in particular places?",
+  "why": "It asks how everyday chaos emerges from quantum rules. It is proved for special number-theoretic surfaces but not for general ones. No direct practical use is known.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": "Some looser versions are false, so the exact setting (negatively curved spaces) matters.",
+  "claims": [],
+  "sources": [
+    "https://arxiv.org/abs/2612.22318",
+    "https://arxiv.org/abs/2606.12098"
+  ],
+  "checked": "2026-12-22"
+}

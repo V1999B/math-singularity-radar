@@ -1,0 +1,48 @@
+{
+  "id": "cancellation-problem-zariski",
+  "name": "Cancellation problem (Zariski)",
+  "field": "AG",
+  "posed": 1949,
+  "posed_by": "Oscar Zariski",
+  "plain": "If a shape defined by polynomials, multiplied by a line, gives ordinary flat space of one dimension more, must the shape itself be ordinary flat space? Over the complex numbers this was open in dimension three and up.",
+  "why": "It asks whether flat space can be recognized after 'cancelling' a line, a basic test of how well algebraic geometry can tell spaces apart. No known practical use.",
+  "impact": "theory",
+  "status": "expert",
+  "outcome": "disproved",
+  "result": "No, in dimension four: an explicit complex hypersurface X with X × A¹ ≅ A⁵ but X not ≅ A⁴, with a Lean proof of the algebraic statement. Michael Chitayat worked through the argument and extended it to every dimension at least four over any field of characteristic zero. Dimension three remains open.",
+  "caveat": "Chitayat's paper is itself an unrefereed preprint. The Lean proof is OpenAI's own and its outside checking was not found.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "full",
+      "what": "Explicit complex affine fourfold X with X × A¹ ≅ A⁵ and X not isomorphic to A⁴, with Lean proof.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/history.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/An-explicit-failure-of-complex-affine-space-cancellation-September-23-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/047.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/ComplexCancellation.lean"
+      }
+    },
+    {
+      "who": "Michael Chitayat",
+      "model": null,
+      "by": "human",
+      "date": "2026-11-27",
+      "scope": "variant",
+      "what": "Generalizes the OpenAI construction to counterexamples in every dimension m+3 ≥ 4 over every field of characteristic zero.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2611.38340",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://arxiv.org/abs/2610.12581"
+  ],
+  "checked": "2026-12-22"
+}

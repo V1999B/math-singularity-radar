@@ -1,0 +1,23 @@
+{
+  "id": "p-versus-np",
+  "name": "P versus NP",
+  "field": "CS",
+  "posed": 1971,
+  "posed_by": "Stephen Cook; independently Leonid Levin",
+  "plain": "Some puzzles, like a filled-in sudoku, are quick to check but seem slow to solve. The question is whether every problem whose answer can be checked quickly can also be solved quickly, or whether some are truly hard.",
+  "why": "Scheduling, routing and chip design are full of such problems, and most encryption relies on some of them being hard. An answer would tell us whether that hardness is real or only reflects algorithms not yet found.",
+  "impact": "indirect",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": "Two 2026 claims are related but do not settle it: that the Exponential Time Hypothesis is false (OpenAI, Anthropic) and that VP ≠ VNP, an algebraic cousin. Both are compatible with either answer to P versus NP.",
+  "claims": [],
+  "sources": [
+    "https://www.claymath.org/millennium/p-vs-np/",
+    "https://github.com/openai/math/blob/main/lean/docs/378.md",
+    "https://github.com/openai/math/blob/main/history.md",
+    "https://github.com/anthropics/formal-math",
+    "https://www.datacamp.com/blog/p-vs-np-ai-rumor"
+  ],
+  "checked": "2026-12-22"
+}

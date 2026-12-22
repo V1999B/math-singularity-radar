@@ -1,0 +1,37 @@
+{
+  "id": "discrete-logarithm-in-polynomial-time",
+  "name": "Discrete logarithm in polynomial time",
+  "field": "CS",
+  "posed": 1976,
+  "posed_by": "Whitfield Diffie and Martin Hellman (cryptographic setting)",
+  "plain": "In clock arithmetic modulo a large prime, raising g to a power x is fast. Going backwards, recovering x from g and g^x, seems hard. Is there an ordinary (non-quantum) algorithm that does it in time growing only polynomially with the number of digits?",
+  "why": "Diffie–Hellman key exchange, DSA and elliptic-curve signatures rely on this being hard. A fast algorithm for the groups in use would break much of today's public-key cryptography.",
+  "impact": "direct",
+  "status": "partial",
+  "outcome": null,
+  "result": "Kaiyi Zhang claims a deterministic polynomial-time algorithm for fields of size 2^n only, where quasi-polynomial algorithms were already known, plus subexponential L[1/2] algorithms for elliptic curves. Nothing polynomial is claimed for prime fields or elliptic curves in general.",
+  "caveat": "Primarily AI-generated preprints that the author says no human has fully checked; not reviewed. Binary fields are not used in mainstream cryptography. Other 2026 claims are subexponential or conditional on unverified results.",
+  "claims": [
+    {
+      "who": "Kaiyi Zhang (Tsinghua University)",
+      "model": "GPT-6.3 Astra via Codex",
+      "by": "AI",
+      "date": "2026-12-14",
+      "scope": "partial",
+      "what": "Deterministic polynomial-time discrete logarithms in binary fields, with Lean proofs of correctness and running time.",
+      "links": {
+        "announcement": "https://github.com/kzoacn/math/blob/main/history.md",
+        "paper": "https://github.com/kzoacn/math/blob/main/preprints/A-deterministic-polynomial-time-algorithm-for-discrete-logarithms-in-binary-fields-December-14-2026/paper.pdf",
+        "code": "https://github.com/kzoacn/math",
+        "lean": "https://github.com/kzoacn/math/tree/main/lean/binary-dlog"
+      }
+    }
+  ],
+  "sources": [
+    "https://www.implicator.ai/tsinghua-mathematician-kaiyi-zhang-says-he-used-gpt-6-3/",
+    "https://eprint.iacr.org/2026/3020",
+    "https://postquantum.com/security-pqc/subexponential-ecdlp-attacks/",
+    "https://en.wikipedia.org/wiki/Discrete_logarithm"
+  ],
+  "checked": "2026-12-22"
+}

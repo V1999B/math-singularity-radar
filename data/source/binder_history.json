@@ -1,0 +1,7765 @@
+{
+ "source": "https://defensesindepth.bio/quantifying-the-mathocalypse/",
+ "problems": [
+  {
+   "id": "1-factorization-conjecture",
+   "name": "1-factorization conjecture",
+   "field": "COMB",
+   "posed": 1985,
+   "status": "P",
+   "resolved": 2014
+  },
+  {
+   "id": "11-8-conjecture",
+   "name": "11/8 conjecture",
+   "field": "TOP",
+   "posed": 1982,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "2-to-1-games-conjecture",
+   "name": "2-to-1 games conjecture",
+   "field": "CS",
+   "posed": 2002,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "3sum-conjecture",
+   "name": "3SUM conjecture",
+   "field": "CS",
+   "posed": 1995,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "abc-conjecture",
+   "name": "abc conjecture",
+   "field": "NT",
+   "posed": 1985,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "abhyankar-conjecture",
+   "name": "Abhyankar conjecture",
+   "field": "AG",
+   "posed": 1957,
+   "status": "P",
+   "resolved": 1994
+  },
+  {
+   "id": "abhyankar-sathaye-conjecture",
+   "name": "Abhyankar-Sathaye conjecture",
+   "field": "AG",
+   "posed": 1976,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "absence-of-percolation-at-criticality",
+   "name": "Absence of percolation at criticality",
+   "field": "PROB",
+   "posed": 1957,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "absolute-purity-conjecture",
+   "name": "Absolute purity conjecture",
+   "field": "AG",
+   "posed": 1965,
+   "status": "P",
+   "resolved": 2002
+  },
+  {
+   "id": "abundance-conjecture",
+   "name": "Abundance conjecture",
+   "field": "AG",
+   "posed": 1985,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "acc-for-log-canonical-thresholds",
+   "name": "ACC for log canonical thresholds",
+   "field": "AG",
+   "posed": 1988,
+   "status": "P",
+   "resolved": 2012
+  },
+  {
+   "id": "additivity-conjecture-quantum-channels",
+   "name": "Additivity conjecture (quantum channels)",
+   "field": "MP",
+   "posed": 1996,
+   "status": "D",
+   "resolved": 2008
+  },
+  {
+   "id": "affine-bernstein-problem",
+   "name": "Affine Bernstein problem",
+   "field": "GEO",
+   "posed": 1977,
+   "status": "P",
+   "resolved": 2000
+  },
+  {
+   "id": "agt-conjecture",
+   "name": "AGT conjecture",
+   "field": "MP",
+   "posed": 2009,
+   "status": "P",
+   "resolved": 2012
+  },
+  {
+   "id": "ahlfors-measure-conjecture",
+   "name": "Ahlfors measure conjecture",
+   "field": "TOP",
+   "posed": 1964,
+   "status": "P",
+   "resolved": 2004
+  },
+  {
+   "id": "aj-conjecture",
+   "name": "AJ conjecture",
+   "field": "TOP",
+   "posed": 2004,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "albert-problem-nilalgebras",
+   "name": "Albert problem (nilalgebras)",
+   "field": "ALG",
+   "posed": 1948,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "aleksandrov-conservative-distance-problem",
+   "name": "Aleksandrov conservative distance problem",
+   "field": "AN",
+   "posed": 1970,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "alekseevskii-conjecture",
+   "name": "Alekseevskii conjecture",
+   "field": "GEO",
+   "posed": 1975,
+   "status": "P",
+   "resolved": 2021
+  },
+  {
+   "id": "algebraic-montgomery-yang-problem",
+   "name": "Algebraic Montgomery-Yang problem",
+   "field": "AG",
+   "posed": 2008,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "alon-tarsi-conjecture",
+   "name": "Alon-Tarsi conjecture",
+   "field": "COMB",
+   "posed": 1992,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "alperin-weight-conjecture",
+   "name": "Alperin weight conjecture",
+   "field": "GT",
+   "posed": 1986,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "alperin-mckay-conjecture",
+   "name": "Alperin-McKay conjecture",
+   "field": "GT",
+   "posed": 1976,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "alspach-conjecture",
+   "name": "Alspach conjecture",
+   "field": "COMB",
+   "posed": 1981,
+   "status": "P",
+   "resolved": 2012
+  },
+  {
+   "id": "amenability-of-thompson-s-group-f",
+   "name": "Amenability of Thompson's group F",
+   "field": "GT",
+   "posed": 1979,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "anabelian-conjecture",
+   "name": "Anabelian conjecture",
+   "field": "AG",
+   "posed": 1983,
+   "status": "P",
+   "resolved": 1995
+  },
+  {
+   "id": "anderson-conjecture-projective-modules-over-monoid-rings",
+   "name": "Anderson conjecture (projective modules over monoid rings)",
+   "field": "ALG",
+   "posed": 1978,
+   "status": "P",
+   "resolved": 1988
+  },
+  {
+   "id": "andrews-curtis-conjecture",
+   "name": "Andrews-Curtis conjecture",
+   "field": "GT",
+   "posed": 1965,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "andre-oort-conjecture",
+   "name": "André-Oort conjecture",
+   "field": "AG",
+   "posed": 1989,
+   "status": "P",
+   "resolved": 2021
+  },
+  {
+   "id": "ankeny-artin-chowla-conjecture",
+   "name": "Ankeny-Artin-Chowla conjecture",
+   "field": "NT",
+   "posed": 1952,
+   "status": "D",
+   "resolved": 2024
+  },
+  {
+   "id": "apsp-hypothesis",
+   "name": "APSP hypothesis",
+   "field": "CS",
+   "posed": 2010,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "arakelyan-conjecture",
+   "name": "Arakelyan conjecture",
+   "field": "AN",
+   "posed": null,
+   "status": "D",
+   "resolved": 1992
+  },
+  {
+   "id": "arnold-chord-conjecture",
+   "name": "Arnold chord conjecture",
+   "field": "GEO",
+   "posed": 1986,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "arnold-conjecture",
+   "name": "Arnold conjecture",
+   "field": "GEO",
+   "posed": 1965,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "arnold-givental-conjecture",
+   "name": "Arnold-Givental conjecture",
+   "field": "GEO",
+   "posed": 1989,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "arthur-conjectures",
+   "name": "Arthur conjectures",
+   "field": "NT",
+   "posed": 1989,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "artin-conjecture-l-functions",
+   "name": "Artin conjecture (L-functions)",
+   "field": "NT",
+   "posed": 1923,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "artin-primitive-root-conjecture",
+   "name": "Artin primitive root conjecture",
+   "field": "NT",
+   "posed": 1927,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "arveson-douglas-conjecture",
+   "name": "Arveson-Douglas conjecture",
+   "field": "AN",
+   "posed": 2005,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "atiyah-conjecture",
+   "name": "Atiyah conjecture",
+   "field": "TOP",
+   "posed": 1976,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "atiyah-floer-conjecture",
+   "name": "Atiyah-Floer conjecture",
+   "field": "TOP",
+   "posed": 1988,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "atiyah-jones-conjecture",
+   "name": "Atiyah-Jones conjecture",
+   "field": "GEO",
+   "posed": 1978,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "auslander-conjecture-affine-crystallographic-groups",
+   "name": "Auslander conjecture (affine crystallographic groups)",
+   "field": "GEO",
+   "posed": 1964,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "auslander-reiten-conjecture",
+   "name": "Auslander-Reiten conjecture",
+   "field": "ALG",
+   "posed": 1975,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "babai-conjecture-diameter-of-cayley-graphs",
+   "name": "Babai conjecture (diameter of Cayley graphs)",
+   "field": "GT",
+   "posed": 1992,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "baker-gammel-wills-conjecture",
+   "name": "Baker-Gammel-Wills conjecture",
+   "field": "AN",
+   "posed": 1961,
+   "status": "D",
+   "resolved": 2001
+  },
+  {
+   "id": "baker-sprindzhuk-conjecture",
+   "name": "Baker-Sprindzhuk conjecture",
+   "field": "NT",
+   "posed": 1980,
+   "status": "P",
+   "resolved": 1998
+  },
+  {
+   "id": "banach-hyperplane-problem",
+   "name": "Banach hyperplane problem",
+   "field": "AN",
+   "posed": null,
+   "status": "D",
+   "resolved": 1994
+  },
+  {
+   "id": "banach-isometric-subspace-problem",
+   "name": "Banach isometric subspace problem",
+   "field": "AN",
+   "posed": 1932,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "banach-simple-lebesgue-spectrum-problem",
+   "name": "Banach simple Lebesgue spectrum problem",
+   "field": "DS",
+   "posed": 1949,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "banach-ruziewicz-problem",
+   "name": "Banach-Ruziewicz problem",
+   "field": "AN",
+   "posed": 1920,
+   "status": "P",
+   "resolved": 1984
+  },
+  {
+   "id": "bandelt-dress-quartet-distance-conjecture",
+   "name": "Bandelt-Dress quartet distance conjecture",
+   "field": "COMB",
+   "posed": 1986,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "bank-laine-conjecture",
+   "name": "Bank-Laine conjecture",
+   "field": "AN",
+   "posed": 1982,
+   "status": "D",
+   "resolved": 2014
+  },
+  {
+   "id": "bannai-ito-conjecture",
+   "name": "Bannai-Ito conjecture",
+   "field": "COMB",
+   "posed": 1984,
+   "status": "P",
+   "resolved": 2009
+  },
+  {
+   "id": "barnette-conjecture",
+   "name": "Barnette conjecture",
+   "field": "COMB",
+   "posed": 1969,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "bass-conjecture",
+   "name": "Bass conjecture",
+   "field": "ALG",
+   "posed": 1976,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "bass-quillen-conjecture",
+   "name": "Bass-Quillen conjecture",
+   "field": "ALG",
+   "posed": 1972,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "bateman-horn-conjecture",
+   "name": "Bateman-Horn conjecture",
+   "field": "NT",
+   "posed": 1962,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "baum-connes-conjecture",
+   "name": "Baum-Connes conjecture",
+   "field": "AN",
+   "posed": 1982,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "beal-conjecture",
+   "name": "Beal conjecture",
+   "field": "NT",
+   "posed": 1993,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "beauville-voisin-conjecture",
+   "name": "Beauville-Voisin conjecture",
+   "field": "AG",
+   "posed": 2008,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "beck-fiala-conjecture",
+   "name": "Beck-Fiala conjecture",
+   "field": "COMB",
+   "posed": 1981,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "beilinson-conjectures",
+   "name": "Beilinson conjectures",
+   "field": "NT",
+   "posed": 1984,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "bellows-conjecture",
+   "name": "Bellows conjecture",
+   "field": "GEO",
+   "posed": 1978,
+   "status": "P",
+   "resolved": 1996
+  },
+  {
+   "id": "berge-conjecture-lens-space-surgeries",
+   "name": "Berge conjecture (lens space surgeries)",
+   "field": "TOP",
+   "posed": 1990,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "berge-fulkerson-conjecture",
+   "name": "Berge-Fulkerson conjecture",
+   "field": "COMB",
+   "posed": 1971,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "berger-conjecture-torsion-of-differentials",
+   "name": "Berger conjecture (torsion of differentials)",
+   "field": "ALG",
+   "posed": 1963,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "berman-hartmanis-conjecture",
+   "name": "Berman-Hartmanis conjecture",
+   "field": "CS",
+   "posed": 1977,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "bernoulli-convolutions-problem",
+   "name": "Bernoulli convolutions problem",
+   "field": "AN",
+   "posed": 1939,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "bernstein-constant-conjecture",
+   "name": "Bernstein constant conjecture",
+   "field": "AN",
+   "posed": null,
+   "status": "D",
+   "resolved": 1985
+  },
+  {
+   "id": "berry-tabor-conjecture",
+   "name": "Berry-Tabor conjecture",
+   "field": "DS",
+   "posed": 1977,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "bers-density-conjecture",
+   "name": "Bers density conjecture",
+   "field": "TOP",
+   "posed": 1970,
+   "status": "P",
+   "resolved": 2004
+  },
+  {
+   "id": "berthelot-s-conjecture",
+   "name": "Berthelot's conjecture",
+   "field": "AG",
+   "posed": 1986,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "besse-conjecture-critical-point-equation",
+   "name": "Besse conjecture (critical point equation)",
+   "field": "GEO",
+   "posed": 1987,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "bessis-moussa-villani-conjecture",
+   "name": "Bessis-Moussa-Villani conjecture",
+   "field": "MP",
+   "posed": 1975,
+   "status": "P",
+   "resolved": 2011
+  },
+  {
+   "id": "bethe-sommerfeld-conjecture",
+   "name": "Bethe-Sommerfeld conjecture",
+   "field": "MP",
+   "posed": 1933,
+   "status": "P",
+   "resolved": 2008
+  },
+  {
+   "id": "bieberbach-conjecture",
+   "name": "Bieberbach conjecture",
+   "field": "AN",
+   "posed": 1916,
+   "status": "P",
+   "resolved": 1984
+  },
+  {
+   "id": "bigeodesics-in-first-passage-percolation",
+   "name": "Bigeodesics in first-passage percolation",
+   "field": "PROB",
+   "posed": 1986,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "birch-and-swinnerton-dyer-conjecture",
+   "name": "Birch and Swinnerton-Dyer conjecture",
+   "field": "NT",
+   "posed": 1965,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "birch-tate-conjecture",
+   "name": "Birch-Tate conjecture",
+   "field": "NT",
+   "posed": 1970,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "birkhoff-conjecture-billiards",
+   "name": "Birkhoff conjecture (billiards)",
+   "field": "DS",
+   "posed": 1927,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "birman-conjecture-singular-braids",
+   "name": "Birman conjecture (singular braids)",
+   "field": "GT",
+   "posed": 1993,
+   "status": "P",
+   "resolved": 2004
+  },
+  {
+   "id": "bkl-conjecture",
+   "name": "BKL conjecture",
+   "field": "MP",
+   "posed": 1970,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "blaschke-conjecture",
+   "name": "Blaschke conjecture",
+   "field": "GEO",
+   "posed": 1921,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "blattner-conjecture",
+   "name": "Blattner conjecture",
+   "field": "ALG",
+   "posed": 1968,
+   "status": "P",
+   "resolved": 1975
+  },
+  {
+   "id": "bloch-conjecture-zero-cycles",
+   "name": "Bloch conjecture (zero-cycles)",
+   "field": "AG",
+   "posed": 1975,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "bloch-kato-conjecture-norm-residue",
+   "name": "Bloch-Kato conjecture (norm residue)",
+   "field": "AG",
+   "posed": 1986,
+   "status": "P",
+   "resolved": 2008
+  },
+  {
+   "id": "bochner-riesz-conjecture",
+   "name": "Bochner-Riesz conjecture",
+   "field": "AN",
+   "posed": 1970,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "bogomolov-conjecture",
+   "name": "Bogomolov conjecture",
+   "field": "NT",
+   "posed": 1980,
+   "status": "P",
+   "resolved": 1996
+  },
+  {
+   "id": "bohigas-giannoni-schmit-conjecture",
+   "name": "Bohigas-Giannoni-Schmit conjecture",
+   "field": "MP",
+   "posed": 1984,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "bollobas-eldridge-packing-conjecture",
+   "name": "Bollobás-Eldridge packing conjecture",
+   "field": "COMB",
+   "posed": 1978,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "boltzmann-sinai-ergodic-hypothesis",
+   "name": "Boltzmann-Sinai ergodic hypothesis",
+   "field": "DS",
+   "posed": 1963,
+   "status": "P",
+   "resolved": 2012
+  },
+  {
+   "id": "bombieri-conjecture-univalent-functions",
+   "name": "Bombieri conjecture (univalent functions)",
+   "field": "AN",
+   "posed": 1967,
+   "status": "D",
+   "resolved": 2001
+  },
+  {
+   "id": "borel-conjecture-set-theory",
+   "name": "Borel conjecture (set theory)",
+   "field": "LOG",
+   "posed": 1919,
+   "status": "I",
+   "resolved": 1976
+  },
+  {
+   "id": "borel-conjecture-topology",
+   "name": "Borel conjecture (topology)",
+   "field": "TOP",
+   "posed": 1953,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "borodin-kostochka-conjecture",
+   "name": "Borodin-Kostochka conjecture",
+   "field": "COMB",
+   "posed": 1977,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "borsuk-conjecture",
+   "name": "Borsuk conjecture",
+   "field": "GEO",
+   "posed": 1933,
+   "status": "D",
+   "resolved": 1993
+  },
+  {
+   "id": "borwein-conjecture",
+   "name": "Borwein conjecture",
+   "field": "COMB",
+   "posed": 1990,
+   "status": "P",
+   "resolved": 2019
+  },
+  {
+   "id": "bott-grove-halperin-conjecture",
+   "name": "Bott-Grove-Halperin conjecture",
+   "field": "GEO",
+   "posed": 1982,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "bounded-negativity-conjecture",
+   "name": "Bounded negativity conjecture",
+   "field": "AG",
+   "posed": null,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "bourque-ligh-conjecture",
+   "name": "Bourque-Ligh conjecture",
+   "field": "NT",
+   "posed": 1992,
+   "status": "D",
+   "resolved": 1997
+  },
+  {
+   "id": "brannan-conjecture",
+   "name": "Brannan conjecture",
+   "field": "AN",
+   "posed": 1973,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "brauer-height-zero-conjecture",
+   "name": "Brauer height zero conjecture",
+   "field": "GT",
+   "posed": 1955,
+   "status": "P",
+   "resolved": 2022
+  },
+  {
+   "id": "brauer-k-b-conjecture",
+   "name": "Brauer k(B) conjecture",
+   "field": "GT",
+   "posed": 1954,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "brauer-thrall-conjectures",
+   "name": "Brauer-Thrall conjectures",
+   "field": "ALG",
+   "posed": 1941,
+   "status": "P",
+   "resolved": 1985
+  },
+  {
+   "id": "brennan-conjecture",
+   "name": "Brennan conjecture",
+   "field": "AN",
+   "posed": 1978,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "bressan-s-compactness-conjecture",
+   "name": "Bressan's compactness conjecture",
+   "field": "PDE",
+   "posed": 2003,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "breuil-mezard-conjecture",
+   "name": "Breuil-Mézard conjecture",
+   "field": "NT",
+   "posed": 2002,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "breuil-schneider-conjecture",
+   "name": "Breuil-Schneider conjecture",
+   "field": "NT",
+   "posed": 2007,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "brlek-reutenauer-conjecture",
+   "name": "Brlek-Reutenauer conjecture",
+   "field": "CS",
+   "posed": 2011,
+   "status": "P",
+   "resolved": 2013
+  },
+  {
+   "id": "brocard-problem",
+   "name": "Brocard problem",
+   "field": "NT",
+   "posed": 1876,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "brockett-stabilization-problem",
+   "name": "Brockett stabilization problem",
+   "field": "CS",
+   "posed": 1999,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "brouwer-conjecture",
+   "name": "Brouwer conjecture",
+   "field": "COMB",
+   "posed": 2006,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "broue-conjecture",
+   "name": "Broué conjecture",
+   "field": "GT",
+   "posed": 1988,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "brown-colbourn-conjecture",
+   "name": "Brown-Colbourn conjecture",
+   "field": "COMB",
+   "posed": null,
+   "status": "D",
+   "resolved": 2004
+  },
+  {
+   "id": "brown-erdos-sos-conjecture",
+   "name": "Brown-Erdős-Sós conjecture",
+   "field": "COMB",
+   "posed": 1973,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "brumer-stark-conjecture",
+   "name": "Brumer-Stark conjecture",
+   "field": "NT",
+   "posed": 1970,
+   "status": "P",
+   "resolved": 2020
+  },
+  {
+   "id": "bruck-conjecture",
+   "name": "Brück conjecture",
+   "field": "AN",
+   "posed": 1996,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "buchsbaum-eisenbud-horrocks-conjecture",
+   "name": "Buchsbaum-Eisenbud-Horrocks conjecture",
+   "field": "ALG",
+   "posed": 1977,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "buratti-horak-rosa-conjecture",
+   "name": "Buratti-Horak-Rosa conjecture",
+   "field": "COMB",
+   "posed": 2007,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "busemann-petty-problem",
+   "name": "Busemann-Petty problem",
+   "field": "GEO",
+   "posed": 1956,
+   "status": "P",
+   "resolved": 1999
+  },
+  {
+   "id": "bocherer-conjecture",
+   "name": "Böcherer conjecture",
+   "field": "NT",
+   "posed": 1986,
+   "status": "P",
+   "resolved": 2016
+  },
+  {
+   "id": "buchi-n-squares-problem",
+   "name": "Büchi n squares problem",
+   "field": "NT",
+   "posed": 1970,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "c-r-closing-lemma",
+   "name": "C^r closing lemma",
+   "field": "DS",
+   "posed": 1967,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "cabling-conjecture",
+   "name": "Cabling conjecture",
+   "field": "TOP",
+   "posed": 1986,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "caccetta-haggkvist-conjecture",
+   "name": "Caccetta-Häggkvist conjecture",
+   "field": "COMB",
+   "posed": 1978,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "calabi-conjecture",
+   "name": "Calabi conjecture",
+   "field": "GEO",
+   "posed": 1954,
+   "status": "P",
+   "resolved": 1977
+  },
+  {
+   "id": "campana-peternell-conjecture",
+   "name": "Campana-Peternell conjecture",
+   "field": "AG",
+   "posed": 1991,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "cancellation-problem-zariski",
+   "name": "Cancellation problem (Zariski)",
+   "field": "AG",
+   "posed": 1949,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "cannon-conjecture",
+   "name": "Cannon conjecture",
+   "field": "GT",
+   "posed": 1994,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "capacity-of-the-binary-deletion-channel",
+   "name": "Capacity of the binary deletion channel",
+   "field": "CS",
+   "posed": 1961,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "caratheodory-conjecture",
+   "name": "Carathéodory conjecture",
+   "field": "GEO",
+   "posed": 1924,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "carleson-problem-schrodinger-pointwise-convergence",
+   "name": "Carleson problem (Schrödinger pointwise convergence)",
+   "field": "AN",
+   "posed": 1980,
+   "status": "P",
+   "resolved": 2018
+  },
+  {
+   "id": "carlitz-conjecture-exceptional-polynomials",
+   "name": "Carlitz conjecture (exceptional polynomials)",
+   "field": "NT",
+   "posed": 1966,
+   "status": "P",
+   "resolved": 1993
+  },
+  {
+   "id": "carmichael-totient-conjecture",
+   "name": "Carmichael totient conjecture",
+   "field": "NT",
+   "posed": 1922,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "cartan-determinant-conjecture",
+   "name": "Cartan determinant conjecture",
+   "field": "ALG",
+   "posed": 1954,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "cartan-hadamard-conjecture",
+   "name": "Cartan-Hadamard conjecture",
+   "field": "GEO",
+   "posed": 1976,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "casas-alvero-conjecture",
+   "name": "Casas-Alvero conjecture",
+   "field": "ALG",
+   "posed": 2001,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "catalan-conjecture",
+   "name": "Catalan conjecture",
+   "field": "NT",
+   "posed": 1844,
+   "status": "P",
+   "resolved": 2002
+  },
+  {
+   "id": "catalan-dickson-conjecture",
+   "name": "Catalan-Dickson conjecture",
+   "field": "NT",
+   "posed": 1888,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "center-focus-problem",
+   "name": "Center-focus problem",
+   "field": "DS",
+   "posed": 1885,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "charney-davis-conjecture",
+   "name": "Charney-Davis conjecture",
+   "field": "COMB",
+   "posed": 1995,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "chebyshev-conjecture-prime-number-race",
+   "name": "Chebyshev conjecture (prime number race)",
+   "field": "NT",
+   "posed": 1853,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "chen-biharmonic-conjecture",
+   "name": "Chen biharmonic conjecture",
+   "field": "GEO",
+   "posed": 1991,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "cherlin-zilber-conjecture",
+   "name": "Cherlin-Zilber conjecture",
+   "field": "LOG",
+   "posed": 1979,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "chern-conjecture",
+   "name": "Chern conjecture",
+   "field": "GEO",
+   "posed": 1955,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "chisini-conjecture",
+   "name": "Chisini conjecture",
+   "field": "AG",
+   "posed": 1944,
+   "status": "P",
+   "resolved": 2008
+  },
+  {
+   "id": "chowla-conjecture",
+   "name": "Chowla conjecture",
+   "field": "NT",
+   "posed": 1965,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "chromatic-splitting-conjecture",
+   "name": "Chromatic splitting conjecture",
+   "field": "TOP",
+   "posed": 1995,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "chudnovsky-demailly-conjecture-waldschmidt-constants",
+   "name": "Chudnovsky-Demailly conjecture (Waldschmidt constants)",
+   "field": "AG",
+   "posed": 1981,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "chvatal-conjecture-hereditary-families",
+   "name": "Chvátal conjecture (hereditary families)",
+   "field": "COMB",
+   "posed": 1974,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "circulant-hadamard-conjecture",
+   "name": "Circulant Hadamard conjecture",
+   "field": "COMB",
+   "posed": 1963,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "circular-law-conjecture",
+   "name": "Circular law conjecture",
+   "field": "PROB",
+   "posed": 1955,
+   "status": "P",
+   "resolved": 2008
+  },
+  {
+   "id": "classification-of-finite-simple-groups",
+   "name": "Classification of finite simple groups",
+   "field": "GT",
+   "posed": 1890,
+   "status": "P",
+   "resolved": 1983
+  },
+  {
+   "id": "clemens-conjecture-rational-curves-on-quintic-threefolds",
+   "name": "Clemens conjecture (rational curves on quintic threefolds)",
+   "field": "AG",
+   "posed": 1984,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "coates-sinnott-conjecture",
+   "name": "Coates-Sinnott conjecture",
+   "field": "NT",
+   "posed": 1974,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "cohen-lenstra-heuristics",
+   "name": "Cohen-Lenstra heuristics",
+   "field": "NT",
+   "posed": 1984,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "coleman-conjecture-topological-hyperbolicity",
+   "name": "Coleman conjecture (topological hyperbolicity)",
+   "field": "DS",
+   "posed": null,
+   "status": "D",
+   "resolved": 1981
+  },
+  {
+   "id": "coleman-oort-conjecture",
+   "name": "Coleman-Oort conjecture",
+   "field": "AG",
+   "posed": 1987,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "collatz-conjecture",
+   "name": "Collatz conjecture",
+   "field": "NT",
+   "posed": 1937,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "colmez-conjecture",
+   "name": "Colmez conjecture",
+   "field": "NT",
+   "posed": 1993,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "combinatorial-invariance-conjecture-kazhdan-lusztig-polynomials",
+   "name": "Combinatorial invariance conjecture (Kazhdan-Lusztig polynomials)",
+   "field": "COMB",
+   "posed": 1987,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "complex-structure-on-the-six-sphere",
+   "name": "Complex structure on the six-sphere",
+   "field": "GEO",
+   "posed": 1951,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "congruence-lattice-problem",
+   "name": "Congruence lattice problem",
+   "field": "ALG",
+   "posed": 1945,
+   "status": "D",
+   "resolved": 2006
+  },
+  {
+   "id": "congruence-subgroup-problem",
+   "name": "Congruence subgroup problem",
+   "field": "GT",
+   "posed": 1960,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "congruent-number-problem",
+   "name": "Congruent number problem",
+   "field": "NT",
+   "posed": null,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "conley-conjecture",
+   "name": "Conley conjecture",
+   "field": "GEO",
+   "posed": 1984,
+   "status": "P",
+   "resolved": 2006
+  },
+  {
+   "id": "connes-embedding-problem",
+   "name": "Connes embedding problem",
+   "field": "AN",
+   "posed": 1976,
+   "status": "D",
+   "resolved": 2020
+  },
+  {
+   "id": "connes-rigidity-conjecture",
+   "name": "Connes rigidity conjecture",
+   "field": "AN",
+   "posed": 1980,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "connes-kasparov-conjecture",
+   "name": "Connes-Kasparov conjecture",
+   "field": "AN",
+   "posed": 1982,
+   "status": "P",
+   "resolved": 2001
+  },
+  {
+   "id": "conway-knot-sliceness",
+   "name": "Conway knot sliceness",
+   "field": "TOP",
+   "posed": null,
+   "status": "D",
+   "resolved": 2020
+  },
+  {
+   "id": "conway-s-problem-on-commutation-of-languages",
+   "name": "Conway's problem on commutation of languages",
+   "field": "CS",
+   "posed": 1971,
+   "status": "D",
+   "resolved": 2005
+  },
+  {
+   "id": "corona-problem",
+   "name": "Corona problem",
+   "field": "AN",
+   "posed": 1941,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "cosmetic-surgery-conjecture",
+   "name": "Cosmetic surgery conjecture",
+   "field": "TOP",
+   "posed": 1990,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "cosmic-censorship",
+   "name": "Cosmic censorship",
+   "field": "MP",
+   "posed": 1969,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "cosmic-no-hair-conjecture",
+   "name": "Cosmic no-hair conjecture",
+   "field": "MP",
+   "posed": 1977,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "cramer-conjecture",
+   "name": "Cramér conjecture",
+   "field": "NT",
+   "posed": 1936,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "crepant-resolution-conjecture",
+   "name": "Crepant resolution conjecture",
+   "field": "AG",
+   "posed": 2001,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "crouzeix-conjecture",
+   "name": "Crouzeix conjecture",
+   "field": "AN",
+   "posed": 2004,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "crystallization-conjecture",
+   "name": "Crystallization conjecture",
+   "field": "MP",
+   "posed": 1979,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "csp-dichotomy-conjecture",
+   "name": "CSP dichotomy conjecture",
+   "field": "CS",
+   "posed": 1993,
+   "status": "P",
+   "resolved": 2017
+  },
+  {
+   "id": "cycle-double-cover-conjecture",
+   "name": "Cycle double cover conjecture",
+   "field": "COMB",
+   "posed": 1973,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "dade-conjecture",
+   "name": "Dade conjecture",
+   "field": "GT",
+   "posed": 1990,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "danzer-problem",
+   "name": "Danzer problem",
+   "field": "GEO",
+   "posed": 1965,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "de-giorgi-conjecture",
+   "name": "De Giorgi conjecture",
+   "field": "PDE",
+   "posed": 1978,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "dedekind-conjecture-zeta-quotients",
+   "name": "Dedekind conjecture (zeta quotients)",
+   "field": "NT",
+   "posed": 1873,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "dedekind-problem-monotone-boolean-functions",
+   "name": "Dedekind problem (monotone Boolean functions)",
+   "field": "COMB",
+   "posed": 1897,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "degree-diameter-problem",
+   "name": "Degree-diameter problem",
+   "field": "COMB",
+   "posed": 1964,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "dejean-conjecture",
+   "name": "Dejean conjecture",
+   "field": "CS",
+   "posed": 1972,
+   "status": "P",
+   "resolved": 2009
+  },
+  {
+   "id": "deligne-conjecture-hochschild-cochains",
+   "name": "Deligne conjecture (Hochschild cochains)",
+   "field": "ALG",
+   "posed": 1993,
+   "status": "P",
+   "resolved": 1998
+  },
+  {
+   "id": "deligne-conjecture-l-values",
+   "name": "Deligne conjecture (L-values)",
+   "field": "NT",
+   "posed": 1979,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "delta-conjecture-symmetric-functions",
+   "name": "Delta conjecture (symmetric functions)",
+   "field": "COMB",
+   "posed": 2015,
+   "status": "P",
+   "resolved": 2020
+  },
+  {
+   "id": "density-hypothesis",
+   "name": "Density hypothesis",
+   "field": "NT",
+   "posed": 1920,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "density-of-hyperbolicity",
+   "name": "Density of hyperbolicity",
+   "field": "DS",
+   "posed": 1920,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "derandomization-of-polynomial-identity-testing",
+   "name": "Derandomization of polynomial identity testing",
+   "field": "CS",
+   "posed": 1980,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "dinitz-conjecture",
+   "name": "Dinitz conjecture",
+   "field": "COMB",
+   "posed": 1979,
+   "status": "P",
+   "resolved": 1994
+  },
+  {
+   "id": "dirac-motzkin-conjecture",
+   "name": "Dirac-Motzkin conjecture",
+   "field": "COMB",
+   "posed": 1951,
+   "status": "P",
+   "resolved": 2012
+  },
+  {
+   "id": "direct-summand-conjecture",
+   "name": "Direct summand conjecture",
+   "field": "ALG",
+   "posed": 1973,
+   "status": "P",
+   "resolved": 2016
+  },
+  {
+   "id": "dirichlet-divisor-problem",
+   "name": "Dirichlet divisor problem",
+   "field": "NT",
+   "posed": 1849,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "distortion-problem-banach-spaces",
+   "name": "Distortion problem (Banach spaces)",
+   "field": "AN",
+   "posed": null,
+   "status": "D",
+   "resolved": 1994
+  },
+  {
+   "id": "dittert-conjecture",
+   "name": "Dittert conjecture",
+   "field": "COMB",
+   "posed": 1983,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "dixmier-conjecture",
+   "name": "Dixmier conjecture",
+   "field": "ALG",
+   "posed": 1968,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "dixmier-unitarizability-problem",
+   "name": "Dixmier unitarizability problem",
+   "field": "AN",
+   "posed": 1950,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "dodecahedral-conjecture",
+   "name": "Dodecahedral conjecture",
+   "field": "GEO",
+   "posed": 1943,
+   "status": "P",
+   "resolved": 1998
+  },
+  {
+   "id": "dolgachev-weisfeiler-conjecture",
+   "name": "Dolgachev-Weisfeiler conjecture",
+   "field": "AG",
+   "posed": 1974,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "donaldson-tamed-to-compatible-question",
+   "name": "Donaldson tamed-to-compatible question",
+   "field": "GEO",
+   "posed": 2006,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "donovan-conjecture",
+   "name": "Donovan conjecture",
+   "field": "GT",
+   "posed": 1975,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "dot-depth-problem",
+   "name": "Dot-depth problem",
+   "field": "CS",
+   "posed": 1971,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "double-bubble-conjecture",
+   "name": "Double bubble conjecture",
+   "field": "GEO",
+   "posed": 1896,
+   "status": "P",
+   "resolved": 2000
+  },
+  {
+   "id": "duality-conjecture-for-entropy-numbers",
+   "name": "Duality conjecture for entropy numbers",
+   "field": "AN",
+   "posed": 1972,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "dubrovin-conjecture-quantum-cohomology",
+   "name": "Dubrovin conjecture (quantum cohomology)",
+   "field": "AG",
+   "posed": 1998,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "duffin-schaeffer-conjecture",
+   "name": "Duffin-Schaeffer conjecture",
+   "field": "NT",
+   "posed": 1941,
+   "status": "P",
+   "resolved": 2019
+  },
+  {
+   "id": "dugue-problem",
+   "name": "Dugué problem",
+   "field": "PROB",
+   "posed": 1957,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "dulac-problem",
+   "name": "Dulac problem",
+   "field": "DS",
+   "posed": 1923,
+   "status": "P",
+   "resolved": 1991
+  },
+  {
+   "id": "durfee-conjecture",
+   "name": "Durfee conjecture",
+   "field": "AG",
+   "posed": 1978,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "duval-conjecture",
+   "name": "Duval conjecture",
+   "field": "CS",
+   "posed": 1982,
+   "status": "P",
+   "resolved": 2004
+  },
+  {
+   "id": "dynamic-optimality-conjecture",
+   "name": "Dynamic optimality conjecture",
+   "field": "CS",
+   "posed": 1985,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "dynamical-mordell-lang-conjecture",
+   "name": "Dynamical Mordell-Lang conjecture",
+   "field": "DS",
+   "posed": 2008,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "edge-reconstruction-conjecture",
+   "name": "Edge reconstruction conjecture",
+   "field": "COMB",
+   "posed": 1964,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "effective-mordell-conjecture",
+   "name": "Effective Mordell conjecture",
+   "field": "NT",
+   "posed": 1983,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "effros-hahn-conjecture",
+   "name": "Effros-Hahn conjecture",
+   "field": "AN",
+   "posed": 1967,
+   "status": "P",
+   "resolved": 1979
+  },
+  {
+   "id": "eggert-conjecture",
+   "name": "Eggert conjecture",
+   "field": "ALG",
+   "posed": 1971,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "ehrenfeucht-conjecture",
+   "name": "Ehrenfeucht conjecture",
+   "field": "CS",
+   "posed": 1970,
+   "status": "P",
+   "resolved": 1985
+  },
+  {
+   "id": "ehrenpreis-conjecture",
+   "name": "Ehrenpreis conjecture",
+   "field": "TOP",
+   "posed": 1970,
+   "status": "P",
+   "resolved": 2011
+  },
+  {
+   "id": "eilenberg-ganea-conjecture",
+   "name": "Eilenberg-Ganea conjecture",
+   "field": "TOP",
+   "posed": 1957,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "eisenbud-goto-conjecture",
+   "name": "Eisenbud-Goto conjecture",
+   "field": "ALG",
+   "posed": 1984,
+   "status": "D",
+   "resolved": 2017
+  },
+  {
+   "id": "eisenbud-green-harris-conjecture",
+   "name": "Eisenbud-Green-Harris conjecture",
+   "field": "ALG",
+   "posed": 1993,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "eisenstein-s-problem-pell-equation",
+   "name": "Eisenstein's problem (Pell equation)",
+   "field": "NT",
+   "posed": 1844,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "elliott-classification-conjecture",
+   "name": "Elliott classification conjecture",
+   "field": "AN",
+   "posed": 1989,
+   "status": "P",
+   "resolved": 2015
+  },
+  {
+   "id": "elliott-halberstam-conjecture",
+   "name": "Elliott-Halberstam conjecture",
+   "field": "NT",
+   "posed": 1968,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "ending-lamination-conjecture",
+   "name": "Ending lamination conjecture",
+   "field": "TOP",
+   "posed": 1982,
+   "status": "P",
+   "resolved": 2004
+  },
+  {
+   "id": "enochs-conjecture-covering-classes",
+   "name": "Enochs conjecture (covering classes)",
+   "field": "ALG",
+   "posed": 1981,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "entropy-conjecture",
+   "name": "Entropy conjecture",
+   "field": "DS",
+   "posed": 1974,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "equivalence-problem-for-deterministic-pushdown-automata",
+   "name": "Equivalence problem for deterministic pushdown automata",
+   "field": "CS",
+   "posed": 1966,
+   "status": "P",
+   "resolved": 1997
+  },
+  {
+   "id": "erdos-discrepancy-problem",
+   "name": "Erdős discrepancy problem",
+   "field": "COMB",
+   "posed": 1932,
+   "status": "P",
+   "resolved": 2015
+  },
+  {
+   "id": "erdos-distinct-distances-problem",
+   "name": "Erdős distinct distances problem",
+   "field": "COMB",
+   "posed": 1946,
+   "status": "P",
+   "resolved": 2010
+  },
+  {
+   "id": "erdos-girth-conjecture",
+   "name": "Erdős girth conjecture",
+   "field": "COMB",
+   "posed": 1964,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "erdos-matching-conjecture",
+   "name": "Erdős matching conjecture",
+   "field": "COMB",
+   "posed": 1965,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "erdos-minimum-modulus-problem",
+   "name": "Erdős minimum modulus problem",
+   "field": "NT",
+   "posed": 1950,
+   "status": "P",
+   "resolved": 2013
+  },
+  {
+   "id": "erdos-similarity-problem",
+   "name": "Erdős similarity problem",
+   "field": "AN",
+   "posed": 1974,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "erdos-unit-distance-conjecture",
+   "name": "Erdős unit distance conjecture",
+   "field": "COMB",
+   "posed": 1946,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "erdos-faber-lovasz-conjecture",
+   "name": "Erdős-Faber-Lovász conjecture",
+   "field": "COMB",
+   "posed": 1972,
+   "status": "P",
+   "resolved": 2021
+  },
+  {
+   "id": "erdos-gallai-cycle-decomposition-conjecture",
+   "name": "Erdős-Gallai cycle decomposition conjecture",
+   "field": "COMB",
+   "posed": 1966,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "erdos-gyarfas-conjecture",
+   "name": "Erdős-Gyárfás conjecture",
+   "field": "COMB",
+   "posed": 1995,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "erdos-hajnal-conjecture",
+   "name": "Erdős-Hajnal conjecture",
+   "field": "COMB",
+   "posed": 1989,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "erdos-heilbronn-conjecture",
+   "name": "Erdős-Heilbronn conjecture",
+   "field": "COMB",
+   "posed": 1964,
+   "status": "P",
+   "resolved": 1994
+  },
+  {
+   "id": "erdos-lovasz-tihany-conjecture",
+   "name": "Erdős-Lovász Tihany conjecture",
+   "field": "COMB",
+   "posed": 1968,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "erdos-menger-conjecture",
+   "name": "Erdős-Menger conjecture",
+   "field": "COMB",
+   "posed": 1936,
+   "status": "P",
+   "resolved": 2009
+  },
+  {
+   "id": "erdos-selfridge-odd-covering-problem",
+   "name": "Erdős-Selfridge odd covering problem",
+   "field": "NT",
+   "posed": 1965,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "erdos-straus-conjecture",
+   "name": "Erdős-Straus conjecture",
+   "field": "NT",
+   "posed": 1948,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "erdos-szekeres-conjecture",
+   "name": "Erdős-Szekeres conjecture",
+   "field": "COMB",
+   "posed": 1935,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "erdos-sos-conjecture",
+   "name": "Erdős-Sós conjecture",
+   "field": "COMB",
+   "posed": 1963,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "erdos-turan-conjecture",
+   "name": "Erdős-Turán conjecture",
+   "field": "COMB",
+   "posed": 1936,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "erdos-woods-conjecture",
+   "name": "Erdős-Woods conjecture",
+   "field": "LOG",
+   "posed": 1981,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "eremenko-conjecture",
+   "name": "Eremenko conjecture",
+   "field": "DS",
+   "posed": 1989,
+   "status": "D",
+   "resolved": 2021
+  },
+  {
+   "id": "ericksen-s-problem-on-universal-deformations",
+   "name": "Ericksen's problem on universal deformations",
+   "field": "MP",
+   "posed": 1954,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "eshelby-conjecture",
+   "name": "Eshelby conjecture",
+   "field": "AN",
+   "posed": 1961,
+   "status": "P",
+   "resolved": 2008
+  },
+  {
+   "id": "euler-quartic-conjecture",
+   "name": "Euler quartic conjecture",
+   "field": "NT",
+   "posed": null,
+   "status": "D",
+   "resolved": 1988
+  },
+  {
+   "id": "evans-conjecture-latin-squares",
+   "name": "Evans conjecture (Latin squares)",
+   "field": "COMB",
+   "posed": 1960,
+   "status": "P",
+   "resolved": 1981
+  },
+  {
+   "id": "evasiveness-conjecture",
+   "name": "Evasiveness conjecture",
+   "field": "CS",
+   "posed": 1973,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "even-cycle-problem-digraphs",
+   "name": "Even cycle problem (digraphs)",
+   "field": "COMB",
+   "posed": 1913,
+   "status": "P",
+   "resolved": 1999
+  },
+  {
+   "id": "exact-matching-problem",
+   "name": "Exact matching problem",
+   "field": "CS",
+   "posed": 1982,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "exceptional-apn-conjecture",
+   "name": "Exceptional APN conjecture",
+   "field": "CS",
+   "posed": 2010,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "existence-of-efx-allocations",
+   "name": "Existence of EFX allocations",
+   "field": "CS",
+   "posed": 2016,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "existence-of-one-way-functions",
+   "name": "Existence of one-way functions",
+   "field": "CS",
+   "posed": 1976,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "exponential-time-hypothesis",
+   "name": "Exponential time hypothesis",
+   "field": "CS",
+   "posed": 1999,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "f-conjecture",
+   "name": "F-conjecture",
+   "field": "AG",
+   "posed": 1996,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "f-nevanlinna-conjecture",
+   "name": "F. Nevanlinna conjecture",
+   "field": "AN",
+   "posed": 1929,
+   "status": "P",
+   "resolved": 1987
+  },
+  {
+   "id": "faber-conjectures",
+   "name": "Faber conjectures",
+   "field": "AG",
+   "posed": 1993,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "faith-conjecture-qf-rings",
+   "name": "Faith conjecture (QF rings)",
+   "field": "ALG",
+   "posed": 1976,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "falconer-distance-conjecture",
+   "name": "Falconer distance conjecture",
+   "field": "AN",
+   "posed": 1985,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "fan-raspaud-conjecture",
+   "name": "Fan-Raspaud conjecture",
+   "field": "COMB",
+   "posed": 1994,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "farrell-jones-conjecture",
+   "name": "Farrell-Jones conjecture",
+   "field": "TOP",
+   "posed": 1993,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "faudree-lehel-conjecture",
+   "name": "Faudree-Lehel conjecture",
+   "field": "COMB",
+   "posed": 1987,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "feit-thompson-conjecture",
+   "name": "Feit-Thompson conjecture",
+   "field": "NT",
+   "posed": 1962,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "fermat-s-last-theorem",
+   "name": "Fermat's last theorem",
+   "field": "NT",
+   "posed": 1637,
+   "status": "P",
+   "resolved": 1994
+  },
+  {
+   "id": "filling-area-conjecture",
+   "name": "Filling area conjecture",
+   "field": "GEO",
+   "posed": 1983,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "finite-lattice-representation-problem",
+   "name": "Finite lattice representation problem",
+   "field": "ALG",
+   "posed": 1980,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "finite-time-blowup-for-3d-euler",
+   "name": "Finite-time blowup for 3D Euler",
+   "field": "PDE",
+   "posed": 1925,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "finiteness-conjecture-joint-spectral-radius",
+   "name": "Finiteness conjecture (joint spectral radius)",
+   "field": "AN",
+   "posed": 1995,
+   "status": "D",
+   "resolved": 2002
+  },
+  {
+   "id": "finiteness-of-central-configurations",
+   "name": "Finiteness of central configurations",
+   "field": "DS",
+   "posed": 1918,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "finitistic-dimension-conjecture",
+   "name": "Finitistic dimension conjecture",
+   "field": "ALG",
+   "posed": 1960,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "fisher-hartwig-conjecture",
+   "name": "Fisher-Hartwig conjecture",
+   "field": "AN",
+   "posed": 1968,
+   "status": "P",
+   "resolved": 2009
+  },
+  {
+   "id": "flat-cover-conjecture",
+   "name": "Flat cover conjecture",
+   "field": "ALG",
+   "posed": 1981,
+   "status": "P",
+   "resolved": 2001
+  },
+  {
+   "id": "fontaine-conjectures-p-adic-comparison",
+   "name": "Fontaine conjectures (p-adic comparison)",
+   "field": "NT",
+   "posed": 1982,
+   "status": "P",
+   "resolved": 1996
+  },
+  {
+   "id": "fontaine-mazur-conjecture",
+   "name": "Fontaine-Mazur conjecture",
+   "field": "NT",
+   "posed": 1995,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "foulkes-conjecture",
+   "name": "Foulkes conjecture",
+   "field": "ALG",
+   "posed": 1950,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "four-color-theorem",
+   "name": "Four color theorem",
+   "field": "COMB",
+   "posed": 1852,
+   "status": "P",
+   "resolved": 1976
+  },
+  {
+   "id": "four-exponentials-conjecture",
+   "name": "Four exponentials conjecture",
+   "field": "NT",
+   "posed": 1966,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "four-dimensional-topological-surgery-conjecture",
+   "name": "Four-dimensional topological surgery conjecture",
+   "field": "TOP",
+   "posed": 1983,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "fourier-entropy-influence-conjecture",
+   "name": "Fourier entropy-influence conjecture",
+   "field": "CS",
+   "posed": 1996,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "fpt-versus-w-1",
+   "name": "FPT versus W[1]",
+   "field": "CS",
+   "posed": 1995,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "fraenkel-conjecture-beatty-sequences",
+   "name": "Fraenkel conjecture (Beatty sequences)",
+   "field": "NT",
+   "posed": 1973,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "frame-stewart-conjecture",
+   "name": "Frame-Stewart conjecture",
+   "field": "COMB",
+   "posed": 1941,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "franchetta-conjecture",
+   "name": "Franchetta conjecture",
+   "field": "AG",
+   "posed": 1954,
+   "status": "P",
+   "resolved": 1987
+  },
+  {
+   "id": "frankel-conjecture",
+   "name": "Frankel conjecture",
+   "field": "GEO",
+   "posed": 1961,
+   "status": "P",
+   "resolved": 1979
+  },
+  {
+   "id": "frankl-furedi-conjecture-hypergraph-lagrangians",
+   "name": "Frankl-Füredi conjecture (hypergraph Lagrangians)",
+   "field": "COMB",
+   "posed": 1989,
+   "status": "D",
+   "resolved": 2018
+  },
+  {
+   "id": "free-group-factor-problem",
+   "name": "Free group factor problem",
+   "field": "AN",
+   "posed": 1936,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "freud-conjecture",
+   "name": "Freud conjecture",
+   "field": "AN",
+   "posed": 1976,
+   "status": "P",
+   "resolved": 1986
+  },
+  {
+   "id": "fried-conjecture",
+   "name": "Fried conjecture",
+   "field": "GEO",
+   "posed": 1987,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "frobenius-conjecture-solutions-of-x-n-1",
+   "name": "Frobenius conjecture (solutions of x^n = 1)",
+   "field": "GT",
+   "posed": 1907,
+   "status": "P",
+   "resolved": 1991
+  },
+  {
+   "id": "froberg-conjecture",
+   "name": "Fröberg conjecture",
+   "field": "ALG",
+   "posed": 1985,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "fuglede-conjecture",
+   "name": "Fuglede conjecture",
+   "field": "AN",
+   "posed": 1974,
+   "status": "D",
+   "resolved": 2003
+  },
+  {
+   "id": "fujita-conjecture",
+   "name": "Fujita conjecture",
+   "field": "AG",
+   "posed": 1985,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "fully-mixed-nash-equilibrium-conjecture",
+   "name": "Fully mixed Nash equilibrium conjecture",
+   "field": "CS",
+   "posed": 2003,
+   "status": "D",
+   "resolved": 2005
+  },
+  {
+   "id": "fundamental-lemma",
+   "name": "Fundamental lemma",
+   "field": "NT",
+   "posed": 1983,
+   "status": "P",
+   "resolved": 2008
+  },
+  {
+   "id": "furstenberg-conjecture-x2-x3",
+   "name": "Furstenberg conjecture (x2 x3)",
+   "field": "DS",
+   "posed": 1967,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "furedi-hajnal-conjecture",
+   "name": "Füredi-Hajnal conjecture",
+   "field": "COMB",
+   "posed": 1992,
+   "status": "P",
+   "resolved": 2003
+  },
+  {
+   "id": "g-conjecture",
+   "name": "g-conjecture",
+   "field": "COMB",
+   "posed": 1971,
+   "status": "P",
+   "resolved": 2018
+  },
+  {
+   "id": "gaboriau-fixed-price-problem",
+   "name": "Gaboriau fixed price problem",
+   "field": "DS",
+   "posed": 2000,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "gal-conjecture",
+   "name": "Gal conjecture",
+   "field": "COMB",
+   "posed": 2005,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "gallai-conjecture",
+   "name": "Gallai conjecture",
+   "field": "COMB",
+   "posed": 1968,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "ganea-conjecture",
+   "name": "Ganea conjecture",
+   "field": "TOP",
+   "posed": 1971,
+   "status": "D",
+   "resolved": 1998
+  },
+  {
+   "id": "gasca-maeztu-conjecture",
+   "name": "Gasca-Maeztu conjecture",
+   "field": "AN",
+   "posed": 1982,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "gauss-circle-problem",
+   "name": "Gauss circle problem",
+   "field": "NT",
+   "posed": 1834,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "gauss-class-number-problem",
+   "name": "Gauss class number problem",
+   "field": "NT",
+   "posed": 1801,
+   "status": "P",
+   "resolved": 1983
+  },
+  {
+   "id": "gaussian-correlation-conjecture",
+   "name": "Gaussian correlation conjecture",
+   "field": "PROB",
+   "posed": 1955,
+   "status": "P",
+   "resolved": 2014
+  },
+  {
+   "id": "gaussian-product-inequality-conjecture",
+   "name": "Gaussian product inequality conjecture",
+   "field": "PROB",
+   "posed": 1998,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "gelfand-kirillov-conjecture",
+   "name": "Gelfand-Kirillov conjecture",
+   "field": "ALG",
+   "posed": 1966,
+   "status": "D",
+   "resolved": 1995
+  },
+  {
+   "id": "generalized-lower-bound-conjecture",
+   "name": "Generalized lower bound conjecture",
+   "field": "COMB",
+   "posed": 1971,
+   "status": "P",
+   "resolved": 2012
+  },
+  {
+   "id": "generalized-star-height-problem",
+   "name": "Generalized star height problem",
+   "field": "CS",
+   "posed": 1980,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "generating-hypothesis",
+   "name": "Generating hypothesis",
+   "field": "TOP",
+   "posed": 1966,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "generator-problem-von-neumann-algebras",
+   "name": "Generator problem (von Neumann algebras)",
+   "field": "AN",
+   "posed": 1967,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "geometric-langlands-conjecture",
+   "name": "Geometric Langlands conjecture",
+   "field": "AG",
+   "posed": 1987,
+   "status": "P",
+   "resolved": 2024
+  },
+  {
+   "id": "geometrization-conjecture",
+   "name": "Geometrization conjecture",
+   "field": "TOP",
+   "posed": 1982,
+   "status": "P",
+   "resolved": 2003
+  },
+  {
+   "id": "geroch-conjecture",
+   "name": "Geroch conjecture",
+   "field": "GEO",
+   "posed": 1975,
+   "status": "P",
+   "resolved": 1979
+  },
+  {
+   "id": "gersten-conjecture",
+   "name": "Gersten conjecture",
+   "field": "AG",
+   "posed": 1973,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "gilbert-pollak-conjecture-steiner-ratio",
+   "name": "Gilbert-Pollak conjecture (Steiner ratio)",
+   "field": "COMB",
+   "posed": 1968,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "gilbreath-conjecture",
+   "name": "Gilbreath conjecture",
+   "field": "NT",
+   "posed": 1958,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "giuga-conjecture",
+   "name": "Giuga conjecture",
+   "field": "NT",
+   "posed": 1950,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "glassey-conjecture",
+   "name": "Glassey conjecture",
+   "field": "PDE",
+   "posed": 1981,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "global-attractor-conjecture",
+   "name": "Global attractor conjecture",
+   "field": "DS",
+   "posed": 1974,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "global-regularity-of-2d-inviscid-boussinesq",
+   "name": "Global regularity of 2D inviscid Boussinesq",
+   "field": "PDE",
+   "posed": null,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "gluck-conjecture",
+   "name": "Gluck conjecture",
+   "field": "GT",
+   "posed": 1985,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "goldbach-conjecture",
+   "name": "Goldbach conjecture",
+   "field": "NT",
+   "posed": 1742,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "goldberg-seymour-conjecture",
+   "name": "Goldberg-Seymour conjecture",
+   "field": "COMB",
+   "posed": 1973,
+   "status": "P",
+   "resolved": 2019
+  },
+  {
+   "id": "goldfeld-conjecture",
+   "name": "Goldfeld conjecture",
+   "field": "NT",
+   "posed": 1979,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "goodman-conjecture-multivalent-coefficients",
+   "name": "Goodman conjecture (multivalent coefficients)",
+   "field": "AN",
+   "posed": 1948,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "gopakumar-vafa-conjecture",
+   "name": "Gopakumar-Vafa conjecture",
+   "field": "AG",
+   "posed": 1998,
+   "status": "P",
+   "resolved": 2021
+  },
+  {
+   "id": "gottschalk-surjunctivity-conjecture",
+   "name": "Gottschalk surjunctivity conjecture",
+   "field": "GT",
+   "posed": 1973,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "gouvea-mazur-conjecture",
+   "name": "Gouvêa-Mazur conjecture",
+   "field": "NT",
+   "posed": null,
+   "status": "D",
+   "resolved": 2004
+  },
+  {
+   "id": "graceful-tree-conjecture",
+   "name": "Graceful tree conjecture",
+   "field": "COMB",
+   "posed": 1967,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "graham-pebbling-conjecture",
+   "name": "Graham pebbling conjecture",
+   "field": "COMB",
+   "posed": 1989,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "graph-isomorphism-problem",
+   "name": "Graph isomorphism problem",
+   "field": "CS",
+   "posed": 1970,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "graph-minor-conjecture-wagner",
+   "name": "Graph minor conjecture (Wagner)",
+   "field": "COMB",
+   "posed": 1970,
+   "status": "P",
+   "resolved": 1987
+  },
+  {
+   "id": "green-conjecture-syzygies",
+   "name": "Green conjecture (syzygies)",
+   "field": "AG",
+   "posed": 1984,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "green-griffiths-lang-conjecture",
+   "name": "Green-Griffiths-Lang conjecture",
+   "field": "AG",
+   "posed": 1979,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "greenberg-conjecture",
+   "name": "Greenberg conjecture",
+   "field": "NT",
+   "posed": 1976,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "greene-krantz-conjecture",
+   "name": "Greene-Krantz conjecture",
+   "field": "AN",
+   "posed": 1993,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "griffiths-conjecture-ample-vector-bundles",
+   "name": "Griffiths conjecture (ample vector bundles)",
+   "field": "AG",
+   "posed": 1969,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "grimm-s-conjecture",
+   "name": "Grimm's conjecture",
+   "field": "NT",
+   "posed": 1969,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "gromov-lawson-rosenberg-conjecture",
+   "name": "Gromov-Lawson-Rosenberg conjecture",
+   "field": "GEO",
+   "posed": 1983,
+   "status": "D",
+   "resolved": 1998
+  },
+  {
+   "id": "gronwall-conjecture-3-webs",
+   "name": "Gronwall conjecture (3-webs)",
+   "field": "GEO",
+   "posed": 1912,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "gross-prasad-conjecture",
+   "name": "Gross-Prasad conjecture",
+   "field": "NT",
+   "posed": 1992,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "gross-stark-conjecture",
+   "name": "Gross-Stark conjecture",
+   "field": "NT",
+   "posed": 1981,
+   "status": "P",
+   "resolved": 2016
+  },
+  {
+   "id": "grothendieck-problem-on-profinite-completions",
+   "name": "Grothendieck problem on profinite completions",
+   "field": "GT",
+   "posed": 1970,
+   "status": "D",
+   "resolved": 2004
+  },
+  {
+   "id": "grothendieck-katz-p-curvature-conjecture",
+   "name": "Grothendieck-Katz p-curvature conjecture",
+   "field": "AG",
+   "posed": 1972,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "grothendieck-serre-conjecture",
+   "name": "Grothendieck-Serre conjecture",
+   "field": "AG",
+   "posed": 1958,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "group-isomorphism-problem",
+   "name": "Group isomorphism problem",
+   "field": "CS",
+   "posed": 1978,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "growth-factor-in-gaussian-elimination",
+   "name": "Growth factor in Gaussian elimination",
+   "field": "AN",
+   "posed": 1961,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "grunwald-problem",
+   "name": "Grunwald problem",
+   "field": "NT",
+   "posed": 2007,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "guillemin-sternberg-conjecture",
+   "name": "Guillemin-Sternberg conjecture",
+   "field": "GEO",
+   "posed": 1982,
+   "status": "P",
+   "resolved": 1996
+  },
+  {
+   "id": "gyarfas-sumner-conjecture",
+   "name": "Gyárfás-Sumner conjecture",
+   "field": "COMB",
+   "posed": 1975,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hadamard-conjecture",
+   "name": "Hadamard conjecture",
+   "field": "COMB",
+   "posed": 1893,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hadamard-maximal-determinant-problem",
+   "name": "Hadamard maximal determinant problem",
+   "field": "COMB",
+   "posed": 1893,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hadamard-s-problem-on-huygens-principle",
+   "name": "Hadamard's problem on Huygens' principle",
+   "field": "PDE",
+   "posed": 1923,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hadwiger-conjecture-graph-coloring",
+   "name": "Hadwiger conjecture (graph coloring)",
+   "field": "COMB",
+   "posed": 1943,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "hadwiger-covering-conjecture",
+   "name": "Hadwiger covering conjecture",
+   "field": "GEO",
+   "posed": 1957,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hadwiger-nelson-problem",
+   "name": "Hadwiger-Nelson problem",
+   "field": "COMB",
+   "posed": 1950,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "haldane-conjecture",
+   "name": "Haldane conjecture",
+   "field": "MP",
+   "posed": 1983,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hall-conjecture-cubes-and-squares",
+   "name": "Hall conjecture (cubes and squares)",
+   "field": "NT",
+   "posed": 1971,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hall-paige-conjecture",
+   "name": "Hall-Paige conjecture",
+   "field": "GT",
+   "posed": 1955,
+   "status": "P",
+   "resolved": 2009
+  },
+  {
+   "id": "halperin-conjecture",
+   "name": "Halperin conjecture",
+   "field": "TOP",
+   "posed": 1976,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "han-conjecture",
+   "name": "Han conjecture",
+   "field": "ALG",
+   "posed": 2006,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "hanna-neumann-conjecture",
+   "name": "Hanna Neumann conjecture",
+   "field": "GT",
+   "posed": 1957,
+   "status": "P",
+   "resolved": 2011
+  },
+  {
+   "id": "harada-conjectures-blocks",
+   "name": "Harada conjectures (blocks)",
+   "field": "GT",
+   "posed": 1981,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "harary-hill-conjecture",
+   "name": "Harary-Hill conjecture",
+   "field": "COMB",
+   "posed": 1963,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "harder-congruence-conjecture",
+   "name": "Harder congruence conjecture",
+   "field": "NT",
+   "posed": 2003,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hardy-littlewood-prime-tuples-conjecture",
+   "name": "Hardy-Littlewood prime tuples conjecture",
+   "field": "NT",
+   "posed": 1923,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "harmonic-spheres-conjecture",
+   "name": "Harmonic spheres conjecture",
+   "field": "GEO",
+   "posed": 2010,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hartshorne-conjecture",
+   "name": "Hartshorne conjecture",
+   "field": "AG",
+   "posed": 1970,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hasson-conjecture",
+   "name": "Hasson conjecture",
+   "field": "AN",
+   "posed": null,
+   "status": "D",
+   "resolved": 1989
+  },
+  {
+   "id": "hayman-conjecture",
+   "name": "Hayman conjecture",
+   "field": "AN",
+   "posed": 1959,
+   "status": "P",
+   "resolved": 1995
+  },
+  {
+   "id": "hearing-the-shape-of-a-drum",
+   "name": "Hearing the shape of a drum",
+   "field": "PDE",
+   "posed": 1966,
+   "status": "D",
+   "resolved": 1991
+  },
+  {
+   "id": "hecke-orbit-conjecture",
+   "name": "Hecke orbit conjecture",
+   "field": "AG",
+   "posed": 1995,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hedetniemi-conjecture",
+   "name": "Hedetniemi conjecture",
+   "field": "COMB",
+   "posed": 1966,
+   "status": "D",
+   "resolved": 2019
+  },
+  {
+   "id": "heilbronn-triangle-problem",
+   "name": "Heilbronn triangle problem",
+   "field": "GEO",
+   "posed": 1951,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "heron-rota-welsh-conjecture",
+   "name": "Heron-Rota-Welsh conjecture",
+   "field": "COMB",
+   "posed": 1971,
+   "status": "P",
+   "resolved": 2015
+  },
+  {
+   "id": "herzog-schonheim-conjecture",
+   "name": "Herzog-Schönheim conjecture",
+   "field": "GT",
+   "posed": 1974,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hidden-subgroup-problem",
+   "name": "Hidden subgroup problem",
+   "field": "CS",
+   "posed": 1995,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "higman-porc-conjecture",
+   "name": "Higman PORC conjecture",
+   "field": "GT",
+   "posed": 1960,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hilali-conjecture",
+   "name": "Hilali conjecture",
+   "field": "TOP",
+   "posed": 1990,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hilbert-s-eleventh-problem",
+   "name": "Hilbert's eleventh problem",
+   "field": "NT",
+   "posed": 1900,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hilbert-s-fifteenth-problem",
+   "name": "Hilbert's fifteenth problem",
+   "field": "AG",
+   "posed": 1900,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hilbert-s-fourth-problem",
+   "name": "Hilbert's fourth problem",
+   "field": "GEO",
+   "posed": 1900,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hilbert-s-ninth-problem",
+   "name": "Hilbert's ninth problem",
+   "field": "NT",
+   "posed": 1900,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hilbert-s-sixteenth-problem",
+   "name": "Hilbert's sixteenth problem",
+   "field": "DS",
+   "posed": 1900,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hilbert-s-sixth-problem",
+   "name": "Hilbert's sixth problem",
+   "field": "MP",
+   "posed": 1900,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hilbert-s-thirteenth-problem",
+   "name": "Hilbert's thirteenth problem",
+   "field": "AN",
+   "posed": 1900,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hilbert-s-twelfth-problem",
+   "name": "Hilbert's twelfth problem",
+   "field": "NT",
+   "posed": 1900,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hilbert-s-twenty-first-problem",
+   "name": "Hilbert's twenty-first problem",
+   "field": "AN",
+   "posed": 1900,
+   "status": "D",
+   "resolved": 1989
+  },
+  {
+   "id": "hilbert-arnold-problem",
+   "name": "Hilbert-Arnold problem",
+   "field": "DS",
+   "posed": 1985,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hilbert-smith-conjecture",
+   "name": "Hilbert-Smith conjecture",
+   "field": "TOP",
+   "posed": 1941,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "hirsch-conjecture",
+   "name": "Hirsch conjecture",
+   "field": "COMB",
+   "posed": 1957,
+   "status": "D",
+   "resolved": 2010
+  },
+  {
+   "id": "hodge-conjecture",
+   "name": "Hodge conjecture",
+   "field": "AG",
+   "posed": 1950,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hofer-zehnder-conjecture",
+   "name": "Hofer-Zehnder conjecture",
+   "field": "GEO",
+   "posed": 1994,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "homological-mirror-symmetry-conjecture",
+   "name": "Homological mirror symmetry conjecture",
+   "field": "AG",
+   "posed": 1994,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "homotopy-hypothesis",
+   "name": "Homotopy hypothesis",
+   "field": "TOP",
+   "posed": 1983,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "hoop-conjecture",
+   "name": "Hoop conjecture",
+   "field": "MP",
+   "posed": 1972,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hopcroft-s-problem",
+   "name": "Hopcroft's problem",
+   "field": "CS",
+   "posed": 1980,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hopf-conjecture",
+   "name": "Hopf conjecture",
+   "field": "GEO",
+   "posed": 1931,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "horn-conjecture",
+   "name": "Horn conjecture",
+   "field": "ALG",
+   "posed": 1962,
+   "status": "P",
+   "resolved": 1998
+  },
+  {
+   "id": "hoste-conjecture",
+   "name": "Hoste conjecture",
+   "field": "TOP",
+   "posed": 2002,
+   "status": "D",
+   "resolved": 2018
+  },
+  {
+   "id": "hot-spots-conjecture",
+   "name": "Hot spots conjecture",
+   "field": "PDE",
+   "posed": 1974,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "howard-s-conjecture-shear-flow-instability",
+   "name": "Howard's conjecture (shear flow instability)",
+   "field": "PDE",
+   "posed": 1961,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "howe-conjecture-orbital-integrals",
+   "name": "Howe conjecture (orbital integrals)",
+   "field": "NT",
+   "posed": 1973,
+   "status": "P",
+   "resolved": 1989
+  },
+  {
+   "id": "howe-duality-conjecture",
+   "name": "Howe duality conjecture",
+   "field": "NT",
+   "posed": 1979,
+   "status": "P",
+   "resolved": 2014
+  },
+  {
+   "id": "hrt-conjecture",
+   "name": "HRT conjecture",
+   "field": "AN",
+   "posed": 1996,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "huneke-wiegand-conjecture",
+   "name": "Huneke-Wiegand conjecture",
+   "field": "ALG",
+   "posed": 1994,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "huppert-conjecture",
+   "name": "Huppert conjecture",
+   "field": "GT",
+   "posed": 2000,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hurwitz-existence-problem",
+   "name": "Hurwitz existence problem",
+   "field": "TOP",
+   "posed": 1891,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "hyperinvariant-subspace-problem",
+   "name": "Hyperinvariant subspace problem",
+   "field": "AN",
+   "posed": 1970,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "ideal-generation-conjecture",
+   "name": "Ideal generation conjecture",
+   "field": "AG",
+   "posed": 1981,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "igusa-conjecture-on-exponential-sums",
+   "name": "Igusa conjecture on exponential sums",
+   "field": "NT",
+   "posed": 1978,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "iitaka-conjecture",
+   "name": "Iitaka conjecture",
+   "field": "AG",
+   "posed": 1972,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "implicit-graph-conjecture",
+   "name": "Implicit graph conjecture",
+   "field": "COMB",
+   "posed": 1988,
+   "status": "D",
+   "resolved": 2021
+  },
+  {
+   "id": "ingram-conjecture",
+   "name": "Ingram conjecture",
+   "field": "DS",
+   "posed": 1992,
+   "status": "P",
+   "resolved": 2009
+  },
+  {
+   "id": "inscribed-square-problem",
+   "name": "Inscribed square problem",
+   "field": "GEO",
+   "posed": 1911,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "integer-chebyshev-problem",
+   "name": "Integer Chebyshev problem",
+   "field": "NT",
+   "posed": null,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "intersection-graph-conjecture",
+   "name": "Intersection graph conjecture",
+   "field": "TOP",
+   "posed": 1994,
+   "status": "D",
+   "resolved": 1996
+  },
+  {
+   "id": "invariant-subspace-problem",
+   "name": "Invariant subspace problem",
+   "field": "AN",
+   "posed": 1935,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "inverse-conjecture-for-the-gowers-norms",
+   "name": "Inverse conjecture for the Gowers norms",
+   "field": "COMB",
+   "posed": 2005,
+   "status": "P",
+   "resolved": 2010
+  },
+  {
+   "id": "inverse-galois-problem",
+   "name": "Inverse Galois problem",
+   "field": "NT",
+   "posed": 1892,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "ionization-conjecture",
+   "name": "Ionization conjecture",
+   "field": "MP",
+   "posed": 1984,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "irrationality-of-euler-s-constant",
+   "name": "Irrationality of Euler's constant",
+   "field": "NT",
+   "posed": null,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "isomorphism-problem-for-coxeter-groups",
+   "name": "Isomorphism problem for Coxeter groups",
+   "field": "GT",
+   "posed": 1980,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "isomorphism-problem-for-integral-group-rings",
+   "name": "Isomorphism problem for integral group rings",
+   "field": "ALG",
+   "posed": 1940,
+   "status": "D",
+   "resolved": 1998
+  },
+  {
+   "id": "ivrii-conjecture-periodic-billiard-orbits",
+   "name": "Ivrii conjecture (periodic billiard orbits)",
+   "field": "DS",
+   "posed": 1980,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "iwaniec-conjecture-beurling-ahlfors-norm",
+   "name": "Iwaniec conjecture (Beurling-Ahlfors norm)",
+   "field": "AN",
+   "posed": 1982,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "iwasawa-main-conjecture",
+   "name": "Iwasawa main conjecture",
+   "field": "NT",
+   "posed": 1969,
+   "status": "P",
+   "resolved": 1984
+  },
+  {
+   "id": "iwasawa-mu-0-conjecture",
+   "name": "Iwasawa mu=0 conjecture",
+   "field": "NT",
+   "posed": 1959,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "jacobi-bound-conjecture",
+   "name": "Jacobi bound conjecture",
+   "field": "ALG",
+   "posed": 1865,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "jacobian-conjecture",
+   "name": "Jacobian conjecture",
+   "field": "AG",
+   "posed": 1939,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "jacobson-conjecture",
+   "name": "Jacobson conjecture",
+   "field": "ALG",
+   "posed": 1956,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "james-conjecture",
+   "name": "James conjecture",
+   "field": "GT",
+   "posed": 1990,
+   "status": "D",
+   "resolved": 2013
+  },
+  {
+   "id": "jantzen-conjecture",
+   "name": "Jantzen conjecture",
+   "field": "ALG",
+   "posed": 1979,
+   "status": "P",
+   "resolved": 1993
+  },
+  {
+   "id": "jesmanowicz-conjecture",
+   "name": "Jeśmanowicz conjecture",
+   "field": "NT",
+   "posed": 1956,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "k-pi-1-conjecture-for-artin-groups",
+   "name": "K(pi,1) conjecture for Artin groups",
+   "field": "GT",
+   "posed": 1972,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "k-clique-hypothesis",
+   "name": "k-clique hypothesis",
+   "field": "CS",
+   "posed": 2004,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "k-server-conjecture",
+   "name": "k-server conjecture",
+   "field": "CS",
+   "posed": 1988,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "k-set-problem",
+   "name": "k-set problem",
+   "field": "COMB",
+   "posed": 1973,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "kac-conjectures-quiver-representations",
+   "name": "Kac conjectures (quiver representations)",
+   "field": "ALG",
+   "posed": 1982,
+   "status": "P",
+   "resolved": 2012
+  },
+  {
+   "id": "kac-kazhdan-conjecture",
+   "name": "Kac-Kazhdan conjecture",
+   "field": "ALG",
+   "posed": 1979,
+   "status": "P",
+   "resolved": 1988
+  },
+  {
+   "id": "kac-weisfeiler-conjecture",
+   "name": "Kac-Weisfeiler conjecture",
+   "field": "ALG",
+   "posed": 1971,
+   "status": "P",
+   "resolved": 1995
+  },
+  {
+   "id": "kadison-singer-problem",
+   "name": "Kadison-Singer problem",
+   "field": "AN",
+   "posed": 1959,
+   "status": "P",
+   "resolved": 2013
+  },
+  {
+   "id": "kakeya-conjecture",
+   "name": "Kakeya conjecture",
+   "field": "AN",
+   "posed": 1971,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "kaplan-yorke-conjecture",
+   "name": "Kaplan-Yorke conjecture",
+   "field": "DS",
+   "posed": 1979,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "kaplansky-conjecture-automatic-continuity",
+   "name": "Kaplansky conjecture (automatic continuity)",
+   "field": "LOG",
+   "posed": 1948,
+   "status": "I",
+   "resolved": 1976
+  },
+  {
+   "id": "kaplansky-conjectures-group-rings",
+   "name": "Kaplansky conjectures (group rings)",
+   "field": "ALG",
+   "posed": 1956,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "kaplansky-quasitrace-problem",
+   "name": "Kaplansky quasitrace problem",
+   "field": "AN",
+   "posed": 1982,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "karoubi-conjecture-k-theory-of-stable-c-algebras",
+   "name": "Karoubi conjecture (K-theory of stable C*-algebras)",
+   "field": "AN",
+   "posed": 1979,
+   "status": "P",
+   "resolved": 1990
+  },
+  {
+   "id": "kashiwara-vergne-conjecture",
+   "name": "Kashiwara-Vergne conjecture",
+   "field": "ALG",
+   "posed": 1978,
+   "status": "P",
+   "resolved": 2005
+  },
+  {
+   "id": "kato-square-root-problem",
+   "name": "Kato square root problem",
+   "field": "AN",
+   "posed": 1961,
+   "status": "P",
+   "resolved": 2001
+  },
+  {
+   "id": "katok-conjecture-surface-flows",
+   "name": "Katok conjecture (surface flows)",
+   "field": "DS",
+   "posed": null,
+   "status": "D",
+   "resolved": 2005
+  },
+  {
+   "id": "kauffman-harary-conjecture",
+   "name": "Kauffman-Harary conjecture",
+   "field": "TOP",
+   "posed": 1999,
+   "status": "P",
+   "resolved": 2009
+  },
+  {
+   "id": "kawaguchi-silverman-conjecture",
+   "name": "Kawaguchi-Silverman conjecture",
+   "field": "AG",
+   "posed": 2012,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "kazhdan-lusztig-conjecture",
+   "name": "Kazhdan-Lusztig conjecture",
+   "field": "ALG",
+   "posed": 1979,
+   "status": "P",
+   "resolved": 1981
+  },
+  {
+   "id": "keller-conjecture-cube-tilings",
+   "name": "Keller conjecture (cube tilings)",
+   "field": "GEO",
+   "posed": 1930,
+   "status": "D",
+   "resolved": 1992
+  },
+  {
+   "id": "kelly-conjecture-tournament-hamilton-decompositions",
+   "name": "Kelly conjecture (tournament Hamilton decompositions)",
+   "field": "COMB",
+   "posed": 1968,
+   "status": "P",
+   "resolved": 2012
+  },
+  {
+   "id": "kemnitz-conjecture",
+   "name": "Kemnitz conjecture",
+   "field": "COMB",
+   "posed": 1983,
+   "status": "P",
+   "resolved": 2003
+  },
+  {
+   "id": "kepler-conjecture",
+   "name": "Kepler conjecture",
+   "field": "GEO",
+   "posed": 1611,
+   "status": "P",
+   "resolved": 1998
+  },
+  {
+   "id": "kerr-stability-conjecture",
+   "name": "Kerr stability conjecture",
+   "field": "MP",
+   "posed": 1963,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "kervaire-invariant-problem",
+   "name": "Kervaire invariant problem",
+   "field": "TOP",
+   "posed": 1960,
+   "status": "P",
+   "resolved": 2009
+  },
+  {
+   "id": "kervaire-laudenbach-conjecture",
+   "name": "Kervaire-Laudenbach conjecture",
+   "field": "GT",
+   "posed": 1963,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "khavinson-shapiro-conjecture",
+   "name": "Khavinson-Shapiro conjecture",
+   "field": "AN",
+   "posed": 1992,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "kippenhahn-conjecture",
+   "name": "Kippenhahn conjecture",
+   "field": "ALG",
+   "posed": 1951,
+   "status": "D",
+   "resolved": 1983
+  },
+  {
+   "id": "kirillov-conjecture-mirabolic-restriction",
+   "name": "Kirillov conjecture (mirabolic restriction)",
+   "field": "ALG",
+   "posed": 1962,
+   "status": "P",
+   "resolved": 2003
+  },
+  {
+   "id": "kirillov-reshetikhin-conjecture",
+   "name": "Kirillov-Reshetikhin conjecture",
+   "field": "ALG",
+   "posed": 1987,
+   "status": "P",
+   "resolved": 2006
+  },
+  {
+   "id": "kissing-number-problem",
+   "name": "Kissing number problem",
+   "field": "GEO",
+   "posed": 1694,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "klee-measure-problem",
+   "name": "Klee measure problem",
+   "field": "CS",
+   "posed": 1977,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "kls-conjecture",
+   "name": "KLS conjecture",
+   "field": "GEO",
+   "posed": 1995,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "knaster-problem",
+   "name": "Knaster problem",
+   "field": "GEO",
+   "posed": 1947,
+   "status": "D",
+   "resolved": 1998
+  },
+  {
+   "id": "kneser-conjecture",
+   "name": "Kneser conjecture",
+   "field": "COMB",
+   "posed": 1955,
+   "status": "P",
+   "resolved": 1978
+  },
+  {
+   "id": "kneser-poulsen-conjecture",
+   "name": "Kneser-Poulsen conjecture",
+   "field": "GEO",
+   "posed": 1955,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "kneser-tits-conjecture",
+   "name": "Kneser-Tits conjecture",
+   "field": "GT",
+   "posed": 1964,
+   "status": "D",
+   "resolved": 1975
+  },
+  {
+   "id": "kobayashi-conjecture",
+   "name": "Kobayashi conjecture",
+   "field": "AG",
+   "posed": 1970,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "koblitz-conjecture",
+   "name": "Koblitz conjecture",
+   "field": "NT",
+   "posed": 1988,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "kohayakawa-kreuter-conjecture",
+   "name": "Kohayakawa-Kreuter conjecture",
+   "field": "COMB",
+   "posed": 1997,
+   "status": "P",
+   "resolved": 2024
+  },
+  {
+   "id": "koiran-real-tau-conjecture",
+   "name": "Koiran real tau conjecture",
+   "field": "CS",
+   "posed": 2011,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "komlos-conjecture",
+   "name": "Komlós conjecture",
+   "field": "COMB",
+   "posed": 1981,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "kostant-problem",
+   "name": "Kostant problem",
+   "field": "ALG",
+   "posed": 1975,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "kouchnirenko-conjecture",
+   "name": "Kouchnirenko conjecture",
+   "field": "AG",
+   "posed": 1980,
+   "status": "D",
+   "resolved": 2002
+  },
+  {
+   "id": "kreisel-conjecture",
+   "name": "Kreisel conjecture",
+   "field": "LOG",
+   "posed": 1965,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "krw-composition-conjecture",
+   "name": "KRW composition conjecture",
+   "field": "CS",
+   "posed": 1991,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "krzyz-conjecture",
+   "name": "Krzyż conjecture",
+   "field": "AN",
+   "posed": 1968,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "kueker-conjecture",
+   "name": "Kueker conjecture",
+   "field": "LOG",
+   "posed": 1977,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "kung-traub-conjecture",
+   "name": "Kung-Traub conjecture",
+   "field": "AN",
+   "posed": 1974,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "kurepa-left-factorial-conjecture",
+   "name": "Kurepa left factorial conjecture",
+   "field": "NT",
+   "posed": 1971,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "kothe-conjecture",
+   "name": "Köthe conjecture",
+   "field": "ALG",
+   "posed": 1930,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "l-vov-kaplansky-conjecture",
+   "name": "L'vov-Kaplansky conjecture",
+   "field": "ALG",
+   "posed": 1993,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "l-space-conjecture",
+   "name": "L-space conjecture",
+   "field": "TOP",
+   "posed": 2011,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "l-p-maximal-regularity-problem",
+   "name": "L^p maximal regularity problem",
+   "field": "AN",
+   "posed": 1985,
+   "status": "D",
+   "resolved": 2000
+  },
+  {
+   "id": "laitinen-conjecture",
+   "name": "Laitinen conjecture",
+   "field": "TOP",
+   "posed": 1996,
+   "status": "D",
+   "resolved": 2006
+  },
+  {
+   "id": "landau-siegel-zero-problem",
+   "name": "Landau-Siegel zero problem",
+   "field": "NT",
+   "posed": 1935,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "lander-conjecture-difference-sets",
+   "name": "Lander conjecture (difference sets)",
+   "field": "COMB",
+   "posed": 1983,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "landis-conjecture",
+   "name": "Landis conjecture",
+   "field": "PDE",
+   "posed": 1965,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "landsberg-unicorn-problem",
+   "name": "Landsberg unicorn problem",
+   "field": "GEO",
+   "posed": 1996,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "lane-emden-conjecture",
+   "name": "Lane-Emden conjecture",
+   "field": "PDE",
+   "posed": 1981,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "lang-conjectures",
+   "name": "Lang conjectures",
+   "field": "AG",
+   "posed": 1974,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "lang-trotter-conjecture",
+   "name": "Lang-Trotter conjecture",
+   "field": "NT",
+   "posed": 1976,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "lawson-conjecture",
+   "name": "Lawson conjecture",
+   "field": "GEO",
+   "posed": 1970,
+   "status": "P",
+   "resolved": 2012
+  },
+  {
+   "id": "lax-conjecture",
+   "name": "Lax conjecture",
+   "field": "AN",
+   "posed": 1958,
+   "status": "P",
+   "resolved": 2003
+  },
+  {
+   "id": "lazer-mckenna-conjecture",
+   "name": "Lazer-McKenna conjecture",
+   "field": "PDE",
+   "posed": 1985,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "lech-conjecture",
+   "name": "Lech conjecture",
+   "field": "ALG",
+   "posed": 1960,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "legendre-conjecture",
+   "name": "Legendre conjecture",
+   "field": "NT",
+   "posed": null,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "lehel-cycle-partition-conjecture",
+   "name": "Lehel cycle partition conjecture",
+   "field": "COMB",
+   "posed": 1979,
+   "status": "P",
+   "resolved": 2010
+  },
+  {
+   "id": "lehmer-conjecture",
+   "name": "Lehmer conjecture",
+   "field": "NT",
+   "posed": 1933,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "lehmer-s-totient-problem",
+   "name": "Lehmer's totient problem",
+   "field": "NT",
+   "posed": 1932,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "leopoldt-conjecture",
+   "name": "Leopoldt conjecture",
+   "field": "NT",
+   "posed": 1962,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "leray-s-problem-steady-flux",
+   "name": "Leray's problem (steady flux)",
+   "field": "PDE",
+   "posed": 1933,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "lex-plus-powers-conjecture",
+   "name": "Lex-plus-powers conjecture",
+   "field": "ALG",
+   "posed": 1993,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "lieb-thirring-conjecture",
+   "name": "Lieb-Thirring conjecture",
+   "field": "MP",
+   "posed": 1975,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "lindelof-hypothesis",
+   "name": "Lindelöf hypothesis",
+   "field": "NT",
+   "posed": 1908,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "linear-arboricity-conjecture",
+   "name": "Linear arboricity conjecture",
+   "field": "COMB",
+   "posed": 1981,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "linear-independence-hypothesis-zeta-zeros",
+   "name": "Linear independence hypothesis (zeta zeros)",
+   "field": "NT",
+   "posed": 1942,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "linear-search-problem",
+   "name": "Linear search problem",
+   "field": "PROB",
+   "posed": 1963,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "linearization-problem-reductive-group-actions-on-affine-space",
+   "name": "Linearization problem (reductive group actions on affine space)",
+   "field": "AG",
+   "posed": null,
+   "status": "D",
+   "resolved": 1989
+  },
+  {
+   "id": "liouville-problem-for-stationary-navier-stokes",
+   "name": "Liouville problem for stationary Navier-Stokes",
+   "field": "PDE",
+   "posed": 1994,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "lipsman-conjecture",
+   "name": "Lipsman conjecture",
+   "field": "GT",
+   "posed": null,
+   "status": "D",
+   "resolved": 2005
+  },
+  {
+   "id": "list-coloring-conjecture",
+   "name": "List coloring conjecture",
+   "field": "COMB",
+   "posed": 1975,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "littlewood-boundedness-problem",
+   "name": "Littlewood boundedness problem",
+   "field": "DS",
+   "posed": 1968,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "littlewood-conjecture-diophantine-approximation",
+   "name": "Littlewood conjecture (Diophantine approximation)",
+   "field": "NT",
+   "posed": 1930,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "littlewood-conjecture-l1-norm",
+   "name": "Littlewood conjecture (L1 norm)",
+   "field": "AN",
+   "posed": 1948,
+   "status": "P",
+   "resolved": 1981
+  },
+  {
+   "id": "liu-conjecture-diagram-varieties",
+   "name": "Liu conjecture (diagram varieties)",
+   "field": "COMB",
+   "posed": null,
+   "status": "D",
+   "resolved": 2015
+  },
+  {
+   "id": "local-langlands-conjecture",
+   "name": "Local Langlands conjecture",
+   "field": "NT",
+   "posed": 1970,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "local-smoothing-conjecture",
+   "name": "Local smoothing conjecture",
+   "field": "AN",
+   "posed": 1991,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "lockett-conjecture",
+   "name": "Lockett conjecture",
+   "field": "GT",
+   "posed": 1974,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "loebl-komlos-sos-conjecture",
+   "name": "Loebl-Komlós-Sós conjecture",
+   "field": "COMB",
+   "posed": 1995,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "log-brunn-minkowski-conjecture",
+   "name": "Log-Brunn-Minkowski conjecture",
+   "field": "GEO",
+   "posed": 2012,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "log-convex-density-conjecture",
+   "name": "Log-convex density conjecture",
+   "field": "GEO",
+   "posed": 2008,
+   "status": "P",
+   "resolved": 2013
+  },
+  {
+   "id": "log-rank-conjecture",
+   "name": "Log-rank conjecture",
+   "field": "CS",
+   "posed": 1988,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "lonely-runner-conjecture",
+   "name": "Lonely runner conjecture",
+   "field": "COMB",
+   "posed": 1967,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "lovasz-conjecture",
+   "name": "Lovász conjecture",
+   "field": "COMB",
+   "posed": 1969,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "low-degree-conjecture",
+   "name": "Low-degree conjecture",
+   "field": "CS",
+   "posed": 2018,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "lusztig-conjecture",
+   "name": "Lusztig conjecture",
+   "field": "ALG",
+   "posed": 1980,
+   "status": "D",
+   "resolved": 2013
+  },
+  {
+   "id": "macdonald-conjectures",
+   "name": "Macdonald conjectures",
+   "field": "COMB",
+   "posed": 1982,
+   "status": "P",
+   "resolved": 2000
+  },
+  {
+   "id": "maeda-conjecture",
+   "name": "Maeda conjecture",
+   "field": "NT",
+   "posed": 1997,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "magic-square-of-squares",
+   "name": "Magic square of squares",
+   "field": "NT",
+   "posed": 1984,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "maharam-control-measure-problem",
+   "name": "Maharam control measure problem",
+   "field": "AN",
+   "posed": 1947,
+   "status": "D",
+   "resolved": 2006
+  },
+  {
+   "id": "mahler-3-2-problem",
+   "name": "Mahler 3/2 problem",
+   "field": "NT",
+   "posed": 1968,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "mahler-conjecture-convex-bodies",
+   "name": "Mahler conjecture (convex bodies)",
+   "field": "GEO",
+   "posed": 1939,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "malfatti-problem",
+   "name": "Malfatti problem",
+   "field": "GEO",
+   "posed": 1803,
+   "status": "P",
+   "resolved": 1992
+  },
+  {
+   "id": "malle-conjecture",
+   "name": "Malle conjecture",
+   "field": "NT",
+   "posed": 2002,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "mandelbrot-conjecture-brownian-frontier",
+   "name": "Mandelbrot conjecture (Brownian frontier)",
+   "field": "PROB",
+   "posed": 1982,
+   "status": "P",
+   "resolved": 2000
+  },
+  {
+   "id": "manickam-miklos-singhi-conjecture",
+   "name": "Manickam-Miklós-Singhi conjecture",
+   "field": "COMB",
+   "posed": 1988,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "manin-conjecture-rational-points",
+   "name": "Manin conjecture (rational points)",
+   "field": "NT",
+   "posed": 1989,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "marcus-de-oliveira-conjecture",
+   "name": "Marcus-de Oliveira conjecture",
+   "field": "ALG",
+   "posed": 1973,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "margulis-platonov-conjecture",
+   "name": "Margulis-Platonov conjecture",
+   "field": "GT",
+   "posed": 1979,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "markov-uniqueness-conjecture",
+   "name": "Markov uniqueness conjecture",
+   "field": "NT",
+   "posed": 1913,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "markus-conjecture",
+   "name": "Markus conjecture",
+   "field": "GEO",
+   "posed": 1962,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "markus-yamabe-conjecture",
+   "name": "Markus-Yamabe conjecture",
+   "field": "DS",
+   "posed": 1960,
+   "status": "D",
+   "resolved": 1996
+  },
+  {
+   "id": "martin-conjecture",
+   "name": "Martin conjecture",
+   "field": "LOG",
+   "posed": 1978,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "massey-vanishing-conjecture",
+   "name": "Massey vanishing conjecture",
+   "field": "NT",
+   "posed": 2014,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "mathieu-conjecture",
+   "name": "Mathieu conjecture",
+   "field": "AG",
+   "posed": 1995,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "matrix-mortality-problem",
+   "name": "Matrix mortality problem",
+   "field": "CS",
+   "posed": 1970,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "matrix-multiplication-exponent",
+   "name": "Matrix multiplication exponent",
+   "field": "CS",
+   "posed": 1969,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "matrix-spencer-conjecture",
+   "name": "Matrix Spencer conjecture",
+   "field": "CS",
+   "posed": 2014,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "matroid-secretary-conjecture",
+   "name": "Matroid secretary conjecture",
+   "field": "CS",
+   "posed": 2007,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "maximal-rank-conjecture",
+   "name": "Maximal rank conjecture",
+   "field": "AG",
+   "posed": 1982,
+   "status": "P",
+   "resolved": 2017
+  },
+  {
+   "id": "maxwell-conjecture-on-point-charge-equilibria",
+   "name": "Maxwell conjecture on point-charge equilibria",
+   "field": "MP",
+   "posed": 1873,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "mazur-rotation-problem",
+   "name": "Mazur rotation problem",
+   "field": "AN",
+   "posed": 1932,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "mane-conjecture-generic-lagrangians",
+   "name": "Mañé conjecture (generic Lagrangians)",
+   "field": "DS",
+   "posed": 1996,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "mckay-conjecture",
+   "name": "McKay conjecture",
+   "field": "GT",
+   "posed": 1972,
+   "status": "P",
+   "resolved": 2023
+  },
+  {
+   "id": "mckay-navarro-conjecture",
+   "name": "McKay-Navarro conjecture",
+   "field": "GT",
+   "posed": 2004,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "mds-conjecture",
+   "name": "MDS conjecture",
+   "field": "COMB",
+   "posed": 1955,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "melvin-morton-conjecture",
+   "name": "Melvin-Morton conjecture",
+   "field": "TOP",
+   "posed": 1995,
+   "status": "P",
+   "resolved": 1996
+  },
+  {
+   "id": "meridional-rank-conjecture",
+   "name": "Meridional rank conjecture",
+   "field": "TOP",
+   "posed": 1976,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "merino-welsh-conjecture",
+   "name": "Merino-Welsh conjecture",
+   "field": "COMB",
+   "posed": 1999,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "merit-factor-problem",
+   "name": "Merit factor problem",
+   "field": "COMB",
+   "posed": 1977,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "mertens-conjecture",
+   "name": "Mertens conjecture",
+   "field": "NT",
+   "posed": 1897,
+   "status": "D",
+   "resolved": 1984
+  },
+  {
+   "id": "meyniel-conjecture",
+   "name": "Meyniel conjecture",
+   "field": "COMB",
+   "posed": 1985,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "michael-space-problem",
+   "name": "Michael space problem",
+   "field": "TOP",
+   "posed": 1963,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "michael-s-problem-frechet-algebras",
+   "name": "Michael's problem (Fréchet algebras)",
+   "field": "AN",
+   "posed": 1952,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "middle-levels-conjecture",
+   "name": "Middle levels conjecture",
+   "field": "COMB",
+   "posed": 1983,
+   "status": "P",
+   "resolved": 2014
+  },
+  {
+   "id": "milnor-conjecture-k-theory",
+   "name": "Milnor conjecture (K-theory)",
+   "field": "AG",
+   "posed": 1970,
+   "status": "P",
+   "resolved": 1996
+  },
+  {
+   "id": "milnor-conjecture-ricci-curvature",
+   "name": "Milnor conjecture (Ricci curvature)",
+   "field": "GEO",
+   "posed": 1968,
+   "status": "D",
+   "resolved": 2023
+  },
+  {
+   "id": "milnor-conjecture-torus-knots",
+   "name": "Milnor conjecture (torus knots)",
+   "field": "TOP",
+   "posed": 1968,
+   "status": "P",
+   "resolved": 1993
+  },
+  {
+   "id": "minimum-circuit-size-problem",
+   "name": "Minimum circuit size problem",
+   "field": "CS",
+   "posed": 2000,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "minkowski-conjecture",
+   "name": "Minkowski conjecture",
+   "field": "NT",
+   "posed": 1900,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "mirror-conjecture",
+   "name": "Mirror conjecture",
+   "field": "AG",
+   "posed": 1991,
+   "status": "P",
+   "resolved": 1996
+  },
+  {
+   "id": "mishchenko-fomenko-conjecture",
+   "name": "Mishchenko-Fomenko conjecture",
+   "field": "DS",
+   "posed": 1978,
+   "status": "P",
+   "resolved": 2004
+  },
+  {
+   "id": "mlc-conjecture",
+   "name": "MLC conjecture",
+   "field": "DS",
+   "posed": 1982,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "mnop-conjecture",
+   "name": "MNOP conjecture",
+   "field": "AG",
+   "posed": 2003,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "modified-integer-round-up-conjecture",
+   "name": "Modified integer round-up conjecture",
+   "field": "CS",
+   "posed": 1995,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "modular-isomorphism-problem",
+   "name": "Modular isomorphism problem",
+   "field": "ALG",
+   "posed": 1956,
+   "status": "D",
+   "resolved": 2021
+  },
+  {
+   "id": "mond-conjecture",
+   "name": "Mond conjecture",
+   "field": "AG",
+   "posed": 1991,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "monodromy-conjecture",
+   "name": "Monodromy conjecture",
+   "field": "AG",
+   "posed": 1988,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "monotone-dualization",
+   "name": "Monotone dualization",
+   "field": "CS",
+   "posed": 1995,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "monstrous-moonshine",
+   "name": "Monstrous moonshine",
+   "field": "ALG",
+   "posed": 1979,
+   "status": "P",
+   "resolved": 1992
+  },
+  {
+   "id": "moore-conjecture-homotopy-exponents",
+   "name": "Moore conjecture (homotopy exponents)",
+   "field": "TOP",
+   "posed": 1980,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "mordell-conjecture",
+   "name": "Mordell conjecture",
+   "field": "NT",
+   "posed": 1922,
+   "status": "P",
+   "resolved": 1983
+  },
+  {
+   "id": "mordell-lang-conjecture",
+   "name": "Mordell-Lang conjecture",
+   "field": "AG",
+   "posed": 1965,
+   "status": "P",
+   "resolved": 1994
+  },
+  {
+   "id": "morgan-s-problem",
+   "name": "Morgan's problem",
+   "field": "DS",
+   "posed": 1964,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "morimoto-conjecture",
+   "name": "Morimoto conjecture",
+   "field": "TOP",
+   "posed": 2000,
+   "status": "D",
+   "resolved": 2007
+  },
+  {
+   "id": "morita-conjectures-normal-products",
+   "name": "Morita conjectures (normal products)",
+   "field": "TOP",
+   "posed": 1976,
+   "status": "P",
+   "resolved": 2001
+  },
+  {
+   "id": "morley-conjecture",
+   "name": "Morley conjecture",
+   "field": "LOG",
+   "posed": 1971,
+   "status": "P",
+   "resolved": 1984
+  },
+  {
+   "id": "morrison-kawamata-cone-conjecture",
+   "name": "Morrison-Kawamata cone conjecture",
+   "field": "AG",
+   "posed": 1993,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "morse-conjecture-flows-on-surfaces",
+   "name": "Morse conjecture (flows on surfaces)",
+   "field": "DS",
+   "posed": 1946,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "moser-s-worm-problem",
+   "name": "Moser's worm problem",
+   "field": "GEO",
+   "posed": 1966,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "mouse-set-conjecture",
+   "name": "Mouse set conjecture",
+   "field": "LOG",
+   "posed": 1990,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "moving-sofa-problem",
+   "name": "Moving sofa problem",
+   "field": "GEO",
+   "posed": 1966,
+   "status": "P",
+   "resolved": 2024
+  },
+  {
+   "id": "mues-conjecture",
+   "name": "Mues conjecture",
+   "field": "AN",
+   "posed": 1971,
+   "status": "P",
+   "resolved": 2013
+  },
+  {
+   "id": "mukai-conjecture",
+   "name": "Mukai conjecture",
+   "field": "AG",
+   "posed": 1988,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "mullineux-conjecture",
+   "name": "Mullineux conjecture",
+   "field": "GT",
+   "posed": 1979,
+   "status": "P",
+   "resolved": 1997
+  },
+  {
+   "id": "multiplicity-conjecture-herzog-huneke-srinivasan",
+   "name": "Multiplicity conjecture (Herzog-Huneke-Srinivasan)",
+   "field": "ALG",
+   "posed": 1998,
+   "status": "P",
+   "resolved": 2007
+  },
+  {
+   "id": "mumford-conjecture-moduli-of-curves",
+   "name": "Mumford conjecture (moduli of curves)",
+   "field": "TOP",
+   "posed": 1983,
+   "status": "P",
+   "resolved": 2002
+  },
+  {
+   "id": "mumford-shah-conjecture",
+   "name": "Mumford-Shah conjecture",
+   "field": "PDE",
+   "posed": 1989,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "mumford-tate-conjecture",
+   "name": "Mumford-Tate conjecture",
+   "field": "AG",
+   "posed": 1966,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "murre-conjectures",
+   "name": "Murre conjectures",
+   "field": "AG",
+   "posed": 1993,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "murty-simon-conjecture",
+   "name": "Murty-Simon conjecture",
+   "field": "COMB",
+   "posed": 1968,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "mutually-unbiased-bases-in-dimension-six",
+   "name": "Mutually unbiased bases in dimension six",
+   "field": "COMB",
+   "posed": 1989,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "nagao-conjecture",
+   "name": "Nagao conjecture",
+   "field": "NT",
+   "posed": 1997,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "nagata-conjecture-curves",
+   "name": "Nagata conjecture (curves)",
+   "field": "AG",
+   "posed": 1959,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "nahm-conjecture",
+   "name": "Nahm conjecture",
+   "field": "NT",
+   "posed": 2004,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "naimark-problem",
+   "name": "Naimark problem",
+   "field": "AN",
+   "posed": 1951,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "nakai-conjecture",
+   "name": "Nakai conjecture",
+   "field": "ALG",
+   "posed": 1961,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "nakayama-conjecture",
+   "name": "Nakayama conjecture",
+   "field": "ALG",
+   "posed": 1958,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "nash-problem-arcs",
+   "name": "Nash problem (arcs)",
+   "field": "AG",
+   "posed": 1968,
+   "status": "P",
+   "resolved": 2012
+  },
+  {
+   "id": "navier-stokes-regularity",
+   "name": "Navier-Stokes regularity",
+   "field": "PDE",
+   "posed": 1934,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "neggers-stanley-conjecture",
+   "name": "Neggers-Stanley conjecture",
+   "field": "COMB",
+   "posed": 1978,
+   "status": "D",
+   "resolved": 2004
+  },
+  {
+   "id": "network-coding-conjecture",
+   "name": "Network coding conjecture",
+   "field": "CS",
+   "posed": 2004,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "new-intersection-conjecture",
+   "name": "New intersection conjecture",
+   "field": "ALG",
+   "posed": 1973,
+   "status": "P",
+   "resolved": 1987
+  },
+  {
+   "id": "newman-conjecture-de-bruijn-newman-constant",
+   "name": "Newman conjecture (de Bruijn-Newman constant)",
+   "field": "NT",
+   "posed": 1976,
+   "status": "P",
+   "resolved": 2018
+  },
+  {
+   "id": "newton-s-problem-of-minimal-resistance",
+   "name": "Newton's problem of minimal resistance",
+   "field": "AN",
+   "posed": 1687,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "niho-conjecture",
+   "name": "Niho conjecture",
+   "field": "NT",
+   "posed": null,
+   "status": "D",
+   "resolved": 2007
+  },
+  {
+   "id": "nikiel-conjecture",
+   "name": "Nikiel conjecture",
+   "field": "TOP",
+   "posed": 1986,
+   "status": "P",
+   "resolved": 2001
+  },
+  {
+   "id": "nirenberg-problem",
+   "name": "Nirenberg problem",
+   "field": "GEO",
+   "posed": 1970,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "nirenberg-treves-conjecture",
+   "name": "Nirenberg-Treves conjecture",
+   "field": "PDE",
+   "posed": 1970,
+   "status": "P",
+   "resolved": 2003
+  },
+  {
+   "id": "nitsche-conjecture-harmonic-annuli",
+   "name": "Nitsche conjecture (harmonic annuli)",
+   "field": "AN",
+   "posed": 1962,
+   "status": "P",
+   "resolved": 2009
+  },
+  {
+   "id": "nivat-conjecture",
+   "name": "Nivat conjecture",
+   "field": "CS",
+   "posed": 1997,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "no-three-in-line-problem",
+   "name": "No-three-in-line problem",
+   "field": "COMB",
+   "posed": 1917,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "nonnegative-inverse-eigenvalue-problem",
+   "name": "Nonnegative inverse eigenvalue problem",
+   "field": "ALG",
+   "posed": 1949,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "nonvanishing-conjecture-minimal-model-program",
+   "name": "Nonvanishing conjecture (minimal model program)",
+   "field": "AG",
+   "posed": 1985,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "normal-moore-space-conjecture",
+   "name": "Normal Moore space conjecture",
+   "field": "LOG",
+   "posed": 1937,
+   "status": "I",
+   "resolved": 1980
+  },
+  {
+   "id": "normality-of-pi",
+   "name": "Normality of pi",
+   "field": "NT",
+   "posed": 1909,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "novikov-conjecture",
+   "name": "Novikov conjecture",
+   "field": "TOP",
+   "posed": 1965,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "np-versus-conp",
+   "name": "NP versus coNP",
+   "field": "CS",
+   "posed": 1971,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "oberwolfach-problem",
+   "name": "Oberwolfach problem",
+   "field": "COMB",
+   "posed": 1967,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "oda-s-problem",
+   "name": "Oda's problem",
+   "field": "AG",
+   "posed": 1990,
+   "status": "P",
+   "resolved": 1997
+  },
+  {
+   "id": "odd-perfect-numbers",
+   "name": "Odd perfect numbers",
+   "field": "NT",
+   "posed": null,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "ohba-conjecture",
+   "name": "Ohba conjecture",
+   "field": "COMB",
+   "posed": 2002,
+   "status": "P",
+   "resolved": 2012
+  },
+  {
+   "id": "oliver-p-group-conjecture",
+   "name": "Oliver p-group conjecture",
+   "field": "GT",
+   "posed": 2006,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "olsson-conjecture",
+   "name": "Olsson conjecture",
+   "field": "GT",
+   "posed": 1975,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "online-matrix-vector-multiplication-conjecture",
+   "name": "Online matrix-vector multiplication conjecture",
+   "field": "CS",
+   "posed": 2015,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "onsager-conjecture",
+   "name": "Onsager conjecture",
+   "field": "PDE",
+   "posed": 1949,
+   "status": "P",
+   "resolved": 2016
+  },
+  {
+   "id": "opaque-set-problem",
+   "name": "Opaque set problem",
+   "field": "GEO",
+   "posed": 1916,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "opsut-conjecture",
+   "name": "Opsut conjecture",
+   "field": "COMB",
+   "posed": 1982,
+   "status": "P",
+   "resolved": 2011
+  },
+  {
+   "id": "optimal-proof-systems",
+   "name": "Optimal proof systems",
+   "field": "CS",
+   "posed": 1989,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "optimality-of-marton-s-inner-bound",
+   "name": "Optimality of Marton's inner bound",
+   "field": "CS",
+   "posed": 1979,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "ore-conjecture",
+   "name": "Ore conjecture",
+   "field": "GT",
+   "posed": 1951,
+   "status": "P",
+   "resolved": 2009
+  },
+  {
+   "id": "osserman-conjecture",
+   "name": "Osserman conjecture",
+   "field": "GEO",
+   "posed": 1990,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "overfull-conjecture",
+   "name": "Overfull conjecture",
+   "field": "COMB",
+   "posed": 1986,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "p-versus-bpp",
+   "name": "P versus BPP",
+   "field": "CS",
+   "posed": 1977,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "p-versus-nc",
+   "name": "P versus NC",
+   "field": "CS",
+   "posed": 1979,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "p-versus-np",
+   "name": "P versus NP",
+   "field": "CS",
+   "posed": 1971,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "p-versus-pspace",
+   "name": "P versus PSPACE",
+   "field": "CS",
+   "posed": 1973,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "p-adic-littlewood-conjecture",
+   "name": "p-adic Littlewood conjecture",
+   "field": "NT",
+   "posed": 2004,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "p-matrix-linear-complementarity-problem",
+   "name": "P-matrix linear complementarity problem",
+   "field": "CS",
+   "posed": 1988,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "painleve-conjecture-n-body",
+   "name": "Painlevé conjecture (n-body)",
+   "field": "DS",
+   "posed": 1897,
+   "status": "P",
+   "resolved": 2014
+  },
+  {
+   "id": "painleve-problem",
+   "name": "Painlevé problem",
+   "field": "AN",
+   "posed": 1888,
+   "status": "P",
+   "resolved": 2002
+  },
+  {
+   "id": "pair-correlation-conjecture",
+   "name": "Pair correlation conjecture",
+   "field": "NT",
+   "posed": 1973,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "palis-conjecture",
+   "name": "Palis conjecture",
+   "field": "DS",
+   "posed": 1995,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "parisi-formula",
+   "name": "Parisi formula",
+   "field": "PROB",
+   "posed": 1979,
+   "status": "P",
+   "resolved": 2003
+  },
+  {
+   "id": "parity-conjecture-elliptic-curves",
+   "name": "Parity conjecture (elliptic curves)",
+   "field": "NT",
+   "posed": 1966,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "parity-game-problem",
+   "name": "Parity game problem",
+   "field": "CS",
+   "posed": 1991,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "parshin-conjecture",
+   "name": "Parshin conjecture",
+   "field": "AG",
+   "posed": 1984,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "path-partition-conjecture",
+   "name": "Path partition conjecture",
+   "field": "COMB",
+   "posed": 1981,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "payne-polya-weinberger-conjecture",
+   "name": "Payne-Pólya-Weinberger conjecture",
+   "field": "PDE",
+   "posed": 1955,
+   "status": "P",
+   "resolved": 1991
+  },
+  {
+   "id": "penrose-inequality",
+   "name": "Penrose inequality",
+   "field": "GEO",
+   "posed": 1973,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "peres-cutoff-conjecture",
+   "name": "Peres cutoff conjecture",
+   "field": "PROB",
+   "posed": 2004,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "perfect-1-factorization-conjecture",
+   "name": "Perfect 1-factorization conjecture",
+   "field": "COMB",
+   "posed": 1964,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "period-conjecture",
+   "name": "Period conjecture",
+   "field": "AG",
+   "posed": 1966,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "period-index-problem",
+   "name": "Period-index problem",
+   "field": "AG",
+   "posed": 2001,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "periodic-billiard-orbits-in-triangles",
+   "name": "Periodic billiard orbits in triangles",
+   "field": "DS",
+   "posed": 1775,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "perles-conjecture",
+   "name": "Perles conjecture",
+   "field": "COMB",
+   "posed": null,
+   "status": "D",
+   "resolved": 2002
+  },
+  {
+   "id": "petersen-coloring-conjecture",
+   "name": "Petersen coloring conjecture",
+   "field": "COMB",
+   "posed": 1985,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "petri-conjecture",
+   "name": "Petri conjecture",
+   "field": "AG",
+   "posed": 1925,
+   "status": "P",
+   "resolved": 1982
+  },
+  {
+   "id": "petty-projection-conjecture",
+   "name": "Petty projection conjecture",
+   "field": "GEO",
+   "posed": 1971,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "pfa-consistency-strength",
+   "name": "PFA consistency strength",
+   "field": "LOG",
+   "posed": 1982,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "pierce-birkhoff-conjecture",
+   "name": "Pierce-Birkhoff conjecture",
+   "field": "AG",
+   "posed": 1956,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "pillai-conjecture",
+   "name": "Pillai conjecture",
+   "field": "NT",
+   "posed": 1931,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "pisot-substitution-conjecture",
+   "name": "Pisot substitution conjecture",
+   "field": "DS",
+   "posed": 1982,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "planar-cover-conjecture",
+   "name": "Planar cover conjecture",
+   "field": "COMB",
+   "posed": 1988,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "plank-problem",
+   "name": "Plank problem",
+   "field": "GEO",
+   "posed": 1932,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "planted-clique-conjecture",
+   "name": "Planted clique conjecture",
+   "field": "CS",
+   "posed": 1992,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "poincare-conjecture",
+   "name": "Poincaré conjecture",
+   "field": "TOP",
+   "posed": 1904,
+   "status": "P",
+   "resolved": 2003
+  },
+  {
+   "id": "polynomial-freiman-ruzsa-conjecture",
+   "name": "Polynomial Freiman-Ruzsa conjecture",
+   "field": "COMB",
+   "posed": 1999,
+   "status": "P",
+   "resolved": 2023
+  },
+  {
+   "id": "polynomial-hierarchy-collapse",
+   "name": "Polynomial hierarchy collapse",
+   "field": "CS",
+   "posed": 1972,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "pompeiu-problem",
+   "name": "Pompeiu problem",
+   "field": "PDE",
+   "posed": 1929,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "popov-pommerening-conjecture",
+   "name": "Popov-Pommerening conjecture",
+   "field": "ALG",
+   "posed": 1979,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "positivity-conjecture-cluster-algebras",
+   "name": "Positivity conjecture (cluster algebras)",
+   "field": "ALG",
+   "posed": 2002,
+   "status": "P",
+   "resolved": 2014
+  },
+  {
+   "id": "positivity-problem-linear-recurrences",
+   "name": "Positivity problem (linear recurrences)",
+   "field": "CS",
+   "posed": 1976,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "primes-of-the-form-n-2-1-landau-s-fourth-problem",
+   "name": "Primes of the form n^2+1 (Landau's fourth problem)",
+   "field": "NT",
+   "posed": 1912,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "projective-plane-of-order-10",
+   "name": "Projective plane of order 10",
+   "field": "COMB",
+   "posed": null,
+   "status": "D",
+   "resolved": 1989
+  },
+  {
+   "id": "property-p-conjecture",
+   "name": "Property P conjecture",
+   "field": "TOP",
+   "posed": 1970,
+   "status": "P",
+   "resolved": 2003
+  },
+  {
+   "id": "prouhet-tarry-escott-problem",
+   "name": "Prouhet-Tarry-Escott problem",
+   "field": "NT",
+   "posed": 1851,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "pugh-shub-stable-ergodicity-conjecture",
+   "name": "Pugh-Shub stable ergodicity conjecture",
+   "field": "DS",
+   "posed": 1995,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "pure-semisimplicity-conjecture",
+   "name": "Pure semisimplicity conjecture",
+   "field": "ALG",
+   "posed": 1977,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "polya-conjecture-eigenvalues",
+   "name": "Pólya conjecture (eigenvalues)",
+   "field": "AN",
+   "posed": 1954,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "polya-wiman-conjecture",
+   "name": "Pólya-Wiman conjecture",
+   "field": "AN",
+   "posed": 1914,
+   "status": "P",
+   "resolved": 1990
+  },
+  {
+   "id": "posa-seymour-conjecture",
+   "name": "Pósa-Seymour conjecture",
+   "field": "COMB",
+   "posed": 1963,
+   "status": "P",
+   "resolved": 1998
+  },
+  {
+   "id": "q-dyson-conjecture",
+   "name": "q-Dyson conjecture",
+   "field": "COMB",
+   "posed": 1975,
+   "status": "P",
+   "resolved": 1985
+  },
+  {
+   "id": "qma-versus-qcma",
+   "name": "QMA versus QCMA",
+   "field": "CS",
+   "posed": 2007,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "quantum-pcp-conjecture",
+   "name": "Quantum PCP conjecture",
+   "field": "CS",
+   "posed": 2006,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "quantum-unique-ergodicity",
+   "name": "Quantum unique ergodicity",
+   "field": "DS",
+   "posed": 1994,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "quasiperfect-numbers",
+   "name": "Quasiperfect numbers",
+   "field": "NT",
+   "posed": 1951,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "quillen-conjecture-p-subgroup-complex",
+   "name": "Quillen conjecture (p-subgroup complex)",
+   "field": "ALG",
+   "posed": 1978,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "quillen-lichtenbaum-conjecture",
+   "name": "Quillen-Lichtenbaum conjecture",
+   "field": "AG",
+   "posed": 1973,
+   "status": "P",
+   "resolved": 2008
+  },
+  {
+   "id": "rademacher-conjecture-partial-fractions",
+   "name": "Rademacher conjecture (partial fractions)",
+   "field": "NT",
+   "posed": null,
+   "status": "D",
+   "resolved": 2014
+  },
+  {
+   "id": "rado-conjecture-set-theory",
+   "name": "Rado conjecture (set theory)",
+   "field": "LOG",
+   "posed": 1963,
+   "status": "I",
+   "resolved": 1983
+  },
+  {
+   "id": "ragsdale-conjecture",
+   "name": "Ragsdale conjecture",
+   "field": "AG",
+   "posed": 1906,
+   "status": "D",
+   "resolved": 1993
+  },
+  {
+   "id": "ramanujan-petersson-conjecture",
+   "name": "Ramanujan-Petersson conjecture",
+   "field": "NT",
+   "posed": 1916,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "random-assignment-problem-2-conjecture",
+   "name": "Random assignment problem (ζ(2) conjecture)",
+   "field": "PROB",
+   "posed": 1985,
+   "status": "P",
+   "resolved": 2000
+  },
+  {
+   "id": "random-wave-conjecture",
+   "name": "Random wave conjecture",
+   "field": "AN",
+   "posed": 1977,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "ratios-conjecture-l-functions",
+   "name": "Ratios conjecture (L-functions)",
+   "field": "NT",
+   "posed": 2005,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "rayleigh-conjecture-for-the-clamped-plate",
+   "name": "Rayleigh conjecture for the clamped plate",
+   "field": "PDE",
+   "posed": 1877,
+   "status": "P",
+   "resolved": 1995
+  },
+  {
+   "id": "razumov-stroganov-conjecture",
+   "name": "Razumov-Stroganov conjecture",
+   "field": "COMB",
+   "posed": 2001,
+   "status": "P",
+   "resolved": 2010
+  },
+  {
+   "id": "reay-conjecture",
+   "name": "Reay conjecture",
+   "field": "GEO",
+   "posed": 1979,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "reconstruction-conjecture",
+   "name": "Reconstruction conjecture",
+   "field": "COMB",
+   "posed": 1941,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "reed-conjecture",
+   "name": "Reed conjecture",
+   "field": "COMB",
+   "posed": 1998,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "residual-finiteness-of-hyperbolic-groups",
+   "name": "Residual finiteness of hyperbolic groups",
+   "field": "GT",
+   "posed": 1987,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "restricted-burnside-problem",
+   "name": "Restricted Burnside problem",
+   "field": "GT",
+   "posed": 1940,
+   "status": "P",
+   "resolved": 1989
+  },
+  {
+   "id": "restriction-conjecture",
+   "name": "Restriction conjecture",
+   "field": "AN",
+   "posed": 1967,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "rhodes-type-ii-conjecture",
+   "name": "Rhodes type II conjecture",
+   "field": "ALG",
+   "posed": 1972,
+   "status": "P",
+   "resolved": 1991
+  },
+  {
+   "id": "riemann-hypothesis",
+   "name": "Riemann hypothesis",
+   "field": "NT",
+   "posed": 1859,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "rigidity-of-the-turing-degrees",
+   "name": "Rigidity of the Turing degrees",
+   "field": "LOG",
+   "posed": 1977,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "ringel-conjecture",
+   "name": "Ringel conjecture",
+   "field": "COMB",
+   "posed": 1963,
+   "status": "P",
+   "resolved": 2020
+  },
+  {
+   "id": "road-coloring-problem",
+   "name": "Road coloring problem",
+   "field": "CS",
+   "posed": 1970,
+   "status": "P",
+   "resolved": 2007
+  },
+  {
+   "id": "robbins-conjecture-boolean-algebras",
+   "name": "Robbins conjecture (Boolean algebras)",
+   "field": "LOG",
+   "posed": 1933,
+   "status": "P",
+   "resolved": 1996
+  },
+  {
+   "id": "robbins-problem-optimal-stopping",
+   "name": "Robbins' problem (optimal stopping)",
+   "field": "PROB",
+   "posed": 1990,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "rohrbach-problem",
+   "name": "Rohrbach problem",
+   "field": "NT",
+   "posed": 1937,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "rokhlin-multiple-mixing-problem",
+   "name": "Rokhlin multiple mixing problem",
+   "field": "DS",
+   "posed": 1949,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "ross-s-conjecture-queues",
+   "name": "Ross's conjecture (queues)",
+   "field": "PROB",
+   "posed": 1978,
+   "status": "P",
+   "resolved": 1981
+  },
+  {
+   "id": "rota-conjecture",
+   "name": "Rota conjecture",
+   "field": "COMB",
+   "posed": 1971,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "roudneff-conjecture",
+   "name": "Roudneff conjecture",
+   "field": "COMB",
+   "posed": 1991,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "rudin-conjecture-squares-in-arithmetic-progressions",
+   "name": "Rudin conjecture (squares in arithmetic progressions)",
+   "field": "NT",
+   "posed": 1960,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "ryser-conjecture-hypergraph-covers",
+   "name": "Ryser conjecture (hypergraph covers)",
+   "field": "COMB",
+   "posed": 1971,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "ryser-brualdi-stein-conjecture",
+   "name": "Ryser-Brualdi-Stein conjecture",
+   "field": "COMB",
+   "posed": 1967,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "saari-conjecture",
+   "name": "Saari conjecture",
+   "field": "DS",
+   "posed": 1970,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "sabidussi-compatibility-conjecture",
+   "name": "Sabidussi compatibility conjecture",
+   "field": "COMB",
+   "posed": 1980,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "sakoda-sipser-problem",
+   "name": "Sakoda-Sipser problem",
+   "field": "CS",
+   "posed": 1978,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "sample-compression-conjecture",
+   "name": "Sample compression conjecture",
+   "field": "CS",
+   "posed": 1995,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "sarnak-conjecture",
+   "name": "Sarnak conjecture",
+   "field": "DS",
+   "posed": 2010,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "satisfiability-threshold-conjecture",
+   "name": "Satisfiability threshold conjecture",
+   "field": "CS",
+   "posed": 1992,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "sato-tate-conjecture",
+   "name": "Sato-Tate conjecture",
+   "field": "NT",
+   "posed": 1963,
+   "status": "P",
+   "resolved": 2006
+  },
+  {
+   "id": "sausage-conjecture",
+   "name": "Sausage conjecture",
+   "field": "GEO",
+   "posed": 1975,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "schanuel-conjecture",
+   "name": "Schanuel conjecture",
+   "field": "NT",
+   "posed": 1966,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "scharaschkin-skorobogatov-conjecture",
+   "name": "Scharaschkin-Skorobogatov conjecture",
+   "field": "NT",
+   "posed": 1999,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "schauder-fixed-point-conjecture",
+   "name": "Schauder fixed point conjecture",
+   "field": "AN",
+   "posed": 1935,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "schinzel-hypothesis-h",
+   "name": "Schinzel hypothesis H",
+   "field": "NT",
+   "posed": 1958,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "schoenberg-conjecture-critical-points",
+   "name": "Schoenberg conjecture (critical points)",
+   "field": "AN",
+   "posed": 1986,
+   "status": "P",
+   "resolved": 2003
+  },
+  {
+   "id": "schoenflies-conjecture",
+   "name": "Schoenflies conjecture",
+   "field": "TOP",
+   "posed": 1960,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "scholz-conjecture-addition-chains",
+   "name": "Scholz conjecture (addition chains)",
+   "field": "NT",
+   "posed": 1937,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "schottky-problem",
+   "name": "Schottky problem",
+   "field": "AG",
+   "posed": 1888,
+   "status": "P",
+   "resolved": 1986
+  },
+  {
+   "id": "scott-conjecture-atomic-energy",
+   "name": "Scott conjecture (atomic energy)",
+   "field": "MP",
+   "posed": 1952,
+   "status": "P",
+   "resolved": 1989
+  },
+  {
+   "id": "scott-conjecture-free-groups",
+   "name": "Scott conjecture (free groups)",
+   "field": "GT",
+   "posed": 1978,
+   "status": "P",
+   "resolved": 1992
+  },
+  {
+   "id": "section-conjecture",
+   "name": "Section conjecture",
+   "field": "AG",
+   "posed": 1983,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "segal-conjecture",
+   "name": "Segal conjecture",
+   "field": "TOP",
+   "posed": 1970,
+   "status": "P",
+   "resolved": 1982
+  },
+  {
+   "id": "seifert-conjecture",
+   "name": "Seifert conjecture",
+   "field": "DS",
+   "posed": 1950,
+   "status": "D",
+   "resolved": 1993
+  },
+  {
+   "id": "selberg-eigenvalue-conjecture",
+   "name": "Selberg eigenvalue conjecture",
+   "field": "NT",
+   "posed": 1965,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "sendov-conjecture",
+   "name": "Sendov conjecture",
+   "field": "AN",
+   "posed": 1958,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "sensitivity-conjecture",
+   "name": "Sensitivity conjecture",
+   "field": "CS",
+   "posed": 1992,
+   "status": "P",
+   "resolved": 2019
+  },
+  {
+   "id": "separable-quotient-problem",
+   "name": "Separable quotient problem",
+   "field": "AN",
+   "posed": 1932,
+   "status": "I",
+   "resolved": 2026
+  },
+  {
+   "id": "separating-words-problem",
+   "name": "Separating words problem",
+   "field": "CS",
+   "posed": 1986,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "serre-modularity-conjecture",
+   "name": "Serre modularity conjecture",
+   "field": "NT",
+   "posed": 1987,
+   "status": "P",
+   "resolved": 2008
+  },
+  {
+   "id": "serre-multiplicity-conjectures",
+   "name": "Serre multiplicity conjectures",
+   "field": "ALG",
+   "posed": 1965,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "serre-problem-on-projective-modules",
+   "name": "Serre problem on projective modules",
+   "field": "ALG",
+   "posed": 1955,
+   "status": "P",
+   "resolved": 1976
+  },
+  {
+   "id": "serre-problem-on-stein-fibre-bundles",
+   "name": "Serre problem on Stein fibre bundles",
+   "field": "AN",
+   "posed": null,
+   "status": "D",
+   "resolved": 1977
+  },
+  {
+   "id": "serre-s-conjecture-ii",
+   "name": "Serre's conjecture II",
+   "field": "ALG",
+   "posed": 1962,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "set-cover-conjecture",
+   "name": "Set cover conjecture",
+   "field": "CS",
+   "posed": 2012,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "seymour-second-neighborhood-conjecture",
+   "name": "Seymour second neighborhood conjecture",
+   "field": "COMB",
+   "posed": 1990,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "shafarevich-conjecture",
+   "name": "Shafarevich conjecture",
+   "field": "NT",
+   "posed": 1962,
+   "status": "P",
+   "resolved": 1983
+  },
+  {
+   "id": "shapiro-conjecture-real-schubert-calculus",
+   "name": "Shapiro conjecture (real Schubert calculus)",
+   "field": "AG",
+   "posed": 1993,
+   "status": "P",
+   "resolved": 2005
+  },
+  {
+   "id": "sharifi-conjecture",
+   "name": "Sharifi conjecture",
+   "field": "NT",
+   "posed": 2011,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "sharp-s-conjecture-dualizing-complexes",
+   "name": "Sharp's conjecture (dualizing complexes)",
+   "field": "ALG",
+   "posed": 1979,
+   "status": "P",
+   "resolved": 2002
+  },
+  {
+   "id": "shelah-categoricity-conjecture",
+   "name": "Shelah categoricity conjecture",
+   "field": "LOG",
+   "posed": 1976,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "shelah-conjecture-nip-fields",
+   "name": "Shelah conjecture (NIP fields)",
+   "field": "LOG",
+   "posed": 2005,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "shgh-conjecture",
+   "name": "SHGH conjecture",
+   "field": "AG",
+   "posed": 1986,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "shub-smale-tau-conjecture-smale-s-fourth-problem",
+   "name": "Shub-Smale tau conjecture (Smale's fourth problem)",
+   "field": "CS",
+   "posed": 1995,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "sidorenko-conjecture",
+   "name": "Sidorenko conjecture",
+   "field": "COMB",
+   "posed": 1986,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "similarity-problem",
+   "name": "Similarity problem",
+   "field": "AN",
+   "posed": 1955,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "simple-stochastic-games-in-p",
+   "name": "Simple stochastic games in P",
+   "field": "CS",
+   "posed": 1992,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "sims-conjecture",
+   "name": "Sims conjecture",
+   "field": "GT",
+   "posed": 1967,
+   "status": "P",
+   "resolved": 1983
+  },
+  {
+   "id": "singer-conjecture",
+   "name": "Singer conjecture",
+   "field": "GEO",
+   "posed": 1976,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "singular-cardinals-hypothesis",
+   "name": "Singular cardinals hypothesis",
+   "field": "LOG",
+   "posed": 1970,
+   "status": "I",
+   "resolved": 1977
+  },
+  {
+   "id": "skolem-conjecture-exponential-diophantine-equations",
+   "name": "Skolem conjecture (exponential Diophantine equations)",
+   "field": "NT",
+   "posed": 1937,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "skolem-problem",
+   "name": "Skolem problem",
+   "field": "CS",
+   "posed": 1934,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "slice-ribbon-conjecture",
+   "name": "Slice-ribbon conjecture",
+   "field": "TOP",
+   "posed": 1962,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "slicing-conjecture",
+   "name": "Slicing conjecture",
+   "field": "GEO",
+   "posed": 1986,
+   "status": "P",
+   "resolved": 2024
+  },
+  {
+   "id": "smale-mean-value-conjecture",
+   "name": "Smale mean value conjecture",
+   "field": "AN",
+   "posed": 1981,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "smale-s-fourteenth-problem-lorenz-attractor",
+   "name": "Smale's fourteenth problem (Lorenz attractor)",
+   "field": "DS",
+   "posed": 1998,
+   "status": "P",
+   "resolved": 1999
+  },
+  {
+   "id": "smale-s-ninth-problem-strongly-polynomial-linear-programming",
+   "name": "Smale's ninth problem (strongly polynomial linear programming)",
+   "field": "CS",
+   "posed": 1998,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "smale-s-problem-on-trivial-centralizers",
+   "name": "Smale's problem on trivial centralizers",
+   "field": "DS",
+   "posed": 1967,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "smale-s-seventeenth-problem",
+   "name": "Smale's seventeenth problem",
+   "field": "CS",
+   "posed": 1998,
+   "status": "P",
+   "resolved": 2016
+  },
+  {
+   "id": "smale-s-seventh-problem-points-on-the-sphere",
+   "name": "Smale's seventh problem (points on the sphere)",
+   "field": "GEO",
+   "posed": 1998,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "small-cohen-macaulay-modules-conjecture",
+   "name": "Small Cohen-Macaulay modules conjecture",
+   "field": "ALG",
+   "posed": 1975,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "small-quasi-kernel-conjecture",
+   "name": "Small quasi-kernel conjecture",
+   "field": "COMB",
+   "posed": 1976,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "small-set-expansion-hypothesis",
+   "name": "Small set expansion hypothesis",
+   "field": "CS",
+   "posed": 2010,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "smith-conjecture",
+   "name": "Smith conjecture",
+   "field": "TOP",
+   "posed": 1939,
+   "status": "P",
+   "resolved": 1978
+  },
+  {
+   "id": "smooth-4-dimensional-poincare-conjecture",
+   "name": "Smooth 4-dimensional Poincaré conjecture",
+   "field": "TOP",
+   "posed": 1982,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "snake-in-the-box-problem",
+   "name": "Snake-in-the-box problem",
+   "field": "COMB",
+   "posed": 1958,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "snevily-conjecture",
+   "name": "Snevily conjecture",
+   "field": "COMB",
+   "posed": 1999,
+   "status": "P",
+   "resolved": 2010
+  },
+  {
+   "id": "soficity-problem",
+   "name": "Soficity problem",
+   "field": "GT",
+   "posed": 1999,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "soliton-resolution-conjecture",
+   "name": "Soliton resolution conjecture",
+   "field": "PDE",
+   "posed": 1975,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "specht-problem",
+   "name": "Specht problem",
+   "field": "ALG",
+   "posed": 1950,
+   "status": "P",
+   "resolved": 1987
+  },
+  {
+   "id": "spectral-isometry-conjecture-mathieu",
+   "name": "Spectral isometry conjecture (Mathieu)",
+   "field": "AN",
+   "posed": 2002,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "springer-conjecture",
+   "name": "Springer conjecture",
+   "field": "AN",
+   "posed": 1951,
+   "status": "D",
+   "resolved": 1982
+  },
+  {
+   "id": "sqg-global-regularity",
+   "name": "SQG global regularity",
+   "field": "PDE",
+   "posed": 1994,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "square-root-sum-problem",
+   "name": "Square-root sum problem",
+   "field": "CS",
+   "posed": 1976,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "stability-conjecture",
+   "name": "Stability conjecture",
+   "field": "DS",
+   "posed": 1967,
+   "status": "P",
+   "resolved": 1987
+  },
+  {
+   "id": "stahl-conjecture-kneser-graphs",
+   "name": "Stahl conjecture (Kneser graphs)",
+   "field": "COMB",
+   "posed": 1976,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "standard-conjectures",
+   "name": "Standard conjectures",
+   "field": "AG",
+   "posed": 1968,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "stanley-depth-conjecture",
+   "name": "Stanley depth conjecture",
+   "field": "ALG",
+   "posed": 1982,
+   "status": "D",
+   "resolved": 2016
+  },
+  {
+   "id": "stanley-stembridge-conjecture",
+   "name": "Stanley-Stembridge conjecture",
+   "field": "COMB",
+   "posed": 1993,
+   "status": "P",
+   "resolved": 2024
+  },
+  {
+   "id": "stanley-wilf-conjecture",
+   "name": "Stanley-Wilf conjecture",
+   "field": "COMB",
+   "posed": 1985,
+   "status": "P",
+   "resolved": 2003
+  },
+  {
+   "id": "star-height-problem",
+   "name": "Star height problem",
+   "field": "CS",
+   "posed": 1963,
+   "status": "P",
+   "resolved": 1988
+  },
+  {
+   "id": "stark-conjectures",
+   "name": "Stark conjectures",
+   "field": "NT",
+   "posed": 1971,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "steinberg-conjecture-planar-3-coloring",
+   "name": "Steinberg conjecture (planar 3-coloring)",
+   "field": "COMB",
+   "posed": 1976,
+   "status": "D",
+   "resolved": 2016
+  },
+  {
+   "id": "stokes-conjecture-wave-of-greatest-height",
+   "name": "Stokes conjecture (wave of greatest height)",
+   "field": "PDE",
+   "posed": 1880,
+   "status": "P",
+   "resolved": 1982
+  },
+  {
+   "id": "strange-duality-conjecture",
+   "name": "Strange duality conjecture",
+   "field": "AG",
+   "posed": 1995,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "strassen-direct-sum-conjecture",
+   "name": "Strassen direct sum conjecture",
+   "field": "CS",
+   "posed": 1973,
+   "status": "D",
+   "resolved": 2017
+  },
+  {
+   "id": "strauss-conjecture",
+   "name": "Strauss conjecture",
+   "field": "PDE",
+   "posed": 1981,
+   "status": "P",
+   "resolved": 2004
+  },
+  {
+   "id": "strong-exponential-time-hypothesis",
+   "name": "Strong exponential time hypothesis",
+   "field": "CS",
+   "posed": 1999,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "strong-perfect-graph-conjecture",
+   "name": "Strong perfect graph conjecture",
+   "field": "COMB",
+   "posed": 1961,
+   "status": "P",
+   "resolved": 2002
+  },
+  {
+   "id": "suita-conjecture",
+   "name": "Suita conjecture",
+   "field": "AN",
+   "posed": 1972,
+   "status": "P",
+   "resolved": 2012
+  },
+  {
+   "id": "sum-product-conjecture",
+   "name": "Sum-product conjecture",
+   "field": "COMB",
+   "posed": 1983,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "sumner-universal-tournament-conjecture",
+   "name": "Sumner universal tournament conjecture",
+   "field": "COMB",
+   "posed": 1971,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "sums-of-three-cubes",
+   "name": "Sums of three cubes",
+   "field": "NT",
+   "posed": 1953,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "sunflower-conjecture",
+   "name": "Sunflower conjecture",
+   "field": "COMB",
+   "posed": 1960,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "surface-subgroup-conjecture",
+   "name": "Surface subgroup conjecture",
+   "field": "TOP",
+   "posed": 1980,
+   "status": "P",
+   "resolved": 2009
+  },
+  {
+   "id": "sylvester-conjecture-sums-of-two-cubes",
+   "name": "Sylvester conjecture (sums of two cubes)",
+   "field": "NT",
+   "posed": 1879,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "symplectic-isotopy-problem",
+   "name": "Symplectic isotopy problem",
+   "field": "GEO",
+   "posed": 1985,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "syz-conjecture",
+   "name": "SYZ conjecture",
+   "field": "AG",
+   "posed": 1996,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "sznitman-ballisticity-conjecture",
+   "name": "Sznitman ballisticity conjecture",
+   "field": "PROB",
+   "posed": 2001,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "szpiro-conjecture",
+   "name": "Szpiro conjecture",
+   "field": "NT",
+   "posed": 1981,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "szymanski-conjecture",
+   "name": "Szymanski conjecture",
+   "field": "CS",
+   "posed": 1989,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "szokefalvi-nagy-problem",
+   "name": "Szőkefalvi-Nagy problem",
+   "field": "GEO",
+   "posed": 1954,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "tait-conjectures",
+   "name": "Tait conjectures",
+   "field": "TOP",
+   "posed": 1898,
+   "status": "P",
+   "resolved": 1991
+  },
+  {
+   "id": "tamagawa-number-conjecture",
+   "name": "Tamagawa number conjecture",
+   "field": "NT",
+   "posed": 1990,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "tameness-conjecture",
+   "name": "Tameness conjecture",
+   "field": "TOP",
+   "posed": 1974,
+   "status": "P",
+   "resolved": 2004
+  },
+  {
+   "id": "tammes-problem",
+   "name": "Tammes problem",
+   "field": "GEO",
+   "posed": 1930,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "taniyama-shimura-conjecture",
+   "name": "Taniyama-Shimura conjecture",
+   "field": "NT",
+   "posed": 1957,
+   "status": "P",
+   "resolved": 1999
+  },
+  {
+   "id": "tarski-exponential-function-problem",
+   "name": "Tarski exponential function problem",
+   "field": "LOG",
+   "posed": 1948,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "tarski-problems-free-groups",
+   "name": "Tarski problems (free groups)",
+   "field": "GT",
+   "posed": 1945,
+   "status": "P",
+   "resolved": 2006
+  },
+  {
+   "id": "tarsy-conjecture",
+   "name": "Tarsy conjecture",
+   "field": "ALG",
+   "posed": null,
+   "status": "D",
+   "resolved": 1989
+  },
+  {
+   "id": "tate-conjecture",
+   "name": "Tate conjecture",
+   "field": "AG",
+   "posed": 1963,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "tate-shafarevich-conjecture",
+   "name": "Tate-Shafarevich conjecture",
+   "field": "NT",
+   "posed": 1962,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "tate-voloch-conjecture",
+   "name": "Tate-Voloch conjecture",
+   "field": "NT",
+   "posed": 1996,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "telescope-conjecture",
+   "name": "Telescope conjecture",
+   "field": "TOP",
+   "posed": 1984,
+   "status": "D",
+   "resolved": 2023
+  },
+  {
+   "id": "ten-martini-problem",
+   "name": "Ten martini problem",
+   "field": "MP",
+   "posed": 1981,
+   "status": "P",
+   "resolved": 2005
+  },
+  {
+   "id": "tensor-square-conjecture",
+   "name": "Tensor square conjecture",
+   "field": "ALG",
+   "posed": 2012,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "terai-conjecture",
+   "name": "Terai conjecture",
+   "field": "NT",
+   "posed": 1994,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "terao-conjecture-free-arrangements",
+   "name": "Terao conjecture (free arrangements)",
+   "field": "AG",
+   "posed": 1983,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "termination-of-flips",
+   "name": "Termination of flips",
+   "field": "AG",
+   "posed": 1985,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "ternary-goldbach-conjecture",
+   "name": "Ternary Goldbach conjecture",
+   "field": "NT",
+   "posed": 1742,
+   "status": "P",
+   "resolved": 2013
+  },
+  {
+   "id": "thom-conjecture",
+   "name": "Thom conjecture",
+   "field": "TOP",
+   "posed": 1960,
+   "status": "P",
+   "resolved": 1994
+  },
+  {
+   "id": "thom-gradient-conjecture",
+   "name": "Thom gradient conjecture",
+   "field": "GEO",
+   "posed": 1989,
+   "status": "P",
+   "resolved": 1999
+  },
+  {
+   "id": "thomassen-conjecture",
+   "name": "Thomassen conjecture",
+   "field": "COMB",
+   "posed": 1986,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "thompson-conjecture",
+   "name": "Thompson conjecture",
+   "field": "GT",
+   "posed": 1988,
+   "status": "P",
+   "resolved": 2019
+  },
+  {
+   "id": "thomson-problem",
+   "name": "Thomson problem",
+   "field": "GEO",
+   "posed": 1904,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "thrackle-conjecture",
+   "name": "Thrackle conjecture",
+   "field": "COMB",
+   "posed": 1969,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "tingley-problem",
+   "name": "Tingley problem",
+   "field": "AN",
+   "posed": 1987,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "tits-alternative-for-cat-0-groups",
+   "name": "Tits alternative for CAT(0) groups",
+   "field": "GT",
+   "posed": 1999,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "tits-conjecture-artin-groups",
+   "name": "Tits conjecture (Artin groups)",
+   "field": "GT",
+   "posed": 1983,
+   "status": "P",
+   "resolved": 2000
+  },
+  {
+   "id": "toft-conjecture-totally-odd-k4",
+   "name": "Toft conjecture (totally odd K4)",
+   "field": "COMB",
+   "posed": 1975,
+   "status": "P",
+   "resolved": 1998
+  },
+  {
+   "id": "toms-winter-conjecture",
+   "name": "Toms-Winter conjecture",
+   "field": "AN",
+   "posed": 2008,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "topological-tverberg-conjecture",
+   "name": "Topological Tverberg conjecture",
+   "field": "COMB",
+   "posed": 1979,
+   "status": "D",
+   "resolved": 2015
+  },
+  {
+   "id": "toral-rank-conjecture",
+   "name": "Toral rank conjecture",
+   "field": "TOP",
+   "posed": 1985,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "torsion-conjecture-elliptic-curves",
+   "name": "Torsion conjecture (elliptic curves)",
+   "field": "NT",
+   "posed": 1969,
+   "status": "P",
+   "resolved": 1994
+  },
+  {
+   "id": "total-coloring-conjecture",
+   "name": "Total coloring conjecture",
+   "field": "COMB",
+   "posed": 1965,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "toughness-conjecture",
+   "name": "Toughness conjecture",
+   "field": "COMB",
+   "posed": 1973,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "trace-reconstruction-problem",
+   "name": "Trace reconstruction problem",
+   "field": "CS",
+   "posed": 2004,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "transitive-algebra-problem",
+   "name": "Transitive algebra problem",
+   "field": "AN",
+   "posed": 1967,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "tree-packing-conjecture",
+   "name": "Tree packing conjecture",
+   "field": "COMB",
+   "posed": 1976,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "treves-conjecture-analytic-hypoellipticity",
+   "name": "Treves conjecture (analytic hypoellipticity)",
+   "field": "PDE",
+   "posed": 1999,
+   "status": "D",
+   "resolved": 2016
+  },
+  {
+   "id": "triangular-hilbert-transform-problem",
+   "name": "Triangular Hilbert transform problem",
+   "field": "AN",
+   "posed": 2010,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "triangulation-conjecture",
+   "name": "Triangulation conjecture",
+   "field": "TOP",
+   "posed": 1920,
+   "status": "D",
+   "resolved": 2013
+  },
+  {
+   "id": "tsp-4-3-conjecture",
+   "name": "TSP 4/3 conjecture",
+   "field": "CS",
+   "posed": 1990,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "turan-conjecture-hypergraphs",
+   "name": "Turán conjecture (hypergraphs)",
+   "field": "COMB",
+   "posed": 1941,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "tutte-flow-conjectures",
+   "name": "Tutte flow conjectures",
+   "field": "COMB",
+   "posed": 1954,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "tuza-conjecture",
+   "name": "Tuza conjecture",
+   "field": "COMB",
+   "posed": 1981,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "twin-prime-conjecture",
+   "name": "Twin prime conjecture",
+   "field": "NT",
+   "posed": 1849,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "uct-problem",
+   "name": "UCT problem",
+   "field": "AN",
+   "posed": 1987,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "ulam-floating-body-problem",
+   "name": "Ulam floating body problem",
+   "field": "GEO",
+   "posed": 1935,
+   "status": "D",
+   "resolved": 2020
+  },
+  {
+   "id": "ultimate-l-conjecture",
+   "name": "Ultimate L conjecture",
+   "field": "LOG",
+   "posed": 2010,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "unconditional-basic-sequence-problem",
+   "name": "Unconditional basic sequence problem",
+   "field": "AN",
+   "posed": null,
+   "status": "D",
+   "resolved": 1993
+  },
+  {
+   "id": "unfriendly-partition-conjecture",
+   "name": "Unfriendly partition conjecture",
+   "field": "COMB",
+   "posed": 1990,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "union-closed-sets-conjecture",
+   "name": "Union-closed sets conjecture",
+   "field": "COMB",
+   "posed": 1979,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "unique-games-conjecture",
+   "name": "Unique games conjecture",
+   "field": "CS",
+   "posed": 2002,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "uniqueness-of-tangent-cones-area-minimizing-currents",
+   "name": "Uniqueness of tangent cones (area-minimizing currents)",
+   "field": "GEO",
+   "posed": null,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "universality-conjecture-random-matrices",
+   "name": "Universality conjecture (random matrices)",
+   "field": "PROB",
+   "posed": 1962,
+   "status": "P",
+   "resolved": 2009
+  },
+  {
+   "id": "unknot-recognition",
+   "name": "Unknot recognition",
+   "field": "TOP",
+   "posed": 1961,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "valdivia-question-frechet-spaces",
+   "name": "Valdivia question (Fréchet spaces)",
+   "field": "AN",
+   "posed": null,
+   "status": "D",
+   "resolved": 1995
+  },
+  {
+   "id": "valiant-conjecture-vp-vs-vnp",
+   "name": "Valiant conjecture (VP vs VNP)",
+   "field": "CS",
+   "posed": 1979,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "van-der-waerden-conjecture-permanents",
+   "name": "Van der Waerden conjecture (permanents)",
+   "field": "COMB",
+   "posed": 1926,
+   "status": "P",
+   "resolved": 1980
+  },
+  {
+   "id": "vandiver-conjecture",
+   "name": "Vandiver conjecture",
+   "field": "NT",
+   "posed": 1849,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "vaught-conjecture",
+   "name": "Vaught conjecture",
+   "field": "LOG",
+   "posed": 1961,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "verlinde-conjecture-fusion-rules",
+   "name": "Verlinde conjecture (fusion rules)",
+   "field": "ALG",
+   "posed": 1988,
+   "status": "P",
+   "resolved": 2004
+  },
+  {
+   "id": "viehweg-hyperbolicity-conjecture",
+   "name": "Viehweg hyperbolicity conjecture",
+   "field": "AG",
+   "posed": 2001,
+   "status": "P",
+   "resolved": 2015
+  },
+  {
+   "id": "vinogradov-least-quadratic-nonresidue-conjecture",
+   "name": "Vinogradov least quadratic nonresidue conjecture",
+   "field": "NT",
+   "posed": 1919,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "vinogradov-mean-value-main-conjecture",
+   "name": "Vinogradov mean value main conjecture",
+   "field": "NT",
+   "posed": 1935,
+   "status": "P",
+   "resolved": 2015
+  },
+  {
+   "id": "virasoro-conjecture",
+   "name": "Virasoro conjecture",
+   "field": "AG",
+   "posed": 1997,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "virtual-haken-conjecture",
+   "name": "Virtual Haken conjecture",
+   "field": "TOP",
+   "posed": 1968,
+   "status": "P",
+   "resolved": 2012
+  },
+  {
+   "id": "viterbo-conjecture",
+   "name": "Viterbo conjecture",
+   "field": "GEO",
+   "posed": 2000,
+   "status": "D",
+   "resolved": 2024
+  },
+  {
+   "id": "vizing-2-factor-conjecture",
+   "name": "Vizing 2-factor conjecture",
+   "field": "COMB",
+   "posed": 1965,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "vizing-conjecture",
+   "name": "Vizing conjecture",
+   "field": "COMB",
+   "posed": 1968,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "vizing-planar-graph-conjecture",
+   "name": "Vizing planar graph conjecture",
+   "field": "COMB",
+   "posed": 1965,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "voevodsky-nilpotence-conjecture",
+   "name": "Voevodsky nilpotence conjecture",
+   "field": "AG",
+   "posed": 1995,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "vojta-conjecture",
+   "name": "Vojta conjecture",
+   "field": "NT",
+   "posed": 1987,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "volume-conjecture",
+   "name": "Volume conjecture",
+   "field": "TOP",
+   "posed": 1997,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "von-neumann-conjecture",
+   "name": "Von Neumann conjecture",
+   "field": "GT",
+   "posed": 1957,
+   "status": "D",
+   "resolved": 1979
+  },
+  {
+   "id": "voronoi-conjecture",
+   "name": "Voronoi conjecture",
+   "field": "GEO",
+   "posed": 1908,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "wall-d-2-problem",
+   "name": "Wall D(2) problem",
+   "field": "TOP",
+   "posed": 1965,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "wallace-problem",
+   "name": "Wallace problem",
+   "field": "TOP",
+   "posed": 1953,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "waring-s-problem",
+   "name": "Waring's problem",
+   "field": "NT",
+   "posed": 1770,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "watkins-conjecture",
+   "name": "Watkins conjecture",
+   "field": "NT",
+   "posed": 2002,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "weak-pinsker-conjecture",
+   "name": "Weak Pinsker conjecture",
+   "field": "DS",
+   "posed": 1977,
+   "status": "P",
+   "resolved": 2017
+  },
+  {
+   "id": "webb-conjecture",
+   "name": "Webb conjecture",
+   "field": "GT",
+   "posed": 1987,
+   "status": "P",
+   "resolved": 1998
+  },
+  {
+   "id": "wegner-conjecture-planar-square-coloring",
+   "name": "Wegner conjecture (planar square coloring)",
+   "field": "COMB",
+   "posed": 1977,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "weight-monodromy-conjecture",
+   "name": "Weight-monodromy conjecture",
+   "field": "AG",
+   "posed": 1970,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "weinstein-conjecture",
+   "name": "Weinstein conjecture",
+   "field": "GEO",
+   "posed": 1978,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "weiss-conjecture-locally-primitive-graphs",
+   "name": "Weiss conjecture (locally primitive graphs)",
+   "field": "COMB",
+   "posed": 1978,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "weyl-conjecture-two-term-eigenvalue-asymptotics",
+   "name": "Weyl conjecture (two-term eigenvalue asymptotics)",
+   "field": "PDE",
+   "posed": 1913,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "white-conjecture-toric-ideals-of-matroids",
+   "name": "White conjecture (toric ideals of matroids)",
+   "field": "COMB",
+   "posed": 1980,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "whitehead-asphericity-conjecture",
+   "name": "Whitehead asphericity conjecture",
+   "field": "TOP",
+   "posed": 1941,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "whitney-extension-problem",
+   "name": "Whitney extension problem",
+   "field": "AN",
+   "posed": 1934,
+   "status": "P",
+   "resolved": 2006
+  },
+  {
+   "id": "wilf-conjecture",
+   "name": "Wilf conjecture",
+   "field": "COMB",
+   "posed": 1978,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "willmore-conjecture",
+   "name": "Willmore conjecture",
+   "field": "GEO",
+   "posed": 1965,
+   "status": "P",
+   "resolved": 2012
+  },
+  {
+   "id": "wirsing-problem",
+   "name": "Wirsing problem",
+   "field": "NT",
+   "posed": 1961,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "witsenhausen-counterexample",
+   "name": "Witsenhausen counterexample",
+   "field": "CS",
+   "posed": 1968,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "witten-asymptotic-expansion-conjecture",
+   "name": "Witten asymptotic expansion conjecture",
+   "field": "TOP",
+   "posed": 1989,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "witten-conjecture",
+   "name": "Witten conjecture",
+   "field": "AG",
+   "posed": 1990,
+   "status": "P",
+   "resolved": 1991
+  },
+  {
+   "id": "woodall-conjecture-k-s-t-minor-free-choosability",
+   "name": "Woodall conjecture (K_s,t-minor-free choosability)",
+   "field": "COMB",
+   "posed": null,
+   "status": "D",
+   "resolved": 2022
+  },
+  {
+   "id": "woods-conjecture-lattice-covering",
+   "name": "Woods conjecture (lattice covering)",
+   "field": "NT",
+   "posed": 1972,
+   "status": "D",
+   "resolved": 2017
+  },
+  {
+   "id": "wright-conjecture-delay-logistic-equation",
+   "name": "Wright conjecture (delay logistic equation)",
+   "field": "DS",
+   "posed": 1955,
+   "status": "P",
+   "resolved": 2017
+  },
+  {
+   "id": "yamabe-problem",
+   "name": "Yamabe problem",
+   "field": "GEO",
+   "posed": 1960,
+   "status": "P",
+   "resolved": 1984
+  },
+  {
+   "id": "yamashita-conjecture",
+   "name": "Yamashita conjecture",
+   "field": "AN",
+   "posed": 1990,
+   "status": "P",
+   "resolved": 2013
+  },
+  {
+   "id": "yang-mills-mass-gap",
+   "name": "Yang-Mills mass gap",
+   "field": "MP",
+   "posed": 1954,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "yau-conjectures",
+   "name": "Yau conjectures",
+   "field": "GEO",
+   "posed": 1982,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "yau-uniformization-conjecture",
+   "name": "Yau uniformization conjecture",
+   "field": "GEO",
+   "posed": 1974,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "yau-tian-donaldson-conjecture",
+   "name": "Yau-Tian-Donaldson conjecture",
+   "field": "GEO",
+   "posed": 1997,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "zagier-conjecture",
+   "name": "Zagier conjecture",
+   "field": "NT",
+   "posed": 1990,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "zalcman-conjecture",
+   "name": "Zalcman conjecture",
+   "field": "AN",
+   "posed": 1960,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "zarankiewicz-crossing-number-conjecture",
+   "name": "Zarankiewicz crossing number conjecture",
+   "field": "COMB",
+   "posed": 1954,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "zarankiewicz-problem",
+   "name": "Zarankiewicz problem",
+   "field": "COMB",
+   "posed": 1951,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "zaremba-conjecture",
+   "name": "Zaremba conjecture",
+   "field": "NT",
+   "posed": 1971,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "zariski-dense-orbit-conjecture",
+   "name": "Zariski dense orbit conjecture",
+   "field": "DS",
+   "posed": 2008,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "zariski-multiplicity-conjecture",
+   "name": "Zariski multiplicity conjecture",
+   "field": "AG",
+   "posed": 1971,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "zariski-lipman-conjecture",
+   "name": "Zariski-Lipman conjecture",
+   "field": "ALG",
+   "posed": 1965,
+   "status": "D",
+   "resolved": 2026
+  },
+  {
+   "id": "zassenhaus-conjecture",
+   "name": "Zassenhaus conjecture",
+   "field": "ALG",
+   "posed": 1974,
+   "status": "D",
+   "resolved": 2017
+  },
+  {
+   "id": "zauner-s-conjecture",
+   "name": "Zauner's conjecture",
+   "field": "MP",
+   "posed": 1999,
+   "status": "P",
+   "resolved": 2026
+  },
+  {
+   "id": "zeeman-conjecture",
+   "name": "Zeeman conjecture",
+   "field": "TOP",
+   "posed": 1963,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "zero-in-the-spectrum-conjecture",
+   "name": "Zero-in-the-spectrum conjecture",
+   "field": "TOP",
+   "posed": 1990,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "zilber-pink-conjecture",
+   "name": "Zilber-Pink conjecture",
+   "field": "AG",
+   "posed": 2002,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "zimmer-conjecture",
+   "name": "Zimmer conjecture",
+   "field": "DS",
+   "posed": 1986,
+   "status": "P",
+   "resolved": 2016
+  },
+  {
+   "id": "znam-problem",
+   "name": "Znám problem",
+   "field": "NT",
+   "posed": 1972,
+   "status": "P",
+   "resolved": 1983
+  },
+  {
+   "id": "zucker-conjecture",
+   "name": "Zucker conjecture",
+   "field": "AG",
+   "posed": 1982,
+   "status": "P",
+   "resolved": 1987
+  },
+  {
+   "id": "cerny-conjecture",
+   "name": "Černý conjecture",
+   "field": "CS",
+   "posed": 1964,
+   "status": "O",
+   "resolved": null
+  },
+  {
+   "id": "siljak-conjecture",
+   "name": "Šiljak conjecture",
+   "field": "AN",
+   "posed": null,
+   "status": "D",
+   "resolved": 1990
+  },
+  {
+   "id": "soltes-problem",
+   "name": "Šoltés problem",
+   "field": "COMB",
+   "posed": 1991,
+   "status": "O",
+   "resolved": null
+  }
+ ]
+}

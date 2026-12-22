@@ -1,0 +1,35 @@
+{
+  "id": "auslander-reiten-conjecture",
+  "name": "Auslander-Reiten conjecture",
+  "field": "ALG",
+  "posed": 1975,
+  "posed_by": "Maurice Auslander and Idun Reiten",
+  "plain": "In algebra, complicated objects are built by gluing simpler ones together. If a certain object admits no non-trivial gluings with itself or with the basic building block, must it be one of the simplest kind?",
+  "why": "It sat at the centre of a web of linked conjectures about how algebras can be represented by matrices, many of which would have followed from it. No known practical use.",
+  "impact": "theory",
+  "status": "lean",
+  "outcome": "disproved",
+  "result": "An explicit finite-dimensional algebra over a field of characteristic two has a module meeting every condition without being projective. This refutes the conjecture for Artin algebras as usually stated. A companion paper claims Tachikawa's second and the Nakayama conjectures also fail.",
+  "caveat": "The Lean file states the full counterexample, but we found no independent rerun and no comment from specialists. The example lives in characteristic two; whether other settings behave differently is not addressed.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unreleased internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "full",
+      "what": "Explicit counterexample: a non-projective module over a finite-dimensional algebra with all the relevant extension groups zero.",
+      "links": {
+        "announcement": null,
+        "paper": "https://github.com/openai/math/blob/main/preprints/An-explicit-counterexample-to-the-Auslander-Reiten-conjecture-September-23-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/199.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/AuslanderReiten.lean#L70"
+      }
+    }
+  ],
+  "sources": [
+    "https://github.com/openai/math/blob/main/CONTENTS.md",
+    "https://github.com/openai/math/blob/main/preprints/A-counterexample-to-Tachikawas-second-conjecture-September-23-2026/paper.pdf"
+  ],
+  "checked": "2026-12-22"
+}

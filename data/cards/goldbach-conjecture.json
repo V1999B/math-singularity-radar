@@ -1,0 +1,19 @@
+{
+  "id": "goldbach-conjecture",
+  "name": "Goldbach conjecture",
+  "field": "NT",
+  "posed": 1742,
+  "posed_by": "Christian Goldbach",
+  "plain": "Can every even number above 2 be written as the sum of two primes? For example, 10 is 3 + 7 and 28 is 11 + 17.",
+  "why": "It is one of the oldest and simplest questions about how addition and primes interact, and it has driven much of the theory of primes. No known practical use.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": "The weaker version, that odd numbers above 5 are sums of three primes, was proved by Harald Helfgott; it does not imply this one.",
+  "claims": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Goldbach's_conjecture"
+  ],
+  "checked": "2026-12-22"
+}

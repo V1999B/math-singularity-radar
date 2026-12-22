@@ -1,0 +1,37 @@
+{
+  "id": "resolution-of-singularities-in-positive-characteristic",
+  "name": "Resolution of singularities in positive characteristic",
+  "field": "AG",
+  "posed": 1964,
+  "posed_by": "Open after Heisuke Hironaka settled characteristic zero",
+  "plain": "Shapes defined by equations can have sharp points and creases. Can each be seen as the shadow of a smooth shape? Hironaka proved yes for ordinary numbers in 1964; this asks the same for clock-style arithmetic.",
+  "why": "Smoothing a shape first is a standard opening move in algebraic geometry. Without it, many theorems known for ordinary numbers stay out of reach in clock-style arithmetic. No known practical use.",
+  "impact": "theory",
+  "status": "lean",
+  "outcome": "proved",
+  "result": "Every integral variety over a perfect field of positive characteristic, in any dimension, has a proper map from a regular one that changes only the singular points. Perfect fields include finite and algebraically closed ones. A version over the integers is also formalised.",
+  "caveat": "Author unknown. The hosts, Bhatt and Kollár, claim no mathematics and do not vouch for the machine-written explanations. The main formal statement assumes a perfect field. No expert says they have understood the argument.",
+  "claims": [
+    {
+      "who": "Anonymous sender; posted by Bhargav Bhatt and János Kollár",
+      "model": null,
+      "by": "AI",
+      "date": "2026-12-06",
+      "scope": "full",
+      "what": "About 4.5 million lines of Lean proving resolution of singularities. Marked AI on the word of the tracker maintainer; no source we read confirms it.",
+      "links": {
+        "announcement": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+        "paper": "https://hexagonmath.org/2612.02076v2",
+        "code": "https://github.com/CBirkbeck/resolutionOfSingularities",
+        "lean": "https://github.com/CBirkbeck/resolutionOfSingularities/blob/main/Desingularization/SemistableReduction/LocalRefinement/ResolutionOverPerfectFields.lean#L134"
+      }
+    }
+  ],
+  "sources": [
+    "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+    "https://en.wikipedia.org/wiki/Resolution_of_singularities",
+    "https://github.com/CBirkbeck/resolutionOfSingularities/blob/main/Comparator/README.md",
+    "https://officechai.com/ai/anonymous-sender-gives-princeton-mathematicians-a-4-5-million-line-lean-proof-of-resolution-of-singularities-in-positive-characteristic-open-for-60-years/"
+  ],
+  "checked": "2026-12-22"
+}

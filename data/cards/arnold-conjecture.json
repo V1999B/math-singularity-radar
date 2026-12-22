@@ -1,0 +1,63 @@
+{
+  "id": "arnold-conjecture",
+  "name": "Arnold conjecture",
+  "field": "GEO",
+  "posed": 1965,
+  "posed_by": "Vladimir Arnold",
+  "plain": "Stir a closed space using the laws of frictionless mechanics. Must at least as many points end up where they started as any smooth height function on that space has peaks, valleys and passes?",
+  "why": "It launched much of modern symplectic geometry, the mathematics behind classical mechanics, including the widely used tool called Floer homology. No known practical use.",
+  "impact": "theory",
+  "status": "expert",
+  "outcome": "disproved",
+  "result": "The strong form, stated here, is false: motions exist with two fixed points on a product of two spheres and three on a quadric threefold, one fewer than predicted. OpenAI also claims failures when fixed points are non-degenerate. The weaker homological form, proved in the 1990s, stands.",
+  "caveat": "Experts Blakey and Krutowski accept and extend the degenerate counterexamples. OpenAI's non-degenerate counterexample is outside its Lean file, and we found no independent check of it.",
+  "claims": [
+    {
+      "who": "Hao Jiao",
+      "model": "ChatGPT 6 Astra",
+      "by": "human+AI",
+      "date": "2026-09-27",
+      "scope": "full",
+      "what": "Smooth Hamiltonian motion of a product of two equal spheres with only two fixed points, where three were predicted.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2609.33626",
+        "code": null,
+        "lean": null
+      }
+    },
+    {
+      "who": "OpenAI",
+      "model": "unreleased internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "full",
+      "what": "Motion of the complex quadric threefold with three fixed points, where every smooth function has at least four critical points.",
+      "links": {
+        "announcement": null,
+        "paper": "https://github.com/openai/math/blob/main/preprints/A-degenerate-counterexample-to-the-critical-number-Arnold-bound-September-23-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/347.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/ArnoldCounterexample.lean"
+      }
+    },
+    {
+      "who": "OpenAI",
+      "model": "unreleased internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "variant",
+      "what": "Twelve-dimensional examples violating the non-degenerate (Morse number) version; not in Lean.",
+      "links": {
+        "announcement": null,
+        "paper": "https://github.com/openai/math/blob/main/preprints/A-nondegenerate-counterexample-to-the-Morse-number-Arnold-bound-September-23-2026/paper.pdf",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://arxiv.org/abs/2611.09694",
+    "https://en.wikipedia.org/wiki/Arnold_conjecture"
+  ],
+  "checked": "2026-12-22"
+}

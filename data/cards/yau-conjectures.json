@@ -1,0 +1,49 @@
+{
+  "id": "yau-conjectures",
+  "name": "Yau conjectures",
+  "field": "GEO",
+  "posed": 1982,
+  "posed_by": "Shing-Tung Yau",
+  "plain": "A list of questions about curved spaces: how many soap-film-like surfaces they contain, how vibration patterns divide them up, and when curvature alone fixes a space's overall shape.",
+  "why": "The list has steered research on curved spaces for four decades and led to new methods for solving geometric equations. The questions concern pure geometry; no known practical use.",
+  "impact": "theory",
+  "status": "partial",
+  "outcome": "resolved",
+  "result": "This is a list, not one problem. Antoine Song proved in 2018 that closed three-dimensional spaces contain infinitely many minimal surfaces. In 2026 OpenAI claimed proofs of the uniformization conjecture and the nodal upper bound on surfaces, and counterexamples to that bound in dimensions three to five.",
+  "caveat": "The nodal results have Lean proofs, but the uniformization paper has none. We found no expert review of either. Many other questions on Yau's list remain open.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unreleased internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "partial",
+      "what": "Smooth counterexamples to the upper bound in the nodal set conjecture in dimensions three and four; companion papers cover surfaces and dimension five.",
+      "links": {
+        "announcement": null,
+        "paper": "https://github.com/openai/math/blob/main/preprints/Smooth-counterexamples-to-Yaus-nodal-upper-bound-in-dimensions-three-and-four-September-23-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/350.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/SmoothYau.lean"
+      }
+    },
+    {
+      "who": "OpenAI",
+      "model": "unreleased internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "partial",
+      "what": "Paper claiming the uniformization conjecture for positively curved complete Kähler manifolds; no Lean proof.",
+      "links": {
+        "announcement": null,
+        "paper": "https://github.com/openai/math/blob/main/preprints/Uniformization-of-complete-Kahler-manifolds-with-positive-bisectional-curvature-September-23-2026/paper.pdf",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yau's_conjecture",
+    "https://github.com/openai/math/blob/main/CONTENTS.md"
+  ],
+  "checked": "2026-12-22"
+}

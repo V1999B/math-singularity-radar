@@ -1,0 +1,19 @@
+{
+  "id": "corona-problem",
+  "name": "Corona problem",
+  "field": "AN",
+  "posed": 1941,
+  "posed_by": "Shizuo Kakutani",
+  "plain": "Consider bounded smooth-in-the-complex-sense functions on a region. If finitely many of them never get close to zero together, can you always combine them, with coefficients from the same class, to produce the constant 1? Carleson proved yes for the disc in 1962.",
+  "why": "It describes how bounded analytic functions are organized, with links to control theory and operator theory. The cases of the ball and polydisc in several variables are still open.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": null,
+  "claims": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Corona_theorem"
+  ],
+  "checked": "2026-12-22"
+}

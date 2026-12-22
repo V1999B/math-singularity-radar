@@ -1,0 +1,37 @@
+{
+  "id": "finitistic-dimension-conjecture",
+  "name": "Finitistic dimension conjecture",
+  "field": "ALG",
+  "posed": 1960,
+  "posed_by": "Hyman Bass",
+  "plain": "Algebraic structures can be broken into simple \"free\" pieces in stages. For some the process stops, for others it never does. For one fixed finite algebra, is there a ceiling on how many stages the stopping ones can need?",
+  "why": "A whole family of conjectures about finite algebras would have followed from a yes. The no answer has already helped to overturn relatives of the conjecture. It matters inside algebra, with no known practical use.",
+  "impact": "theory",
+  "status": "lean",
+  "outcome": "disproved",
+  "result": "OpenAI built one finite-dimensional algebra over the complex numbers whose finitely generated modules need arbitrarily many stages while still stopping. The full refutation is checked in Lean. In December, Enomoto and Tang gave further, AI-assisted counterexamples covering every field.",
+  "caveat": "Carlos Toledo independently re-ran the Lean check. We found no published expert review of OpenAI's written argument. The December papers are unreviewed preprints and were not checked here in detail.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "full",
+      "what": "A finite-dimensional complex algebra with infinite little finitistic dimension, checked in Lean.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/README.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/An-algebra-of-infinite-little-finitistic-dimension-September-23-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/198.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/LittleFinitistic.lean"
+      }
+    }
+  ],
+  "sources": [
+    "https://mathworld.wolfram.com/LittleFinitisticDimensionConjecture.html",
+    "https://github.com/carlostoledo1891/cert-machine/blob/9814e4c06281e34a113ce853d7d99ccce160b750/certs/openai-math-kernel.json",
+    "https://hexagonmath.org/2612.01488v1",
+    "https://hexagonmath.org/2612.01633v2"
+  ],
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "standard-conjectures",
+  "name": "Standard conjectures",
+  "field": "AG",
+  "posed": 1968,
+  "posed_by": "Alexander Grothendieck",
+  "plain": "Shapes defined by polynomial equations have hidden numerical invariants. These conjectures say that certain key operations on the invariants come from actual sub-shapes.",
+  "why": "They were meant as the foundation for “motives”, a proposed common language for many theories in geometry and number theory. No known practical use.",
+  "impact": "theory",
+  "status": "partial",
+  "outcome": null,
+  "result": "OpenAI claims a proof of the Hodge conjecture for abelian varieties with complex multiplication. Combined with earlier theorems of James Milne, this would give one of the standard conjectures, the positivity (“Hodge type”) one, for all abelian varieties. For general shapes the conjectures stay open.",
+  "caveat": "The Lean proof covers only the complex multiplication theorem, not the consequence for the standard conjectures. We found no named expert check.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "partial",
+      "what": "Claims the Hodge standard conjecture for abelian varieties in every characteristic, as a corollary.",
+      "links": {
+        "announcement": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+        "paper": "https://github.com/openai/math/blob/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf",
+        "code": null,
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/HodgeConjectureCMAbelianVarieties/Challenge.lean"
+      }
+    }
+  ],
+  "sources": [
+    "https://github.com/openai/math/blob/main/lean/docs/032.md",
+    "https://github.com/openai/math/blob/main/CONTENTS.md",
+    "https://en.wikipedia.org/wiki/Standard_conjectures_on_algebraic_cycles"
+  ],
+  "checked": "2026-12-22"
+}

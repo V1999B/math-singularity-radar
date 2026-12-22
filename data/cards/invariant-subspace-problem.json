@@ -1,0 +1,41 @@
+{
+  "id": "invariant-subspace-problem",
+  "name": "Invariant subspace problem",
+  "field": "AN",
+  "posed": 1935,
+  "posed_by": "Attributed to John von Neumann (unpublished, around 1935)",
+  "plain": "Does every linear transformation of an infinite-dimensional Hilbert space leave some proper closed slice of the space (other than a single point) mapped into itself? In finite dimensions the answer is yes; the infinite case stayed open.",
+  "why": "Invariant subspaces are how operators are broken into simpler pieces, so the answer shapes operator theory, a mathematical basis of quantum mechanics. No known practical use.",
+  "impact": "theory",
+  "status": "expert",
+  "outcome": "disproved",
+  "result": "No: an explicit bounded operator on ℓ² whose only closed invariant subspaces are the trivial ones. Lean checks the problem as usually posed, Terence Tao published a motivated explanation, and Catalin Badea a self-contained proof and extensions. Not yet refereed.",
+  "caveat": "Not yet peer reviewed; the expository papers by Tao and Badea are themselves preprints. Lean confirms the short statement file, which readers must still match to the problem by eye.",
+  "claims": [
+    {
+      "who": "Anthropic",
+      "model": "internal Claude research model",
+      "by": "AI",
+      "date": "2026-12-02",
+      "scope": "full",
+      "what": "An operator on ℓ² with no non-trivial closed invariant subspace, built as a limit of perturbed nilpotent blocks, with a full Lean proof.",
+      "links": {
+        "announcement": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
+        "paper": "https://hexagonmath.org/2612.00240v1",
+        "code": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
+        "lean": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/Solution.lean"
+      }
+    }
+  ],
+  "sources": [
+    "https://arxiv.org/abs/2612.21477",
+    "https://hexagonmath.org/2612.00458v1",
+    "https://arxiv.org/abs/2612.11974",
+    "https://arxiv.org/abs/2612.12033",
+    "https://arxiv.org/abs/2612.15738",
+    "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
+    "https://xenospectrum.com/en/claude-invariant-subspace-counterexample/",
+    "https://en.wikipedia.org/wiki/Invariant_subspace_problem"
+  ],
+  "checked": "2026-12-22"
+}

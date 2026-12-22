@@ -1,0 +1,52 @@
+{
+  "id": "matrix-multiplication-exponent",
+  "name": "Matrix multiplication exponent",
+  "field": "CS",
+  "posed": 1969,
+  "posed_by": "Volker Strassen",
+  "plain": "Multiplying two large square grids of numbers the school way takes about n×n×n steps. Strassen showed in 1969 that fewer suffice. How slowly can the number of steps grow as the grids get bigger?",
+  "why": "Matrix multiplication sits inside graphics, simulation, statistics and machine learning, and its growth rate fixes that of many other calculations. The record-setting methods only win at astronomically large sizes, so this does not speed up today's software.",
+  "impact": "indirect",
+  "status": "lean",
+  "outcome": "resolved",
+  "result": "The growth rate is exactly n to the power 9/4 (2.25), over every number system of the field type. Several outside papers re-prove the upper half. The matching lower half, ruling out anything faster, is newer. Lean checks both halves, and also proves that allowing division does not change the exponent.",
+  "caveat": "No published expert verification of the lower bound was found. The paper's explicit lower bound on the number of multiplication and division gates at each matrix size is not covered by the Lean proof.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "partial",
+      "what": "Upper bound: the exponent is at most 9/4 over the complex numbers, down from about 2.3712.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/README.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/107.md",
+        "lean": null
+      }
+    },
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-11-24",
+      "scope": "full",
+      "what": "Matching lower bound, so the exponent equals 9/4 over every field; the exponent is proved in Lean.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/history.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/107.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/MatrixExponent.lean"
+      }
+    }
+  ],
+  "sources": [
+    "https://arxiv.org/abs/2611.09716",
+    "https://arxiv.org/abs/2611.04175",
+    "https://arxiv.org/abs/2610.28627",
+    "https://www.techtimes.com/articles/331575/20261126/openai-claims-matrix-multiplication-exponent-exactly-9-4-lower-bound-lacks-expert-review.htm",
+    "https://en.wikipedia.org/wiki/Computational_complexity_of_matrix_multiplication#Matrix_multiplication_exponent"
+  ],
+  "checked": "2026-12-22"
+}

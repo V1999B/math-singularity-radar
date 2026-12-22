@@ -1,0 +1,4914 @@
+[
+ {
+  "family": "001",
+  "problem": "Milne's rationality conjecture for abelian varieties",
+  "posed": null,
+  "posed_by": "James S. Milne",
+  "class": "full",
+  "plain": "Shows that Hodge classes on abelian varieties, after reduction modulo a prime, pair rationally with divisor products, as Milne predicted, independently of the cohomology theory.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Combined with family 032, gives specialised Hodge classes represented by one rational algebraic cycle in all realisations.",
+  "outside": {
+   "what": "Milne explains how this and family 032 give cases of the Tate, standard and Langlands–Rapoport conjectures and rationality of Frobenius classes.",
+   "url": "https://arxiv.org/abs/2612.32557"
+  }
+ },
+ {
+  "family": "002",
+  "problem": "Birch and Swinnerton-Dyer conjecture (leading-term formula)",
+  "posed": 1965,
+  "posed_by": "Bryan Birch and Peter Swinnerton-Dyer",
+  "class": "part",
+  "plain": "Proves the full Birch and Swinnerton-Dyer formula for elliptic curves over Q whose Selmer group at some prime has corank zero or one.",
+  "radar": "birch-and-swinnerton-dyer-conjecture",
+  "radar_more": [],
+  "note": "Depends on companion OpenAI 2-converse and 2-adic manuscripts; family 386 (December 2026) later claims the rank statement for all curves.",
+  "outside": {
+   "what": "Burungale and Tian expound the odd-prime converse strategy, simplify steps and prove its Galois-cohomological parts at every reduction type.",
+   "url": "https://arxiv.org/abs/2612.09147"
+  }
+ },
+ {
+  "family": "003",
+  "problem": "Quasi-Riemann hypothesis",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Shows that the Riemann zeta function and all Dirichlet L-functions have no zeros with real part above 7/8; a companion excludes Landau–Siegel zeros.",
+  "radar": "quasi-riemann-hypothesis",
+  "radar_more": [
+   "landau-siegel-zero-problem",
+   "vinogradov-least-quadratic-nonresidue-conjecture"
+  ],
+  "note": "The 7/8 paper is Lean-formalised; the 11/12 companion was human-edited. Quanta (19 October 2026) reports specialists largely consider the result correct.",
+  "outside": {
+   "what": "Tao (19 October 2026) sketched Ben Green's simplified proof of the Landau–Siegel part; Kerr and Banks posted further simplifications on arXiv.",
+   "url": "https://terrytao.wordpress.com/2026/10/19/a-sketch-of-the-proof-of-non-existence-of-siegel-zeroes/"
+  }
+ },
+ {
+  "family": "004",
+  "problem": "Hilbert's tenth problem over the rationals",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Shows that no algorithm can decide whether a polynomial equation with integer coefficients has a solution in rational numbers.",
+  "radar": "hilbert-s-tenth-problem-over-q",
+  "radar_more": [],
+  "note": "Xie (arXiv 2610.17090) notes dependence on two unverified OpenAI manuscripts, including 2-adic Fontaine–Mazur modularity (family 010).",
+  "outside": {
+   "what": "Bhargava and Burungale give a Diophantine definition of Z in Q, inspired by OpenAI's approach but not using its 2-converse or Fontaine–Mazur inputs.",
+   "url": "https://arxiv.org/abs/2611.16130"
+  }
+ },
+ {
+  "family": "005",
+  "problem": "Irrationality of Catalan's constant",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Proves that Catalan's constant, the alternating sum of reciprocals of odd squares (about 0.916), is irrational.",
+  "radar": "catalan-constant-irrational",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "006",
+  "problem": "Goldfeld's conjecture",
+  "posed": 1979,
+  "posed_by": "Dorian Goldfeld",
+  "class": "full",
+  "plain": "Among quadratic twists of any elliptic curve over Q, half have analytic rank zero and half rank one; the average analytic rank is one half.",
+  "radar": "goldfeld-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "007",
+  "problem": "Chowla conjecture",
+  "posed": 1965,
+  "posed_by": "Sarvadaman Chowla",
+  "class": "part",
+  "plain": "Proves the two-point case of Chowla's conjecture: correlations of the Liouville function along two fixed linear forms average to zero, with a logarithmic-power saving.",
+  "radar": "chowla-conjecture",
+  "radar_more": [],
+  "note": "Tao (2016) proved the logarithmically averaged two-point case. Vlado Vojdanovski (December 2026) gives a Lean proof for any number of shifts, assuming the Generalised Riemann Hypothesis.",
+  "outside": {
+   "what": "Lichtman proves a stronger error bound for the binary Chowla conjecture, improving the tiny exponent c in OpenAI's bound.",
+   "url": "https://arxiv.org/abs/2611.28392"
+  }
+ },
+ {
+  "family": "008",
+  "problem": "Deligne–Drinfeld conjecture",
+  "posed": 1990,
+  "posed_by": "Pierre Deligne and Vladimir Drinfeld",
+  "class": "full",
+  "plain": "Shows that the Grothendieck–Teichmüller Lie algebra is freely generated by one element in each odd weight 3, 5, 7 and so on.",
+  "radar": "deligne-drinfeld-conjecture",
+  "radar_more": [],
+  "note": "Hirose (arXiv 2610.23719) gave an alternative proof via confluence relations; Enriquez and Schneps posted a further simplification.",
+  "outside": {
+   "what": "Willwacher gives a simplified, more readable version of OpenAI's proof.",
+   "url": "https://arxiv.org/abs/2610.15592"
+  }
+ },
+ {
+  "family": "009",
+  "problem": "Bogomolov–Pop conjecture on birational anabelian reconstruction",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Function fields of transcendence degree at least two over algebraically closed fields are determined by their low-degree Milnor K-theory, and by abelian-by-central pro-ℓ Galois groups.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "010",
+  "problem": "Fontaine–Mazur conjecture (two-dimensional, p = 2)",
+  "posed": 1995,
+  "posed_by": "Jean-Marc Fontaine and Barry Mazur",
+  "class": "part",
+  "plain": "Odd irreducible two-dimensional 2-adic Galois representations of Q arise from Hecke algebras, and geometric ones are modular, with no residual hypotheses.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "011",
+  "problem": "Ford–Konyagin–Luca conjecture on prime factors of shifted primes",
+  "posed": null,
+  "posed_by": "Kevin Ford, Sergei Konyagin and Florian Luca",
+  "class": "full",
+  "plain": "For a random prime p, the sizes of the prime factors of p−1 follow the same Poisson–Dirichlet law as those of a random integer.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Also claims Erdős's conjecture that infinitely many totient values have more than n^(1−ε) preimages.",
+  "outside": null
+ },
+ {
+  "family": "012",
+  "problem": "Erdős–Pomerance conjecture on largest prime factors of consecutive integers",
+  "posed": 1978,
+  "posed_by": "Paul Erdős and Carl Pomerance",
+  "class": "full",
+  "plain": "The largest prime factors of n and n+1 are asymptotically independent; in particular P(n) < P(n+1) for half of all integers n.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Teräväinen (2018) had proved the logarithmic-density version of the density one half statement.",
+  "outside": null
+ },
+ {
+  "family": "013",
+  "problem": "Ostmann's inverse Goldbach conjecture",
+  "posed": null,
+  "posed_by": "Hans-Heinrich Ostmann",
+  "class": "full",
+  "plain": "The set of primes, even after finitely many changes, cannot be written as a sumset A+B with both sets containing at least two elements.",
+  "radar": "ostmann-inverse-goldbach",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "014",
+  "problem": "Restricted geometric Langlands conjecture in positive characteristic",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "Establishes the restricted geometric Langlands equivalence for curves over finite-field closures under characteristic hypotheses, and Ramanujan bounds for generic cuspidal representations over function fields.",
+  "radar": null,
+  "radar_more": [],
+  "note": "The construction of global Arthur enhancements assumes a finite-level Ramanujan–Arthur decomposition.",
+  "outside": null
+ },
+ {
+  "family": "015",
+  "problem": "Equidistribution of periodic torus orbits in higher rank",
+  "posed": null,
+  "posed_by": "Manfred Einsiedler, Elon Lindenstrauss, Philippe Michel and Akshay Venkatesh",
+  "class": "part",
+  "plain": "Shows that complete packets of periodic torus orbits from totally real fields of prime degree at least five, and some quartic and sextic fields, equidistribute.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "016",
+  "problem": "Zilber–Pink conjecture",
+  "posed": null,
+  "posed_by": "Boris Zilber and Richard Pink",
+  "class": "part",
+  "plain": "Proves the Zilber–Pink finiteness statement for subvarieties of abelian varieties over the algebraic numbers, and for Hodge-generic curves in the Siegel modular threefold.",
+  "radar": "zilber-pink-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "017",
+  "problem": "Irrationality measure of π",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Shows π cannot be approximated by fractions p/q better than q^(−2−ε), the generic rate; consequently the Flint Hills series converges.",
+  "radar": "irrationality-exponent-of-pi",
+  "radar_more": [],
+  "note": "Xie (arXiv 2610.17090) flags the nearest prior art for the interpolation argument as needing closer comparison.",
+  "outside": {
+   "what": "Chudnovsky applies the interpolation and determinant method of this preprint to linear forms in logarithms of rationals, with Lean verification.",
+   "url": "https://arxiv.org/abs/2611.30820"
+  }
+ },
+ {
+  "family": "018",
+  "problem": "Margulis–Platonov conjecture",
+  "posed": 1979,
+  "posed_by": "Grigory Margulis and Vladimir Platonov",
+  "class": "full",
+  "plain": "Describes all normal subgroups of the rational points of absolutely almost simple, simply connected algebraic groups over every global field.",
+  "radar": "margulis-platonov-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "019",
+  "problem": "Grothendieck's section conjecture (local p-adic form)",
+  "posed": 1983,
+  "posed_by": "Alexander Grothendieck",
+  "class": "part",
+  "plain": "Rational points on p-adic curves of genus at least two correspond exactly to Galois sections; the global conjecture is proved for modular curves X_0(N), X_1(N).",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "020",
+  "problem": "Squarefree values of quartic polynomials",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Irreducible integer quartic polynomials without a fixed square divisor take squarefree values at the predicted positive proportion of positive integers.",
+  "radar": "squarefree-values-of-quartics",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "021",
+  "problem": "Jacobsthal's quadratic bound question",
+  "posed": 1962,
+  "posed_by": "Ernst Jacobsthal",
+  "class": "full",
+  "plain": "Any Ck² consecutive integers contain one coprime to a given number with k distinct prime factors, removing the logarithmic factor in Iwaniec's bound.",
+  "radar": "jacobsthal-function-quadratic-bound",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "022",
+  "problem": "Inhomogeneous Duffin–Schaeffer conjecture (weak form)",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "For any shift and almost every real x, divergence of the Duffin–Schaeffer series guarantees infinitely many good inhomogeneous rational approximations.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Koukoulopoulos and Maynard (2020) proved the homogeneous Duffin–Schaeffer conjecture.",
+  "outside": null
+ },
+ {
+  "family": "023",
+  "problem": "Patterson's conjecture on cubic Gauss sums",
+  "posed": 1978,
+  "posed_by": "Samuel J. Patterson",
+  "class": "full",
+  "plain": "Sums of normalised cubic Gauss sums over Eisenstein primes of norm up to X grow like a constant times X^(5/6)/log X.",
+  "radar": "patterson-cubic-gauss-sums",
+  "radar_more": [],
+  "note": "Dunn and Radziwiłł had proved this assuming the generalised Riemann hypothesis; this proof is unconditional.",
+  "outside": null
+ },
+ {
+  "family": "024",
+  "problem": "Erdős–Hall question on the number of totient values",
+  "posed": null,
+  "posed_by": "Paul Erdős and Richard Hall",
+  "class": "full",
+  "plain": "Gives an asymptotic formula for the number of distinct values of Euler's totient function up to x; the count scales linearly under dilation.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Ford (1998) had determined the order of magnitude.",
+  "outside": null
+ },
+ {
+  "family": "025",
+  "problem": "Erdős conjecture on short Egyptian fraction representations",
+  "posed": null,
+  "posed_by": "Paul Erdős",
+  "class": "full",
+  "plain": "Every fraction a/b below one is a sum of O(log log b) distinct unit fractions, and this order cannot be improved.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Bloom and van Doorn give a human-written exposition and simplification of the OpenAI proofs on unit fraction representations.",
+   "url": "https://arxiv.org/abs/2611.33241"
+  }
+ },
+ {
+  "family": "026",
+  "problem": "Erdős–Prachar question on large prime gaps",
+  "posed": null,
+  "posed_by": "Paul Erdős and Karl Prachar",
+  "class": "full",
+  "plain": "For any fixed C, a positive proportion of gaps between consecutive primes exceed C times the logarithm of the prime.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "027",
+  "problem": "Litt's question on integral points of character varieties",
+  "posed": null,
+  "posed_by": "Daniel Litt",
+  "class": "part",
+  "plain": "For SL_r character varieties of complex algebraic curves, integral points over a suitable number field are Zariski dense in every component.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "028",
+  "problem": "Gaussian moat problem",
+  "posed": null,
+  "posed_by": "Basil Gordon",
+  "class": "full",
+  "plain": "Shows that one cannot walk to infinity through Gaussian primes using steps of bounded length.",
+  "radar": "gaussian-moat-problem",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "029",
+  "problem": "Artin's primitive root conjecture",
+  "posed": 1927,
+  "posed_by": "Emil Artin",
+  "class": "part",
+  "plain": "For every integer other than −1 and perfect squares, infinitely many primes have it as a primitive root, with an explicit lower-order count.",
+  "radar": "artin-primitive-root-conjecture",
+  "radar_more": [],
+  "note": "Hooley (1967) had proved this under GRH; the predicted density in Artin's conjecture is not claimed.",
+  "outside": null
+ },
+ {
+  "family": "030",
+  "problem": "Modularity of elliptic curves over imaginary quadratic fields",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Proves that every elliptic curve over every imaginary quadratic field is modular, that is, corresponds to an automorphic form.",
+  "radar": "modularity-imaginary-quadratic",
+  "radar_more": [],
+  "note": "Caraiani and Newton (2023) had proved modularity for many such fields and a positive proportion of curves.",
+  "outside": null
+ },
+ {
+  "family": "031",
+  "problem": "Uchida's conjecture on homomorphisms of Galois groups",
+  "posed": null,
+  "posed_by": "Kôji Uchida",
+  "class": "full",
+  "plain": "Every open continuous homomorphism between Galois groups of solvably closed extensions of number fields comes from a unique field embedding.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "032",
+  "problem": "Hodge conjecture",
+  "posed": 1950,
+  "posed_by": "W. V. D. Hodge",
+  "class": "part",
+  "plain": "Proves the rational Hodge conjecture for abelian varieties with complex multiplication; with Milne's work this gives the Tate conjecture for abelian varieties over finite fields.",
+  "radar": "hodge-conjecture",
+  "radar_more": [
+   "standard-conjectures",
+   "tate-conjecture"
+  ],
+  "note": "Three related Hodge manuscripts (abelian eightfolds, K3 products) were withdrawn on 6 October 2026 after a sign error; this manuscript was not.",
+  "outside": {
+   "what": "Milne, who formulated several of the conjectures involved, explains the consequences for the Tate, standard and Langlands–Rapoport conjectures.",
+   "url": "https://arxiv.org/abs/2612.32557"
+  }
+ },
+ {
+  "family": "033",
+  "problem": "Iitaka conjecture on subadditivity of Kodaira dimension",
+  "posed": null,
+  "posed_by": "Shigeru Iitaka",
+  "class": "full",
+  "plain": "Proves Kodaira dimension is subadditive in fibrations, in Campana's orbifold form for Fujiki-class manifolds, together with Popa's inequality involving variation.",
+  "radar": "iitaka-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Fu and Xiao give an analytic proof of Iitaka subadditivity following OpenAI's strategy but avoiding o-minimal geometry.",
+   "url": "https://arxiv.org/abs/2612.28601"
+  }
+ },
+ {
+  "family": "034",
+  "problem": "Abundance conjecture",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "For log canonical pairs with nef adjoint divisor, that divisor is semiample, in every dimension, for compact Kähler spaces and projective varieties.",
+  "radar": "abundance-conjecture",
+  "radar_more": [
+   "nonvanishing-conjecture-minimal-model-program"
+  ],
+  "note": "Depends on logarithmic Iitaka subadditivity (family 033), which Fu and Xiao have also proved analytically. Six Kähler MMP and abundance manuscripts were revised on 7 October 2026 to repair arguments.",
+  "outside": {
+   "what": "Hu, Ji and Liu prove the good minimal model theorem over C, combining OpenAI's nonvanishing argument with the Cao–Păun extension theorem.",
+   "url": "https://arxiv.org/abs/2612.25116"
+  }
+ },
+ {
+  "family": "035",
+  "problem": "Abundance for log canonical threefolds in positive characteristic",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "In characteristic p > 3, proves abundance for log canonical threefold pairs whose nef adjoint divisor has numerical dimension one.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Bernasconi, Witaszek and Xu (arXiv 2610.10439, October 2026) independently proved threefold abundance in characteristic greater than 42.",
+  "outside": null
+ },
+ {
+  "family": "036",
+  "problem": "Generalised abundance for generalised pairs (numerical form)",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "Nef adjoint classes of generalised klt pairs are numerically semiample, and generalised log canonical pairs have minimal models or Mori fibre spaces.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Revised on 7 October 2026 to state the Iitaka, model and contraction inputs explicitly.",
+  "outside": null
+ },
+ {
+  "family": "037",
+  "problem": "Ordinary double point volume-gap conjecture",
+  "posed": null,
+  "posed_by": "Cristiano Spotti and Song Sun",
+  "class": "full",
+  "plain": "Every singular klt point of dimension n has normalised volume at most 2(n−1)^n, with equality exactly for ordinary double points.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "038",
+  "problem": "Fujita's freeness conjecture",
+  "posed": 1985,
+  "posed_by": "Takao Fujita",
+  "class": "full",
+  "plain": "For an ample line bundle L on a smooth projective variety of dimension n, K_X + mL is globally generated for every m ≥ n+1.",
+  "radar": "fujita-conjecture",
+  "radar_more": [],
+  "note": "Previously known up to dimension five.",
+  "outside": null
+ },
+ {
+  "family": "039",
+  "problem": "Nagata's conjecture",
+  "posed": 1959,
+  "posed_by": "Masayoshi Nagata",
+  "class": "full",
+  "plain": "Plane curves of degree d through r ≥ 10 very general points satisfy Σ m_i < d√r; multipoint Seshadri constants are maximal for many points.",
+  "radar": "nagata-conjecture-curves",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Tevelev's lecture notes give an expanded account of what he calls OpenAI's remarkably simple proof; Ito and Laface–Ugaglia also wrote expositions.",
+   "url": "https://arxiv.org/abs/2610.30050"
+  }
+ },
+ {
+  "family": "040",
+  "problem": "Bloch's conjecture on zero-cycles",
+  "posed": 1975,
+  "posed_by": "Spencer Bloch",
+  "class": "full",
+  "plain": "For complex surfaces with no holomorphic two-forms, the Albanese map on degree-zero zero-cycles is an isomorphism.",
+  "radar": "bloch-conjecture-zero-cycles",
+  "radar_more": [],
+  "note": "Combines a new theorem for surfaces with p_g = q = 0 with the classical Bloch–Kas–Lieberman theorem.",
+  "outside": {
+   "what": "François Charles comments on the proof after studying it, describing its strategy and main geometric step; no full verification is stated.",
+   "url": "https://serfatysylvia.github.io/AI-proofs-commentary/charles-irrationality-bloch.html"
+  }
+ },
+ {
+  "family": "041",
+  "problem": "Hyperkähler SYZ conjecture",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "On compact hyperkähler manifolds, nef isotropic line bundles are semiample, giving Lagrangian fibrations; the base of any such projective fibration is projective space.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Hwang (2008) had shown the base is projective space when it is smooth.",
+  "outside": {
+   "what": "Kim summarises the final section of the paper, on the base of Lagrangian fibrations.",
+   "url": "https://arxiv.org/abs/2611.29056"
+  }
+ },
+ {
+  "family": "042",
+  "problem": "Oka property of K3 surfaces",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Proves every complex K3 surface is an Oka manifold, and classifies Oka minimal surfaces of Kodaira dimension zero and of class VII.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "043",
+  "problem": "P = W conjecture for SL_n",
+  "posed": 2012,
+  "posed_by": "Mark de Cataldo, Tamás Hausel and Luca Migliorini",
+  "class": "full",
+  "plain": "Proves that the perverse and weight filtrations agree for fixed-determinant Higgs moduli spaces and character varieties in every coprime rank.",
+  "radar": null,
+  "radar_more": [],
+  "note": "The GL_n case was proved in 2022 by Maulik–Shen and by Hausel–Mellit–Minets–Schiffmann.",
+  "outside": null
+ },
+ {
+  "family": "044",
+  "problem": "Hikita conjecture for quiver varieties",
+  "posed": null,
+  "posed_by": "Tatsuyuki Hikita",
+  "class": "part",
+  "plain": "For Nakajima quiver varieties, identifies equivariant cohomology with the coordinate ring of a fixed-point scheme on the dual Coulomb branch.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "046",
+  "problem": "Shafarevich conjecture on holomorphic convexity",
+  "posed": 1972,
+  "posed_by": "Igor Shafarevich",
+  "class": "full",
+  "plain": "Constructs smooth projective varieties, including a surface, whose universal covers are not holomorphically convex, disproving Shafarevich's conjecture.",
+  "radar": "shafarevich-holomorphic-convexity",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "047",
+  "problem": "Zariski cancellation problem",
+  "posed": 1949,
+  "posed_by": "Oscar Zariski",
+  "class": "full",
+  "plain": "Constructs a complex affine fourfold, not isomorphic to affine four-space, whose product with a line is affine five-space; also disproves Dolgachev–Weisfeiler.",
+  "radar": "cancellation-problem-zariski",
+  "radar_more": [
+   "dolgachev-weisfeiler-conjecture"
+  ],
+  "note": "Gupta (2014) had found counterexamples in positive characteristic. Dimension three over C remains open.",
+  "outside": {
+   "what": "Asok, Dubouloz, Wendt and Wittich systematise and generalise the counterexample to every dimension at least four; Chitayat independently extends it.",
+   "url": "https://arxiv.org/abs/2612.13509"
+  }
+ },
+ {
+  "family": "048",
+  "problem": "Zariski–Lipman conjecture",
+  "posed": 1965,
+  "posed_by": "Joseph Lipman",
+  "class": "full",
+  "plain": "Constructs a singular normal complex affine surface whose tangent sheaf is free, disproving the Zariski–Lipman conjecture in characteristic zero.",
+  "radar": "zariski-lipman-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "049",
+  "problem": "Abhyankar–Sathaye conjecture",
+  "posed": null,
+  "posed_by": "Shreeram Abhyankar and Avinash Sathaye",
+  "class": "full",
+  "plain": "Constructs a four-variable polynomial whose fibres are all affine three-space but which is not a coordinate, disproving Abhyankar–Sathaye and the stable coordinate conjecture.",
+  "radar": "abhyankar-sathaye-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "050",
+  "problem": "Griffiths' positivity conjecture",
+  "posed": 1969,
+  "posed_by": "Phillip Griffiths",
+  "class": "full",
+  "plain": "Constructs ample rank-two vector bundles on P^1 × P^1 that admit no Griffiths-positive Hermitian metric, disproving Griffiths' conjecture.",
+  "radar": "griffiths-conjecture-ample-vector-bundles",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "051",
+  "problem": "Kobayashi's conjecture on canonical ampleness",
+  "posed": 1970,
+  "posed_by": "Shoshichi Kobayashi",
+  "class": "full",
+  "plain": "Every compact Kähler manifold without nonconstant entire curves has ample canonical bundle and is therefore projective.",
+  "radar": "kobayashi-canonical-ampleness",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Iwai gives an exposition of the proof; Zhang offers a reconstruction with new results.",
+   "url": "https://arxiv.org/abs/2611.35597"
+  }
+ },
+ {
+  "family": "052",
+  "problem": "Beauville's splitting conjecture (two summands)",
+  "posed": null,
+  "posed_by": "Arnaud Beauville",
+  "class": "part",
+  "plain": "If the tangent bundle of a compact Kähler manifold splits into two integrable subbundles, the universal cover splits as a product; proves Höring's conjecture.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "053",
+  "problem": "Pixton's conjecture on tautological relations",
+  "posed": null,
+  "posed_by": "Aaron Pixton",
+  "class": "full",
+  "plain": "Exhibits a tautological relation on a moduli space of stable curves that is not in the span of Pixton's relations, in Chow and cohomology.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "054",
+  "problem": "Kuznetsov's rationality conjecture for cubic fourfolds",
+  "posed": 2010,
+  "posed_by": "Alexander Kuznetsov",
+  "class": "full",
+  "plain": "Very general cubic fourfolds of large admissible discriminant are irrational despite having an associated K3 category and Hodge-theoretic K3.",
+  "radar": "kuznetsov-rationality-conjecture",
+  "radar_more": [],
+  "note": "The discriminant threshold is ineffective, so no explicit irrational cubic fourfold is produced.",
+  "outside": null
+ },
+ {
+  "family": "055",
+  "problem": "Existence of Bridgeland stability conditions on Calabi–Yau threefolds",
+  "posed": 2007,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Constructs Bridgeland stability conditions near large volume on every Calabi–Yau threefold, and the Gepner-type stability condition on the quintic predicted by Toda.",
+  "radar": "bridgeland-stability-cy3",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "056",
+  "problem": "Termination of flips",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "Proves that flip sequences terminate for log canonical fourfolds in characteristic zero and in a compact Kähler fourfold setting.",
+  "radar": "termination-of-flips",
+  "radar_more": [],
+  "note": "Revised on 7 October 2026 to clarify inputs from companion manuscripts.",
+  "outside": null
+ },
+ {
+  "family": "057",
+  "problem": "Campana's abelianity conjecture",
+  "posed": 2004,
+  "posed_by": "Frédéric Campana",
+  "class": "full",
+  "plain": "Special compact Kähler manifolds have virtually abelian fundamental groups; for special quasi-projective varieties, linear representations are virtually nilpotent of class two.",
+  "radar": "campana-abelianity-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "058",
+  "problem": "Kollár–Pardon conjecture on semialgebraic universal covers",
+  "posed": 2012,
+  "posed_by": "János Kollár and John Pardon",
+  "class": "full",
+  "plain": "Classifies projective varieties with semialgebraic universal cover as products of a bounded symmetric domain, affine space and a simply connected projective variety.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "059",
+  "problem": "Zariski's multiplicity conjecture",
+  "posed": 1971,
+  "posed_by": "Oscar Zariski",
+  "class": "full",
+  "plain": "Constructs hypersurface singularities that are topologically equivalent but have different multiplicities, disproving Zariski's conjecture.",
+  "radar": "zariski-multiplicity-conjecture",
+  "radar_more": [],
+  "note": "The examples are in C^4; the case of surfaces in C^3 is not addressed.",
+  "outside": {
+   "what": "Sampaio studies the metric version of the conjecture in dimension four in light of the counterexample.",
+   "url": "https://arxiv.org/abs/2610.41954"
+  }
+ },
+ {
+  "family": "060",
+  "problem": "Global spherical shell conjecture",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Every minimal class VII surface with b_2 > 0 contains a global spherical shell, so it is a Kato surface.",
+  "radar": "global-spherical-shell-conjecture",
+  "radar_more": [],
+  "note": "Teleman had proved the cases b_2 ≤ 3.",
+  "outside": {
+   "what": "Xilun Li gives a more accessible proof, supplying technical details and reorganising the OpenAI argument.",
+   "url": "https://arxiv.org/abs/2612.13323"
+  }
+ },
+ {
+  "family": "062",
+  "problem": "LeBrun–Salamon conjecture",
+  "posed": 1994,
+  "posed_by": "Claude LeBrun and Simon Salamon",
+  "class": "full",
+  "plain": "Every positive quaternion-Kähler manifold is a symmetric Wolf space; complex contact Fano manifolds are classified.",
+  "radar": "lebrun-salamon-conjecture",
+  "radar_more": [],
+  "note": "Hu, Liu and Wan (arXiv 2610.10410, 7 October 2026) independently posted a proof.",
+  "outside": {
+   "what": "Baohua Fu presents the classification of Fano contact manifolds combining the OpenAI and Hu–Liu–Wan proofs, with simplifications.",
+   "url": "https://arxiv.org/abs/2611.01423"
+  }
+ },
+ {
+  "family": "063",
+  "problem": "Generalised Mukai conjecture",
+  "posed": 2003,
+  "posed_by": "Laurent Bonavero, Cinzia Casagrande, Olivier Debarre and Stéphane Druel",
+  "class": "full",
+  "plain": "For Fano manifolds, Picard number times pseudoindex minus one is at most the dimension, with equality only for products of projective spaces.",
+  "radar": "mukai-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "064",
+  "problem": "Lê–Ramanujam μ-constant problem for surfaces",
+  "posed": 1976,
+  "posed_by": "Lê Dũng Tráng and C. P. Ramanujam",
+  "class": "full",
+  "plain": "Families of isolated surface singularities in C^3 with constant Milnor number are topologically trivial, the case left open by Lê and Ramanujam.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "065",
+  "problem": "Virasoro conjecture",
+  "posed": 1997,
+  "posed_by": "Tohru Eguchi, Kentaro Hori and Chuan-Sheng Xiong",
+  "class": "part",
+  "plain": "Proves the Virasoro constraints for Gromov–Witten invariants of all smooth complete intersections in projective space, and their transfer to projective bundles.",
+  "radar": "virasoro-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "066",
+  "problem": "Shokurov's conjecture on bounded klt complements",
+  "posed": null,
+  "posed_by": "Vyacheslav Shokurov",
+  "class": "part",
+  "plain": "For ε-lc Fano-type pairs with finitely many rational coefficients, constructs klt complements whose index depends only on dimension and ε.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "067",
+  "problem": "Campana–Peternell conjecture",
+  "posed": 1991,
+  "posed_by": "Frédéric Campana and Thomas Peternell",
+  "class": "part",
+  "plain": "Fano sixfolds with nef tangent bundle are rational homogeneous spaces.",
+  "radar": "campana-peternell-conjecture",
+  "radar_more": [],
+  "note": "Previously known up to dimension five.",
+  "outside": null
+ },
+ {
+  "family": "068",
+  "problem": null,
+  "posed": null,
+  "posed_by": null,
+  "class": "theorem",
+  "plain": "If the anticanonical bundle of a smooth projective variety has a smooth semipositive metric, some positive tensor power has a nonzero section.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "069",
+  "problem": "Quantum geometric Langlands conjecture (irrational level)",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "Proves the quantum geometric Langlands equivalence of twisted D-module categories for every simple group and curve at every irrational level.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "071",
+  "problem": "Koebe's circle domain conjecture",
+  "posed": 1908,
+  "posed_by": "Paul Koebe",
+  "class": "full",
+  "plain": "Every planar domain is conformally equivalent to one whose complementary components are round disks or points; also proves one direction of He–Schramm rigidity.",
+  "radar": "koebe-circle-domain-conjecture",
+  "radar_more": [],
+  "note": "He and Schramm (1993) had proved the case of countably many boundary components.",
+  "outside": null
+ },
+ {
+  "family": "072",
+  "problem": "Brennan's conjecture",
+  "posed": 1978,
+  "posed_by": "James Brennan",
+  "class": "full",
+  "plain": "For any conformal map φ onto the disk, |φ'|^s is area-integrable for 4/3 < s < 4, the sharp range; also disproves Kraetzer's conjecture.",
+  "radar": "brennan-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Binder, Ivrii, Prause and Smirnov develop the results further and describe the human–AI interaction in this case as fruitful.",
+   "url": "https://arxiv.org/abs/2610.23853"
+  }
+ },
+ {
+  "family": "073",
+  "problem": "Falconer distance conjecture",
+  "posed": 1985,
+  "posed_by": "Kenneth Falconer",
+  "class": "full",
+  "plain": "Every compact set in R^d of Hausdorff dimension above d/2 determines a set of distances of positive length.",
+  "radar": "falconer-distance-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Burstein, Iosevich and Yavicoli give a complete proof following OpenAI's architecture but modifying it substantially at key geometric steps.",
+   "url": "https://arxiv.org/abs/2611.14867"
+  }
+ },
+ {
+  "family": "074",
+  "problem": "Kakeya conjecture",
+  "posed": 1971,
+  "posed_by": "Roy Davies",
+  "class": "part",
+  "plain": "Proves the Kakeya maximal function bound in three dimensions and full Hausdorff dimension for Kakeya sets in four dimensions.",
+  "radar": "kakeya-conjecture",
+  "radar_more": [],
+  "note": "Wang and Zahl (2025) proved three-dimensional Kakeya sets have full dimension; family 079 claims all dimensions. Xie notes an uncited Rios–Sawyer antecedent.",
+  "outside": null
+ },
+ {
+  "family": "075",
+  "problem": "Almost-everywhere convergence of Fourier series in L log L",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Fourier series of every function in the Orlicz class L log L on the circle converge almost everywhere.",
+  "radar": "l-log-l-fourier-convergence",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "076",
+  "problem": "Turyn's merit factor conjecture and ultraflat Littlewood polynomials",
+  "posed": 1977,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Constructs polynomials with ±1 coefficients of every large degree whose modulus is nearly constant on the unit circle; their merit factors are unbounded.",
+  "radar": "merit-factor-problem",
+  "radar_more": [],
+  "note": "Contradicts Erdős's conjecture that ±1 polynomials have sup norm at least (1+c)√n, and preprints by el Abdalaoui denying flat ±1 polynomials. The construction has a Lean proof.",
+  "outside": {
+   "what": "El Houcein el Abdalaoui discusses the counterexample to Littlewood's 1961 theorem and argues that it is a limited refutation confined to hyper-lacunary sequences.",
+   "url": "https://arxiv.org/abs/2610.30797"
+  }
+ },
+ {
+  "family": "077",
+  "problem": "Fourier restriction conjecture in three dimensions",
+  "posed": 1967,
+  "posed_by": "Elias Stein",
+  "class": "part",
+  "plain": "Proves the restriction (extension) estimate from L^p to L^p for every p > 3 for compact positively curved surfaces in R^3.",
+  "radar": "restriction-conjecture",
+  "radar_more": [],
+  "note": "Family 079 claims restriction estimates throughout the interior of the conjectured range in all dimensions.",
+  "outside": null
+ },
+ {
+  "family": "078",
+  "problem": "Bochner–Riesz conjecture",
+  "posed": 1970,
+  "posed_by": null,
+  "class": "part",
+  "plain": "Proves Bochner–Riesz means are bounded on L^p(R^3) in the full conjectured range of exponents.",
+  "radar": "bochner-riesz-conjecture",
+  "radar_more": [],
+  "note": "Family 079 claims the Bochner–Riesz conjecture in all dimensions.",
+  "outside": null
+ },
+ {
+  "family": "079",
+  "problem": "Local smoothing conjecture",
+  "posed": 1991,
+  "posed_by": "Christopher Sogge",
+  "class": "full",
+  "plain": "Proves Sogge's local smoothing conjecture for the wave equation in all dimensions, implying the Bochner–Riesz, restriction (interior range) and Kakeya conjectures.",
+  "radar": "local-smoothing-conjecture",
+  "radar_more": [
+   "kakeya-conjecture",
+   "bochner-riesz-conjecture",
+   "restriction-conjecture"
+  ],
+  "note": "Released on 26 October 2026 as unedited model output with an accompanying Lean formalisation. Guth, Wang and Zhang had proved dimension 2+1.",
+  "outside": {
+   "what": "Xiangyu Wang presents OpenAI's proof from a harmonic-analytic perspective; Temur derives cone square function estimates from it.",
+   "url": "https://arxiv.org/abs/2611.30274"
+  }
+ },
+ {
+  "family": "080",
+  "problem": "Carleson's problem on Schrödinger pointwise convergence (endpoint)",
+  "posed": 1980,
+  "posed_by": "Lennart Carleson",
+  "class": "full",
+  "plain": "Solutions of the free Schrödinger equation converge almost everywhere to their initial data in the sharp Sobolev space, endpoint included.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Du and Zhang (2019) had proved every Sobolev exponent above the endpoint.",
+  "outside": null
+ },
+ {
+  "family": "081",
+  "problem": "David–Semmes problem in higher codimension",
+  "posed": 1993,
+  "posed_by": "Guy David and Stephen Semmes",
+  "class": "full",
+  "plain": "For Ahlfors-regular measures of dimension n in R^d, L²-bounded n-dimensional Riesz transforms force uniform rectifiability, in all remaining codimensions.",
+  "radar": "david-semmes-higher-codimension",
+  "radar_more": [],
+  "note": "Nazarov, Tolsa and Volberg (2014) proved the codimension-one case.",
+  "outside": null
+ },
+ {
+  "family": "082",
+  "problem": "Boundedness of the triangular Hilbert transform",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "Proves the triangular Hilbert transform is bounded at the symmetric exponent L^3 × L^3 × L^3, with maximal and variational truncation bounds.",
+  "radar": "triangular-hilbert-transform-problem",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "083",
+  "problem": "Stein's conjecture on Hilbert transforms along Lipschitz vector fields",
+  "posed": null,
+  "posed_by": "Elias Stein",
+  "class": "part",
+  "plain": "Proves L² bounds for the Hilbert transform along any Lipschitz vector field at scales below the reciprocal Lipschitz constant.",
+  "radar": "stein-lipschitz-vector-field",
+  "radar_more": [],
+  "note": "Strong L² bounds at short scale; the weak-type form of Stein's conjecture is obtained only at this scale.",
+  "outside": null
+ },
+ {
+  "family": "084",
+  "problem": "Erdős similarity conjecture",
+  "posed": 1974,
+  "posed_by": "Paul Erdős",
+  "class": "part",
+  "plain": "For every geometric sequence q^n, there are sets of measure close to one in [0,1] containing no affine copy of it.",
+  "radar": "erdos-similarity-problem",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Iosevich and Yavicoli give a detailed exposition using only finite probability and basic measure theory.",
+   "url": "https://arxiv.org/abs/2611.02454"
+  }
+ },
+ {
+  "family": "085",
+  "problem": "Hajłasz–Onninen problem on regularity of maximal functions",
+  "posed": 2004,
+  "posed_by": "Piotr Hajłasz and Jani Onninen",
+  "class": "part",
+  "plain": "In the plane, the gradient of the centred disk maximal function of a W^{1,1} function is integrable, with norm controlled by that of the function.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Long extends the argument to centred convex maximal operators and probability kernels.",
+   "url": "https://arxiv.org/abs/2610.35760"
+  }
+ },
+ {
+  "family": "086",
+  "problem": "Boundedness of the trilinear Hilbert transform",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "Proves the trilinear Hilbert transform with slopes 1, 2, 3 maps L^3 × L^3 × L^3 into L^1.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Bingyang Hu uses sparse domination to extend the bound to a full open range of exponents, with weighted estimates.",
+   "url": "https://arxiv.org/abs/2610.39096"
+  }
+ },
+ {
+  "family": "087",
+  "problem": "Mahler conjecture",
+  "posed": 1939,
+  "posed_by": "Kurt Mahler",
+  "class": "full",
+  "plain": "The product of the volumes of a convex body and its polar is minimised by Hanner polytopes for symmetric bodies and by simplices in general.",
+  "radar": "mahler-conjecture-convex-bodies",
+  "radar_more": [],
+  "note": "Xie (arXiv 2610.17090) notes the general-body argument relies on about twenty decimal constants and SymPy certificates.",
+  "outside": null
+ },
+ {
+  "family": "088",
+  "problem": "Petty's projection conjecture",
+  "posed": 1971,
+  "posed_by": "Clinton Petty",
+  "class": "full",
+  "plain": "Among convex bodies of fixed volume, ellipsoids uniquely minimise the volume of the projection body, in every dimension; Brannen's simplex-maximum conjecture fails.",
+  "radar": "petty-projection-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "089",
+  "problem": "GNRS conjecture for planar graphs",
+  "posed": 1999,
+  "posed_by": "Anupam Gupta, Ilan Newman, Yuri Rabinovich and Alistair Sinclair",
+  "class": "full",
+  "plain": "Planar graph metrics, and bounded-treewidth graph metrics, embed into L1 with bounded distortion, so multicommodity flow–cut gaps are bounded.",
+  "radar": "gnrs-planar-embedding",
+  "radar_more": [],
+  "note": "The general GNRS conjecture for all minor-closed families is not claimed.",
+  "outside": null
+ },
+ {
+  "family": "090",
+  "problem": "Universal optimality of the triangular lattice",
+  "posed": 2007,
+  "posed_by": "Henry Cohn and Abhinav Kumar",
+  "class": "full",
+  "plain": "Proves the triangular lattice minimises energy in the plane for all completely monotone potentials, including renormalised Riesz and Coulomb energies.",
+  "radar": "triangular-lattice-universal-optimality",
+  "radar_more": [],
+  "note": "Also claims the Sandier–Serfaty and Brauchart–Hardin–Saff conjectures.",
+  "outside": {
+   "what": "Thomas Leblé comments on the strategy of the Coulomb-energy proof. The same page lists a separate Lean formalisation of that paper by Armstrong and Serfaty.",
+   "url": "https://serfatysylvia.github.io/AI-proofs-commentary/leble-crystallization.html"
+  }
+ },
+ {
+  "family": "091",
+  "problem": "Log-Brunn–Minkowski conjecture",
+  "posed": 2012,
+  "posed_by": "Károly Böröczky, Erwin Lutwak, Deane Yang and Gaoyong Zhang",
+  "class": "full",
+  "plain": "Proves the logarithmic Brunn–Minkowski inequality for origin-symmetric convex bodies in all dimensions, and the B-conjecture for even log-concave measures.",
+  "radar": "log-brunn-minkowski-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "092",
+  "problem": "Rogers' covering density problem",
+  "posed": 1957,
+  "posed_by": "C. A. Rogers",
+  "class": "full",
+  "plain": "Shows the worst-case optimal covering density of convex bodies in R^n is of order n log n, for both lattice and translative coverings.",
+  "radar": "rogers-covering-density",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "093",
+  "problem": null,
+  "posed": null,
+  "posed_by": null,
+  "class": "theorem",
+  "plain": "Log-concave measures with subgaussian one-dimensional marginals satisfy a logarithmic Sobolev inequality with a constant independent of dimension.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "094",
+  "problem": "Naor's question on dimension reduction in L_p",
+  "posed": null,
+  "posed_by": "Assaf Naor",
+  "class": "full",
+  "plain": "For fixed 1 < p < ∞, any n points in L_p embed with bounded distortion into dimension n^{o(1)}.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "095",
+  "problem": "Generalised Lax conjecture",
+  "posed": 2007,
+  "posed_by": "J. William Helton and Victor Vinnikov",
+  "class": "full",
+  "plain": "Exhibits hyperbolicity cones that are not projections of spectrahedra, disproving the generalised Lax conjecture and its projected form.",
+  "radar": "generalized-lax-conjecture",
+  "radar_more": [],
+  "note": "Conflicts with a preliminary draft by González Nevado (arXiv 2601.12267) claiming the conjecture. The counterexample, a degree-20 polynomial in 23 variables, has a Lean proof.",
+  "outside": {
+   "what": "Suvrit Sra proves that the hyperbolicity cones of mixed determinants are spectrahedral, a class for which the conjecture does hold.",
+   "url": "https://arxiv.org/abs/2611.40757"
+  }
+ },
+ {
+  "family": "096",
+  "problem": "Khot–Naor propeller conjecture",
+  "posed": 2008,
+  "posed_by": "Subhash Khot and Assaf Naor",
+  "class": "full",
+  "plain": "The sum of squared Gaussian moments of any partition of Euclidean space is at most 9/(8π), attained by three 120-degree sectors.",
+  "radar": null,
+  "radar_more": [],
+  "note": "The kernel clustering hardness consequence assumes the Unique Games theorem of family 102.",
+  "outside": {
+   "what": "Heilman simplifies and improves OpenAI's proof of the propeller conjecture.",
+   "url": "https://arxiv.org/abs/2610.32158"
+  }
+ },
+ {
+  "family": "097",
+  "problem": "Euclidean Steinitz problem",
+  "posed": 1913,
+  "posed_by": "Ernst Steinitz",
+  "class": "full",
+  "plain": "Vectors in the Euclidean unit ball can be signed so that all partial sums stay within C√d, which is optimal.",
+  "radar": "steinitz-constant",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "098",
+  "problem": "Lang–Plaut problem on bi-Lipschitz embeddings of doubling sets",
+  "posed": 2001,
+  "posed_by": "Urs Lang and Conrad Plaut",
+  "class": "full",
+  "plain": "Every infinite-dimensional Banach space contains a compact doubling set with no bi-Lipschitz embedding into any finite-dimensional normed space.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "099",
+  "problem": "Distortion of embedding edit distance into L1",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "The least distortion for embedding edit distance on strings of length d into L1 is exp(Θ(√(log d · log log d))).",
+  "radar": null,
+  "radar_more": [],
+  "note": "The upper bound matches Ostrovsky and Rabani (2007); the new part is the lower bound.",
+  "outside": null
+ },
+ {
+  "family": "100",
+  "problem": "Bang's cylinder covering conjecture",
+  "posed": null,
+  "posed_by": "Thøger Bang",
+  "class": "full",
+  "plain": "Covers a regular tetrahedron by cylinders whose total base area is below half its smallest projection area, disproving Bang's bound in dimension three.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "101",
+  "problem": "Simplex conjecture for the isotropic constant",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Simplices uniquely maximise the isotropic constant among convex bodies in every dimension; also a sharp entropy bound for log-concave densities.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "102",
+  "problem": "Unique Games Conjecture",
+  "posed": 2002,
+  "posed_by": "Subhash Khot",
+  "class": "full",
+  "plain": "Proves Khot's Unique Games Conjecture, which implies that many approximation algorithms, such as Goemans–Williamson for Max-Cut, are optimal unless P = NP.",
+  "radar": "unique-games-conjecture",
+  "radar_more": [],
+  "note": "Minzer, Fei and Wang independently proved a weaker 4-to-1 games theorem in September 2026. Reductions are tower-like in size (Xie).",
+  "outside": {
+   "what": "Quanta reports the manuscript had no human editing or independent expert review at release, and describes the concurrent human work.",
+   "url": "https://quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007"
+  }
+ },
+ {
+  "family": "103",
+  "problem": "Derandomisation of logarithmic space (L = BPL)",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Every bounded-error randomised logarithmic-space algorithm can be simulated deterministically in logarithmic space.",
+  "radar": "rl-equals-l",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "104",
+  "problem": "Complexity of mean-payoff games",
+  "posed": null,
+  "posed_by": null,
+  "class": "bound",
+  "plain": "Gives deterministic quasipolynomial-time algorithms that solve mean-payoff games, turn-based stochastic games and mean-payoff parity games exactly.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Kalai's blog (28 November 2026) reports later OpenAI work (family 380) claiming a polynomial algorithm for perfect-information stochastic games.",
+  "outside": null
+ },
+ {
+  "family": "105",
+  "problem": "2-to-1 Games Conjecture (perfect completeness)",
+  "posed": 2002,
+  "posed_by": "Subhash Khot",
+  "class": "full",
+  "plain": "Distinguishing satisfiable 2-to-1 label cover instances from those with small value is NP-hard.",
+  "radar": "2-to-1-games-conjecture",
+  "radar_more": [],
+  "note": "Khot, Minzer and Safra (2018) proved the imperfect-completeness version; Minzer, Fei and Wang posted a 4-to-1 version in September 2026.",
+  "outside": null
+ },
+ {
+  "family": "106",
+  "problem": "Hardness of colouring 3-colourable graphs",
+  "posed": 1976,
+  "posed_by": "Michael Garey and David Johnson",
+  "class": "full",
+  "plain": "It is NP-hard to colour a 3-colourable graph with any fixed number of colours.",
+  "radar": "coloring-3-colorable-graphs",
+  "radar_more": [],
+  "note": "Quanta reports that the concurrent 4-to-1 theorem of Minzer, Fei and Wang also implies this result.",
+  "outside": {
+   "what": "Meyer proves the Brakensiek–Guruswami promise colouring conjecture and offers a more readable version of OpenAI's paper.",
+   "url": "https://arxiv.org/abs/2611.38822"
+  }
+ },
+ {
+  "family": "107",
+  "problem": "Matrix multiplication exponent ω",
+  "posed": 1969,
+  "posed_by": "Volker Strassen",
+  "class": "bound",
+  "plain": "Shows n × n matrices can be multiplied with O(n^{9/4+ε}) arithmetic operations over the complex numbers, improving the previous bound of about 2.371.",
+  "radar": "matrix-multiplication-exponent",
+  "radar_more": [],
+  "note": "Family 379 (24 November 2026) claims ω = 9/4 exactly over every field. Pass (arXiv 2610.28627) gives a constructive elementary proof of the bound.",
+  "outside": {
+   "what": "Amanov, van den Berg and Zuiddam give an exposition of the proof and discuss barriers; Doğan, Lysikov, Sakabe and Walter extend it to every field.",
+   "url": "https://arxiv.org/abs/2610.30054"
+  }
+ },
+ {
+  "family": "108",
+  "problem": "Permanent versus determinant",
+  "posed": 1979,
+  "posed_by": "Leslie Valiant",
+  "class": "bound",
+  "plain": "The permanent of an n × n matrix cannot be written as a determinant, even approximately, of size below cn^3.",
+  "radar": "permanent-determinant-cubic-bound",
+  "radar_more": [],
+  "note": "Family 379 (24 November 2026) and an Anthropic release claim superpolynomial lower bounds, that is VP ≠ VNP.",
+  "outside": null
+ },
+ {
+  "family": "109",
+  "problem": "Optimality of n log n for integer multiplication",
+  "posed": 1971,
+  "posed_by": "Arnold Schönhage and Volker Strassen",
+  "class": "full",
+  "plain": "Multiplies n-bit integers on a multitape Turing machine in time O(n (log n)^{1−κ}), refuting n log n optimality in that model.",
+  "radar": "integer-multiplication-below-nlogn",
+  "radar_more": [],
+  "note": "Harvey and van der Hoeven (2019) achieved O(n log n). Family 379 later claims n (log n)^{1/2+o(1)}.",
+  "outside": null
+ },
+ {
+  "family": "110",
+  "problem": "Randomised k-server problem",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Gives an O(log² k)-competitive randomised algorithm for k-server on every metric space, matching the known lower bound.",
+  "radar": "randomized-k-server",
+  "radar_more": [],
+  "note": "Bubeck, Coester and Rabani (2023) proved an Ω(log² k) lower bound, refuting the earlier O(log k) conjecture.",
+  "outside": null
+ },
+ {
+  "family": "111",
+  "problem": "Single-sample matroid prophet inequality",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "With one sample per element, an online rule obtains a constant fraction of the offline optimum on any matroid, even against an almighty adversary.",
+  "radar": null,
+  "radar_more": [],
+  "note": "No polynomial-time implementation is claimed.",
+  "outside": null
+ },
+ {
+  "family": "112",
+  "problem": "Depth-three circuit lower bounds beyond 2^√n",
+  "posed": null,
+  "posed_by": null,
+  "class": "bound",
+  "plain": "An explicit polynomial-time computable function requires depth-three OR–AND–OR circuits of size 2^{ω(√n)}, beyond the classical square-root barrier.",
+  "radar": "depth-three-circuit-barrier",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "113",
+  "problem": "Approximate counting of perfect matchings in general graphs",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Gives a fully polynomial randomised approximation scheme for counting perfect matchings in every graph, extending Jerrum–Sinclair–Vigoda beyond bipartite graphs.",
+  "radar": "counting-perfect-matchings",
+  "radar_more": [],
+  "note": "Also claims the perfect-matching entropy conjecture of Anari, Oveis Gharan and Vinzant.",
+  "outside": {
+   "what": "Liu and Meng give a simplified, self-contained proof of the counting algorithm.",
+   "url": "https://arxiv.org/abs/2610.26803"
+  }
+ },
+ {
+  "family": "114",
+  "problem": "Approximate counting of common bases of two matroids",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Gives a fully polynomial randomised approximation scheme for counting common bases of two matroids or integral polymatroids given by oracles.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "115",
+  "problem": "Sampling contingency tables with given margins",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Gives polynomial-time uniform sampling and approximate counting of nonnegative integer matrices with arbitrary prescribed row and column sums.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "116",
+  "problem": "Deterministic black-box identity testing for noncommutative formulas",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Constructs in deterministic polynomial time small matrix tuples that detect every nonzero noncommutative formula of bounded size, in every characteristic.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "117",
+  "problem": "NP-hardness of approximating uniform sparsest cut",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Approximating uniform sparsest cut within any constant factor is NP-hard; the standard SDP has integrality gap nearly √log n.",
+  "radar": "uniform-sparsest-cut-hardness",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "118",
+  "problem": "Modified integer round-up conjecture for bin packing",
+  "posed": 1995,
+  "posed_by": "Guntram Scheithauer and Johannes Terno",
+  "class": "full",
+  "plain": "The optimal bin packing can exceed its configuration linear programming value by an unbounded additive amount, disproving the conjecture.",
+  "radar": "modified-integer-round-up-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Doron-Arad proves an additive Ω(log* OPT) gap even with three items per bin.",
+   "url": "https://arxiv.org/abs/2611.09447"
+  }
+ },
+ {
+  "family": "119",
+  "problem": "Courtade–Kumar conjecture",
+  "posed": 2014,
+  "posed_by": "Thomas Courtade and Gowtham Kumar",
+  "class": "full",
+  "plain": "Among Boolean functions of noisy uniform bits, a single coordinate (dictator) maximises mutual information with the noiseless input; also proves the Hellinger conjecture.",
+  "radar": "courtade-kumar-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "120",
+  "problem": "Maximum matching in general graphs in almost-linear time",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Finds a maximum matching in any graph in almost-linear time with a randomised algorithm, and similarly for degree-constrained subgraphs.",
+  "radar": "max-matching-almost-linear",
+  "radar_more": [],
+  "note": "Almost-linear bipartite matching followed from Chen et al.'s 2022 max-flow algorithm.",
+  "outside": null
+ },
+ {
+  "family": "121",
+  "problem": "Near-linear-time (1+ε)-approximation of edit distance",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "For any fixed ε, approximates edit distance within a factor 1+ε in almost-linear time.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "122",
+  "problem": "Trace reconstruction problem",
+  "posed": 2004,
+  "posed_by": "Tuğkan Batu, Sampath Kannan, Sanjeev Khanna and Andrew McGregor",
+  "class": "full",
+  "plain": "Reconstructing an arbitrary binary string from random deletions needs n^{Ω(log log n)} traces, ruling out polynomial sample size; quasipolynomially many suffice.",
+  "radar": "trace-reconstruction-problem",
+  "radar_more": [],
+  "note": "Previous bounds were exp(Õ(n^{1/5})) traces (Chase, 2021) above and about n^{3/2} below.",
+  "outside": null
+ },
+ {
+  "family": "124",
+  "problem": "Scheduling unit jobs with precedence on three machines",
+  "posed": 1979,
+  "posed_by": "Michael Garey and David Johnson",
+  "class": "full",
+  "plain": "Gives a polynomial-time algorithm minimising makespan for unit-time jobs with precedence constraints on three identical machines.",
+  "radar": "three-machine-scheduling",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "125",
+  "problem": "Approximation threshold for metric k-median",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Gives a polynomial-time (1 + 2/e + ε)-approximation for metric k-median, matching the known hardness threshold.",
+  "radar": "k-median-threshold",
+  "radar_more": [],
+  "note": "The matching hardness bound is due to Jain, Mahdian and Saberi (2002).",
+  "outside": null
+ },
+ {
+  "family": "126",
+  "problem": "Rothvoss's question on semidefinite lifts of the perfect matching polytope",
+  "posed": null,
+  "posed_by": "Thomas Rothvoss",
+  "class": "full",
+  "plain": "Every semidefinite lift of the perfect matching polytope has exponential size.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Rothvoss (2014) proved the corresponding exponential bound for linear programming lifts.",
+  "outside": null
+ },
+ {
+  "family": "127",
+  "problem": "Gotsman–Linial conjecture",
+  "posed": 1994,
+  "posed_by": "Craig Gotsman and Nathan Linial",
+  "class": "full",
+  "plain": "A degree-d polynomial threshold function on the n-dimensional cube has average sensitivity at most 8d√n.",
+  "radar": "gotsman-linial-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "128",
+  "problem": "Factor-two approximation for shortest common superstring",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Gives a polynomial-time algorithm producing a common superstring at most twice the optimal length.",
+  "radar": "shortest-common-superstring-2",
+  "radar_more": [],
+  "note": "The algorithm is not the greedy algorithm, so the greedy conjecture is not settled.",
+  "outside": null
+ },
+ {
+  "family": "129",
+  "problem": "Sakoda–Sipser problem",
+  "posed": 1978,
+  "posed_by": "William Sakoda and Michael Sipser",
+  "class": "full",
+  "plain": "Simulating one-way nondeterministic finite automata by two-way deterministic ones requires exponentially many states.",
+  "radar": "sakoda-sipser-problem",
+  "radar_more": [],
+  "note": "The lower bounds use alphabets that grow with the automaton size.",
+  "outside": null
+ },
+ {
+  "family": "130",
+  "problem": "Optimality of n log n for the discrete Fourier transform",
+  "posed": 1965,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Computes the length-n discrete Fourier transform exactly with O(n (log n)^{1−δ}) arithmetic operations.",
+  "radar": "fft-below-nlogn",
+  "radar_more": [],
+  "note": "Uses unbounded constants, consistent with Morgenstern's n log n lower bound for bounded ones. Family 379 later claims exponent one half.",
+  "outside": null
+ },
+ {
+  "family": "131",
+  "problem": "Kannan–Tetali–Vempala conjecture",
+  "posed": 1997,
+  "posed_by": "Ravi Kannan, Prasad Tetali and Santosh Vempala",
+  "class": "full",
+  "plain": "The edge-switch Markov chain on graphs with a given degree sequence mixes in polynomial time for every degree sequence.",
+  "radar": "kannan-tetali-vempala-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "132",
+  "problem": "Quadratic sensitivity conjecture",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Constructs Boolean functions whose block sensitivity exceeds sensitivity to a power larger than two, disproving the quadratic upper bound.",
+  "radar": "sensitivity-quadratic-separation",
+  "radar_more": [],
+  "note": "Huang (2019) proved block sensitivity is at most the fourth power of sensitivity.",
+  "outside": null
+ },
+ {
+  "family": "133",
+  "problem": null,
+  "posed": null,
+  "posed_by": null,
+  "class": "theorem",
+  "plain": "Proves n^{Ω(k)} time lower bounds for k-dimensional Weisfeiler–Leman refinement and shows the problem with variable dimension is EXPTIME-complete.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "134",
+  "problem": "Generalised star-height problem",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "Every regular language has a generalised regular expression with at most three nested Kleene stars.",
+  "radar": "generalized-star-height-problem",
+  "radar_more": [],
+  "note": "Whether star height one suffices remains open.",
+  "outside": null
+ },
+ {
+  "family": "135",
+  "problem": null,
+  "posed": null,
+  "posed_by": null,
+  "class": "bound",
+  "plain": "Iterated matrix multiplication requires homogeneous depth-five arithmetic circuits of size n^{Θ(√n)} over fields of characteristic zero.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "136",
+  "problem": "PCP conjecture for PPAD",
+  "posed": 2016,
+  "posed_by": "Yakov Babichenko, Christos Papadimitriou and Aviad Rubinstein",
+  "class": "full",
+  "plain": "End-of-Line instances reduce with quasilinear blow-up to numerical constraints whose approximate solutions yield exact solutions.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "137",
+  "problem": "Space-efficient simulation of time",
+  "posed": null,
+  "posed_by": null,
+  "class": "bound",
+  "plain": "Simulates time-T computations of a one-tape machine in space about T^{2/5}, improving the square-root exponent for this model.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Williams (2025) proved square-root space simulation for multitape machines.",
+  "outside": null
+ },
+ {
+  "family": "138",
+  "problem": "Subset Sum below 2^{n/2}",
+  "posed": 1981,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Gives a randomised algorithm for worst-case Subset Sum running in O(2^{0.49n}) time.",
+  "radar": "subset-sum-below-2-n-2",
+  "radar_more": [],
+  "note": "Schroeppel and Shamir (1981) had 2^{n/2} time.",
+  "outside": null
+ },
+ {
+  "family": "139",
+  "problem": null,
+  "posed": null,
+  "posed_by": null,
+  "class": "bound",
+  "plain": "Sampling from strongly log-concave distributions needs only d^ε gradient queries for any ε > 0, with a logarithmic lower bound.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "140",
+  "problem": null,
+  "posed": null,
+  "posed_by": null,
+  "class": "theorem",
+  "plain": "One-pass learners with quadratic memory need Ω(d log(1/ε)) samples to recover a unit vector from noiseless Gaussian measurements.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "141",
+  "problem": "Existential theory of the reals in the counting hierarchy",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Proves that deciding existential sentences over the reals lies in the counting hierarchy, as do existential–universal sentences.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Meiburg (arXiv 2610.10514) reports concurrent work on a very similar result, with a stronger bound at the fourth level.",
+  "outside": null
+ },
+ {
+  "family": "142",
+  "problem": "Deterministic polynomial factorisation over finite fields",
+  "posed": 1967,
+  "posed_by": "Elwyn Berlekamp",
+  "class": "full",
+  "plain": "Gives a deterministic polynomial-time algorithm factoring polynomials over prime fields, without the generalised Riemann hypothesis.",
+  "radar": "deterministic-polynomial-factoring",
+  "radar_more": [],
+  "note": "Previous deterministic algorithms required GRH or special cases.",
+  "outside": null
+ },
+ {
+  "family": "143",
+  "problem": "Hilbert's sixteenth problem",
+  "posed": 1900,
+  "posed_by": "David Hilbert",
+  "class": "part",
+  "plain": "The number of limit cycles of a planar polynomial vector field is bounded by a constant depending only on its degree.",
+  "radar": "hilbert-s-sixteenth-problem",
+  "radar_more": [],
+  "note": "Finiteness of the Hilbert numbers without explicit bounds. Ilyashenko and Écalle had proved finiteness for each individual vector field.",
+  "outside": {
+   "what": "Gulkanov derives a solution of the Hilbert–Arnold problem from this manuscript, having studied it and found it correct.",
+   "url": "https://arxiv.org/abs/2612.11525"
+  }
+ },
+ {
+  "family": "144",
+  "problem": "Banach's problem on simple Lebesgue spectrum",
+  "posed": null,
+  "posed_by": "Stefan Banach",
+  "class": "full",
+  "plain": "Constructs a smooth volume-preserving diffeomorphism of the three-torus with simple Lebesgue spectrum.",
+  "radar": "banach-simple-lebesgue-spectrum-problem",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "145",
+  "problem": "Rokhlin's multiple mixing problem",
+  "posed": 1949,
+  "posed_by": "Vladimir Rokhlin",
+  "class": "full",
+  "plain": "Every mixing measure-preserving transformation is mixing of all orders.",
+  "radar": "rokhlin-multiple-mixing-problem",
+  "radar_more": [],
+  "note": "Kalikow (1984) and Host (1991) had proved special cases (rank one and singular spectrum).",
+  "outside": null
+ },
+ {
+  "family": "146",
+  "problem": "Sinai's conjecture on positive entropy of the standard map",
+  "posed": null,
+  "posed_by": "Yakov Sinai",
+  "class": "full",
+  "plain": "The Chirikov standard map has positive metric entropy for all sufficiently large parameters.",
+  "radar": "sinai-standard-map",
+  "radar_more": [],
+  "note": "The threshold is not effective.",
+  "outside": {
+   "what": "Slijepčević proves an effective version with explicit threshold, following part of OpenAI's architecture.",
+   "url": "https://arxiv.org/abs/2611.09361"
+  }
+ },
+ {
+  "family": "147",
+  "problem": "Birkhoff conjecture on integrable billiards",
+  "posed": 1927,
+  "posed_by": "George Birkhoff",
+  "class": "part",
+  "plain": "A convex billiard whose boundary region is foliated by invariant curves near the boundary is an ellipse.",
+  "radar": "birkhoff-conjecture-billiards",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "148",
+  "problem": "Exact overlaps conjecture",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "For self-similar measures on the line, dimension equals entropy rate over Lyapunov exponent, capped at one, without separation assumptions.",
+  "radar": "exact-overlaps-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Rapaport extends OpenAI's argument to prove the exact overlaps conjecture for diagonal self-affine sets.",
+   "url": "https://arxiv.org/abs/2612.02048"
+  }
+ },
+ {
+  "family": "149",
+  "problem": "Permanence conjecture for reaction networks",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Weakly reversible mass-action systems are permanent: trajectories in each class are eventually bounded above and away from zero.",
+  "radar": "permanence-conjecture-reaction-networks",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "150",
+  "problem": "Ergodicity of billiards in irrational triangles",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Billiard flow in every triangle with an angle irrational relative to π is weakly mixing, hence ergodic.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Kerckhoff, Masur and Smillie (1986) had proved ergodicity for a dense G-delta set of triangles.",
+  "outside": null
+ },
+ {
+  "family": "151",
+  "problem": "Shub's entropy conjecture",
+  "posed": 1974,
+  "posed_by": "Michael Shub",
+  "class": "full",
+  "plain": "Constructs a C^1 map with zero topological entropy but homological spectral radius two, disproving Shub's entropy conjecture for C^1 maps.",
+  "radar": "entropy-conjecture",
+  "radar_more": [],
+  "note": "Yomdin (1987) proved the inequality for C^∞ maps; the counterexample is noninvertible.",
+  "outside": null
+ },
+ {
+  "family": "152",
+  "problem": "Smooth realisation problem for zero-entropy transformations",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Constructs a zero-entropy ergodic transformation with no smooth volume-preserving model on any compact manifold.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "153",
+  "problem": "Bernoulli convolutions problem",
+  "posed": 1939,
+  "posed_by": "Paul Erdős",
+  "class": "full",
+  "plain": "Characterises singular Bernoulli convolutions arithmetically, and proves singularity for reciprocals of quartic Salem numbers in (1,2), beyond Pisot parameters.",
+  "radar": "bernoulli-convolutions-problem",
+  "radar_more": [],
+  "note": "Erdős (1939) proved singularity at reciprocals of Pisot numbers.",
+  "outside": {
+   "what": "Cheng, Fang, Ma and Zhang prove the stronger dimension drop for quartic Salem parameters, posted on 7 to 8 October 2026.",
+   "url": "https://arxiv.org/abs/2610.12072"
+  }
+ },
+ {
+  "family": "154",
+  "problem": "Pointwise convergence of multiple ergodic averages",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "For mixing transformations, multiple ergodic averages of every length converge almost everywhere to the product of integrals.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "155",
+  "problem": "Periodic tiling conjecture",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Constructs a single tile in Z^3 and R^3 that tiles space but admits no periodic tiling, disproving the conjecture in dimension three.",
+  "radar": "periodic-tiling-conjecture",
+  "radar_more": [],
+  "note": "Greenfeld and Tao (2022) had disproved it in high dimension; Bhattacharya proved it in dimension two.",
+  "outside": {
+   "what": "Demaine and Langerman adapt the three-dimensional tile to show that tiling space with one polycube is undecidable.",
+   "url": "https://arxiv.org/abs/2610.12392"
+  }
+ },
+ {
+  "family": "156",
+  "problem": "Borsuk's conjecture",
+  "posed": 1933,
+  "posed_by": "Karol Borsuk",
+  "class": "full",
+  "plain": "Constructs a compact set in R^9 that cannot be covered by ten sets of smaller diameter.",
+  "radar": "borsuk-dimension-nine",
+  "radar_more": [],
+  "note": "The previous smallest counterexample dimension was 64 (Jenrich and Brouwer, 2014). The example is not a finite point set.",
+  "outside": null
+ },
+ {
+  "family": "157",
+  "problem": "Hadwiger's conjecture",
+  "posed": 1943,
+  "posed_by": "Hugo Hadwiger",
+  "class": "full",
+  "plain": "Constructs graphs whose fractional chromatic number exceeds their largest clique minor; also shows list chromatic number is linear in clique-minor size.",
+  "radar": "hadwiger-conjecture-graph-coloring",
+  "radar_more": [],
+  "note": "The construction is non-explicit. Illingworth and Steiner disproved a stronger dominating variant in September 2026.",
+  "outside": {
+   "what": "Oum, Postle and Wood prove K_{t+1}-minor-free graphs are 30t-colourable and 34t-choosable, with Lean verification.",
+   "url": "https://arxiv.org/abs/2612.07294"
+  }
+ },
+ {
+  "family": "158",
+  "problem": "Hadwiger–Nelson problem",
+  "posed": 1950,
+  "posed_by": "Edward Nelson",
+  "class": "part",
+  "plain": "Every five-colouring of the plane has two points at distance one with the same colour, so the chromatic number is 6 or 7.",
+  "radar": "hadwiger-nelson-problem",
+  "radar_more": [],
+  "note": "de Grey (2018) had shown at least five colours are needed.",
+  "outside": {
+   "what": "Koshelev, Kupavskii and Voronov use its rigidity theorem to show proper colourings of R^3 can be made measurable.",
+   "url": "https://arxiv.org/abs/2610.18907"
+  }
+ },
+ {
+  "family": "159",
+  "problem": "Erdős conjecture on arithmetic progressions",
+  "posed": null,
+  "posed_by": "Paul Erdős",
+  "class": "full",
+  "plain": "Any set of positive integers with divergent reciprocal sum contains arithmetic progressions of every length, with quasipolynomial Szemerédi bounds.",
+  "radar": "erdos-arithmetic-progressions",
+  "radar_more": [],
+  "note": "The Lean proof covers the qualitative statement. Xie (arXiv 2610.17090) did not verify the quantitative bound and notes that a circularity concern in the reasoning trace was left unresolved.",
+  "outside": {
+   "what": "Xie's survey discusses the argument and did not verify the quantitative bound.",
+   "url": "https://arxiv.org/abs/2610.17090"
+  }
+ },
+ {
+  "family": "160",
+  "problem": "Erdős's question on superexponential van der Waerden numbers",
+  "posed": null,
+  "posed_by": "Paul Erdős",
+  "class": "full",
+  "plain": "The van der Waerden numbers W_r(k) grow faster than any exponential in k, for every fixed number of colours r.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "161",
+  "problem": "Sidorenko's conjecture",
+  "posed": null,
+  "posed_by": "Alexander Sidorenko",
+  "class": "full",
+  "plain": "Gives a bipartite graph on 35 vertices with fewer copies than expected in a random graph of the same density, disproving Sidorenko's conjecture.",
+  "radar": "sidorenko-conjecture",
+  "radar_more": [],
+  "note": "The same graph disproves the Skokan–Thoma forcing conjecture.",
+  "outside": null
+ },
+ {
+  "family": "162",
+  "problem": "Ryser's conjecture",
+  "posed": 1971,
+  "posed_by": "Herbert Ryser",
+  "class": "full",
+  "plain": "Constructs intersecting (q+1)-partite hypergraphs needing q+1 vertices to cover all edges, disproving Ryser's conjecture; also disproves Gyárfás's tree-cover conjecture.",
+  "radar": "ryser-conjecture-hypergraph-covers",
+  "radar_more": [],
+  "note": "The counterexamples are intersecting hypergraphs of large prime-plus-one uniformity; Aharoni (2001) proved the tripartite case.",
+  "outside": null
+ },
+ {
+  "family": "164",
+  "problem": "Hindman's finite sums and products conjecture",
+  "posed": 1979,
+  "posed_by": "Neil Hindman",
+  "class": "full",
+  "plain": "In every finite colouring of the positive integers there are arbitrarily large finite sets whose subset sums and products all share one colour.",
+  "radar": "hindman-sums-products",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "165",
+  "problem": "Harary–Hill conjecture",
+  "posed": 1963,
+  "posed_by": "Frank Harary and Anthony Hill",
+  "class": "full",
+  "plain": "Determines the crossing numbers of all complete graphs and complete bipartite graphs, confirming the Harary–Hill and Zarankiewicz formulas.",
+  "radar": "harary-hill-conjecture",
+  "radar_more": [
+   "zarankiewicz-crossing-number-conjecture"
+  ],
+  "note": null,
+  "outside": {
+   "what": "Salazar gives a detailed exposition and extends the proof to rotation systems; Balko and Schaefer–Štefankovič also streamline or extend it.",
+   "url": "https://arxiv.org/abs/2611.03515"
+  }
+ },
+ {
+  "family": "166",
+  "problem": "Erdős distinct distances conjecture in higher dimensions",
+  "posed": null,
+  "posed_by": "Paul Erdős",
+  "class": "full",
+  "plain": "For fixed d ≥ 3, n points in R^d determine at least c_d n^{2/d} distinct distances, matching the grid.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "167",
+  "problem": "Erdős unit distance problem",
+  "posed": 1946,
+  "posed_by": "Paul Erdős",
+  "class": "bound",
+  "plain": "Shows n points in the plane have O(n^{4/3−δ}) unit-distance pairs; also proves the weak pinned distinct distances conjecture.",
+  "radar": "unit-distance-upper-bound",
+  "radar_more": [],
+  "note": "The previous bound O(n^{4/3}) was due to Spencer, Szemerédi and Trotter (1984).",
+  "outside": null
+ },
+ {
+  "family": "168",
+  "problem": "Combinatorial invariance conjecture for Kazhdan–Lusztig polynomials",
+  "posed": null,
+  "posed_by": "George Lusztig and Matthew Dyer",
+  "class": "full",
+  "plain": "Isomorphic Bruhat intervals in any Coxeter groups have the same Kazhdan–Lusztig polynomial.",
+  "radar": "combinatorial-invariance-conjecture-kazhdan-lusztig-polynomials",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "169",
+  "problem": "Shareshian–Wachs conjecture",
+  "posed": null,
+  "posed_by": "John Shareshian and Michelle Wachs",
+  "class": "part",
+  "plain": "Chromatic quasisymmetric functions of natural unit interval graphs expand positively in elementary symmetric functions, with explicit combinatorial coefficients.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Hikita (2024) proved the q = 1 case, the Stanley–Stembridge conjecture.",
+  "outside": null
+ },
+ {
+  "family": "170",
+  "problem": "Order of off-diagonal Ramsey numbers r(s,t)",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "For fixed s ≥ 5, shows r(s,t) = t^{s−1}/(log t)^{s−2+o(1)}, matching the classical upper bound up to lower-order logarithmic factors.",
+  "radar": "off-diagonal-ramsey",
+  "radar_more": [],
+  "note": "Kim (1995) settled s = 3 and Mattheus and Verstraete (2023) s = 4.",
+  "outside": null
+ },
+ {
+  "family": "171",
+  "problem": "Burr–Erdős hypercube Ramsey conjecture",
+  "posed": 1975,
+  "posed_by": "Stefan Burr and Paul Erdős",
+  "class": "full",
+  "plain": "The two-colour Ramsey number of the n-dimensional hypercube is linear in its number of vertices, 2^n.",
+  "radar": "burr-erdos-hypercube",
+  "radar_more": [],
+  "note": "The previous best bound was 2^{(2−c)n} (Tikhomirov, 2022).",
+  "outside": null
+ },
+ {
+  "family": "172",
+  "problem": "Classification of Euclidean Ramsey sets",
+  "posed": 1973,
+  "posed_by": "Paul Erdős, Ronald Graham, Peter Montgomery, Bruce Rothschild, Joel Spencer and Ernst Straus",
+  "class": "full",
+  "plain": "Classifies finite Euclidean Ramsey configurations by an algebraic condition, and disproves the Leader–Russell–Walters subtransitivity conjecture.",
+  "radar": "euclidean-ramsey-classification",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "173",
+  "problem": "Seymour's second neighbourhood conjecture",
+  "posed": 1990,
+  "posed_by": "Paul Seymour",
+  "class": "full",
+  "plain": "Every oriented graph has a vertex with at least as many vertices at distance two as at distance one.",
+  "radar": "seymour-second-neighborhood-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Bourneuf, Charbit, Coulomb and Thomassé give a short alternative proof.",
+   "url": "https://arxiv.org/abs/2611.32872"
+  }
+ },
+ {
+  "family": "174",
+  "problem": "Goddyn's thin tree conjecture",
+  "posed": null,
+  "posed_by": "Luis Goddyn",
+  "class": "full",
+  "plain": "Every k-edge-connected graph has a spanning tree containing only an O(1/k) fraction of every cut, found deterministically in polynomial time.",
+  "radar": "thin-tree-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "175",
+  "problem": "Talagrand's conjectures on expectation thresholds and discrete convexity",
+  "posed": 2010,
+  "posed_by": "Michel Talagrand",
+  "class": "full",
+  "plain": "Integral and fractional expectation thresholds agree up to a constant factor; proves Talagrand's discrete-convexity conjecture and a graph decomposition conjecture.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Park and Pham (2022) proved the Kahn–Kalai conjecture.",
+  "outside": null
+ },
+ {
+  "family": "176",
+  "problem": "Second Kahn–Kalai conjecture",
+  "posed": 2007,
+  "posed_by": "Jeff Kahn and Gil Kalai",
+  "class": "full",
+  "plain": "The appearance threshold of a graph H in G(n,p) is at most a constant times its expectation threshold times the logarithm of its edge count.",
+  "radar": "second-kahn-kalai",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "177",
+  "problem": "Existence of bounded-degree coboundary expanders",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Constructs bounded-degree simplicial complexes of every dimension at least three with uniform coboundary expansion over F_2.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "178",
+  "problem": "Existence of nonbipartite Ramanujan graphs of every degree",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "For every degree d ≥ 3, deterministically constructs nonbipartite d-regular Ramanujan graphs on all large even vertex counts.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Marcus, Spielman and Srivastava (2013) proved bipartite Ramanujan graphs exist in every degree.",
+  "outside": null
+ },
+ {
+  "family": "179",
+  "problem": "Ryser's circulant Hadamard conjecture",
+  "posed": 1963,
+  "posed_by": "Herbert Ryser",
+  "class": "full",
+  "plain": "Circulant Hadamard matrices exist only in orders 1 and 4; hence Barker sequences exist only at the known lengths up to 13.",
+  "radar": "circulant-hadamard-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "180",
+  "problem": "Barnette's conjecture",
+  "posed": 1969,
+  "posed_by": "David Barnette",
+  "class": "full",
+  "plain": "Every cubic, bipartite, planar, 3-connected graph has a Hamiltonian cycle.",
+  "radar": "barnette-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Zhentao Li gives a digested exposition of the proof.",
+   "url": "https://arxiv.org/abs/2610.30490"
+  }
+ },
+ {
+  "family": "181",
+  "problem": "Erdős–Gallai cycle decomposition conjecture",
+  "posed": 1966,
+  "posed_by": "Paul Erdős and Tibor Gallai",
+  "class": "full",
+  "plain": "The edges of any n-vertex graph can be partitioned into O(n) cycles and edges.",
+  "radar": "erdos-gallai-cycle-decomposition-conjecture",
+  "radar_more": [],
+  "note": "Bucić and Montgomery (2022) had proved O(n log* n).",
+  "outside": null
+ },
+ {
+  "family": "182",
+  "problem": "Power saving in the Sárközy–Furstenberg theorem",
+  "posed": null,
+  "posed_by": null,
+  "class": "bound",
+  "plain": "Subsets of {1,…,N} avoiding differences h(n), for intersective polynomials h such as n², have size at most N^{1−c}.",
+  "radar": null,
+  "radar_more": [],
+  "note": "For square differences this would improve Bloom and Maynard's (2022) bound to a power saving.",
+  "outside": null
+ },
+ {
+  "family": "183",
+  "problem": "Halving lines (k-set) problem",
+  "posed": null,
+  "posed_by": null,
+  "class": "bound",
+  "plain": "Improves Dey's 1998 O(n^{4/3}) bound on halving lines to O(n^{4/3−ε}) for planar sets with no three collinear points.",
+  "radar": "k-set-problem",
+  "radar_more": [],
+  "note": "The exponent improvement is non-quantitative.",
+  "outside": null
+ },
+ {
+  "family": "184",
+  "problem": "Alon–Krivelevich–Sudakov colouring conjecture",
+  "posed": 1999,
+  "posed_by": "Noga Alon, Michael Krivelevich and Benny Sudakov",
+  "class": "full",
+  "plain": "Graphs avoiding a fixed subgraph with maximum degree Δ have correspondence chromatic number O(Δ/log Δ); proves the Ajtai–Erdős–Komlós–Szemerédi independence conjecture.",
+  "radar": "aks-coloring-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "185",
+  "problem": "Infinite matroid intersection conjecture (unrestricted form)",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Two self-dual matroids on a countable set disprove the unrestricted infinite matroid intersection and packing/covering conjectures.",
+  "radar": "infinite-matroid-intersection",
+  "radar_more": [],
+  "note": "Nash-Williams' original finitary conjecture is not addressed.",
+  "outside": null
+ },
+ {
+  "family": "186",
+  "problem": "Friedgut–Kalai threshold width conjecture",
+  "posed": 1996,
+  "posed_by": "Ehud Friedgut and Gil Kalai",
+  "class": "full",
+  "plain": "Monotone graph properties invariant under relabelling have threshold width O(1/(log n)²), with analogous hypergraph bounds.",
+  "radar": "friedgut-kalai-threshold-width",
+  "radar_more": [],
+  "note": "Bourgain and Kalai (1997) had width (log n)^{−2+ε}.",
+  "outside": null
+ },
+ {
+  "family": "187",
+  "problem": "Harary's Snaky problem",
+  "posed": null,
+  "posed_by": "Frank Harary",
+  "class": "full",
+  "plain": "The first player can force the six-cell Snaky shape within 21 of its moves on the infinite board, so Snaky is a winner.",
+  "radar": "snaky-problem",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "188",
+  "problem": "Random triangle removal process",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "Repeatedly deleting random triangles from the complete graph leaves asymptotically n^{3/2}/(2√2) edges.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Bohman, Frieze and Lubetzky (2015) had shown n^{3/2+o(1)} edges.",
+  "outside": null
+ },
+ {
+  "family": "189",
+  "problem": "Erdős–Faudree–Rousseau–Schelp cycle–complete Ramsey conjecture",
+  "posed": 1978,
+  "posed_by": "Paul Erdős, Ralph Faudree, Cecil Rousseau and Richard Schelp",
+  "class": "full",
+  "plain": "Shows R(C_m, K_n) = (m−1)(n−1)+1 for all m ≥ n ≥ 3 except m = n = 3.",
+  "radar": "cycle-complete-ramsey",
+  "radar_more": [],
+  "note": "OpenAI's proof includes a computer check of 3,099 cases.",
+  "outside": {
+   "what": "Chen, Zhang and Zhang give a shorter proof that avoids the computer check.",
+   "url": "https://arxiv.org/abs/2612.30807"
+  }
+ },
+ {
+  "family": "190",
+  "problem": "Polynomial removal lemma for ordered binary matrices",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "A fixed 66 × 66 pattern shows ordered binary matrix removal cannot have polynomial bounds.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "191",
+  "problem": "Heilbronn triangle problem",
+  "posed": 1951,
+  "posed_by": "Hans Heilbronn",
+  "class": "full",
+  "plain": "Places n points in the unit square so every triangle has area at least n^{−2+c}, refuting the conjectured n^{−2+o(1)} answer.",
+  "radar": "heilbronn-triangle-problem",
+  "radar_more": [],
+  "note": "Previous best lower bound was of order log n / n² (Komlós, Pintz and Szemerédi, 1982).",
+  "outside": null
+ },
+ {
+  "family": "192",
+  "problem": "Square-root degree bound for Boolean functions",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "For every C there are Boolean functions whose sum of degree-one Fourier coefficients exceeds C√deg(f), disproving the proposed bound.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "193",
+  "problem": "Serre's positivity conjecture for intersection multiplicities",
+  "posed": 1965,
+  "posed_by": "Jean-Pierre Serre",
+  "class": "full",
+  "plain": "Intersection multiplicities of modules over regular local rings are strictly positive when dimensions add up, including ramified mixed characteristic.",
+  "radar": "serre-multiplicity-conjectures",
+  "radar_more": [],
+  "note": "Gabber had proved nonnegativity; vanishing was proved by Roberts and by Gillet–Soulé.",
+  "outside": {
+   "what": "Linquan Ma gives a shorter proof avoiding one step; Lau gives a classical proof; Ishizuka an exposition.",
+   "url": "https://arxiv.org/abs/2611.31796"
+  }
+ },
+ {
+  "family": "194",
+  "problem": "Lech's conjecture",
+  "posed": 1960,
+  "posed_by": "Christer Lech",
+  "class": "full",
+  "plain": "For flat local homomorphisms of Noetherian local rings, the multiplicity of the source is at most that of the target.",
+  "radar": "lech-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "195",
+  "problem": "Small Cohen–Macaulay modules conjecture",
+  "posed": 1975,
+  "posed_by": "Melvin Hochster",
+  "class": "full",
+  "plain": "Constructs a three-dimensional complete normal local domain over C with no nonzero finitely generated maximal Cohen–Macaulay module.",
+  "radar": "small-cohen-macaulay-modules-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "A follow-up paper relates this counterexample to the counterexample to the Eisenbud–Schreyer–Weyman Ulrich problem through one variance identity.",
+   "url": "https://arxiv.org/abs/2610.30027"
+  }
+ },
+ {
+  "family": "196",
+  "problem": "Kaplansky's zero-divisor conjecture",
+  "posed": 1956,
+  "posed_by": "Irving Kaplansky",
+  "class": "full",
+  "plain": "A finitely presented torsion-free group is constructed whose group algebra over the two-element field contains non-zero elements with product zero.",
+  "radar": "kaplansky-conjectures-group-rings",
+  "radar_more": [],
+  "note": "The counterexample is in characteristic two; the characteristic-zero case is not settled by it.",
+  "outside": {
+   "what": "Unrefereed preprint: zero divisors, and failure of direct finiteness, for torsion-free hyperbolic groups in every positive characteristic.",
+   "url": "https://arxiv.org/abs/2611.04599"
+  }
+ },
+ {
+  "family": "197",
+  "problem": "Kaplansky's direct finiteness conjecture and Gottschalk's surjunctivity conjecture",
+  "posed": 1973,
+  "posed_by": "Walter Gottschalk (surjunctivity); Irving Kaplansky (direct finiteness)",
+  "class": "full",
+  "plain": "There is a group algebra with one-sided inverses that are not two-sided, and an injective cellular automaton on a group that is not surjective.",
+  "radar": "gottschalk-surjunctivity-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Expository note on OpenAI's construction of counterexamples to the direct finiteness conjecture.",
+   "url": "https://arxiv.org/abs/2611.08268"
+  }
+ },
+ {
+  "family": "198",
+  "problem": "Little finitistic dimension conjecture",
+  "posed": 1960,
+  "posed_by": "Hyman Bass",
+  "class": "full",
+  "plain": "A finite-dimensional complex algebra is constructed whose finite-dimensional modules have finite but unbounded projective dimensions.",
+  "radar": "finitistic-dimension-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "199",
+  "problem": "Auslander-Reiten, Nakayama, Tachikawa and related homological conjectures",
+  "posed": 1975,
+  "posed_by": "Maurice Auslander and Idun Reiten",
+  "class": "full",
+  "plain": "Finite-dimensional algebras over a field of characteristic two are constructed that violate several linked conjectures on when modules are projective.",
+  "radar": "auslander-reiten-conjecture",
+  "radar_more": [
+   "nakayama-conjecture"
+  ],
+  "note": "The counterexamples are over fields of characteristic two; the summary gives none in other characteristics.",
+  "outside": null
+ },
+ {
+  "family": "200",
+  "problem": "Eisenbud-Green-Harris and lex-plus-powers conjectures",
+  "posed": 1993,
+  "posed_by": "David Eisenbud, Mark Green and Joe Harris",
+  "class": "part",
+  "plain": "Over fields of characteristic zero, ideals containing a regular sequence have the Hilbert functions and Betti number bounds predicted by lex-plus-powers ideals.",
+  "radar": "eisenbud-green-harris-conjecture",
+  "radar_more": [
+   "lex-plus-powers-conjecture"
+  ],
+  "note": "Positive characteristic is not covered.",
+  "outside": null
+ },
+ {
+  "family": "201",
+  "problem": "Kurosh's problem for division rings",
+  "posed": 1941,
+  "posed_by": "Aleksandr Kurosh",
+  "class": "full",
+  "plain": "A division ring is constructed that is algebraic over its centre and finitely generated, yet infinite-dimensional over that centre.",
+  "radar": "kurosh-division-ring",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "An outside preprint re-proves the characteristic-zero counterexample and constructs one in every prime characteristic.",
+   "url": "https://arxiv.org/abs/2612.32240"
+  }
+ },
+ {
+  "family": "202",
+  "problem": "Alperin's weight conjecture, blockwise numerical form",
+  "posed": 1986,
+  "posed_by": "Jonathan Alperin",
+  "class": "full",
+  "plain": "For every finite group and prime, the number of irreducible Brauer characters in a block equals the number of its weights.",
+  "radar": "alperin-weight-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "203",
+  "problem": "Donovan's conjecture",
+  "posed": 1975,
+  "posed_by": "Peter Donovan",
+  "class": "full",
+  "plain": "For a fixed prime, blocks of finite groups with bounded defect group fall into finitely many Morita equivalence classes.",
+  "radar": "donovan-conjecture",
+  "radar_more": [],
+  "note": "The field, or the discrete valuation ring in the integral version, is fixed and has algebraically closed residue field.",
+  "outside": null
+ },
+ {
+  "family": "204",
+  "problem": "Saturation conjecture for simply laced groups",
+  "posed": null,
+  "posed_by": "Michael Kapovich and John J. Millson",
+  "class": "part",
+  "plain": "For even spin groups, if a multiple of three compatible weights admits an invariant tensor, then the original weights do too.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Covers type D; the exceptional simply laced groups are not treated here.",
+  "outside": null
+ },
+ {
+  "family": "205",
+  "problem": "Saxl's conjecture and the tensor square conjecture",
+  "posed": 2012,
+  "posed_by": "Jan Saxl",
+  "class": "full",
+  "plain": "The tensor square of each staircase representation of a symmetric group contains every irreducible representation of that group.",
+  "radar": "tensor-square-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Zachary Slonim's exposition of the OpenAI proof, rewritten in the standard language of tabloids.",
+   "url": "https://arxiv.org/abs/2612.02906"
+  }
+ },
+ {
+  "family": "206",
+  "problem": "Finite lattice representation problem",
+  "posed": 1980,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Some finite lattices are not the congruence lattice of any finite algebra, and no algorithm can decide which ones are.",
+  "radar": "finite-lattice-representation-problem",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "207",
+  "problem": "Bass trace conjecture, including its l1 form",
+  "posed": 1976,
+  "posed_by": "Hyman Bass",
+  "class": "full",
+  "plain": "For every discrete group, traces of idempotent matrices over the l1 group algebra are supported on finitely many finite-order conjugacy classes.",
+  "radar": "bass-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "208",
+  "problem": "Benson-Etingof-Ostrik conjecture",
+  "posed": 2020,
+  "posed_by": "Dave Benson, Pavel Etingof and Victor Ostrik",
+  "class": "part",
+  "plain": "Every finite symmetric tensor category in positive characteristic admits a fibre functor to one of the higher Verlinde categories.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Only the case of finite categories is settled.",
+  "outside": null
+ },
+ {
+  "family": "209",
+  "problem": "Gersten's conjecture in algebraic K-theory",
+  "posed": 1973,
+  "posed_by": "Stephen Gersten",
+  "class": "full",
+  "plain": "Two regular local rings of mixed characteristic are given with K-theory classes that are non-zero but vanish over the fraction field.",
+  "radar": "gersten-conjecture",
+  "radar_more": [],
+  "note": "Conflicts with Satoshi Mochizuki's preprint (arXiv 1503.07966) on the local case; OpenAI gives a counterexample to one of its lemmas. No Lean proof or specialist assessment was found.",
+  "outside": null
+ },
+ {
+  "family": "210",
+  "problem": "Foulkes' conjecture",
+  "posed": 1950,
+  "posed_by": "Herbert Foulkes",
+  "class": "part",
+  "plain": "The conjectured inclusion between composed symmetric powers holds when the smaller degree is six, and for all degrees beyond a quadratic bound.",
+  "radar": "foulkes-conjecture",
+  "radar_more": [],
+  "note": "Degrees below the quadratic bound remain open when the smaller degree exceeds six.",
+  "outside": null
+ },
+ {
+  "family": "211",
+  "problem": "Scaling limit of Fortuin-Kasteleyn-weighted random planar maps",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "Critical random planar maps with random-cluster weights converge to Liouville quantum gravity spheres for q up to four, and to random trees above four.",
+  "radar": null,
+  "radar_more": [],
+  "note": "The spectral results for the Ising case use stated Brownian and Liouville quantum gravity inputs.",
+  "outside": null
+ },
+ {
+  "family": "212",
+  "problem": "Non-existence of bigeodesics in planar first-passage percolation",
+  "posed": 1986,
+  "posed_by": null,
+  "class": "full",
+  "plain": "In planar first-passage percolation with continuous independent weights, almost surely no infinite path in both directions is a geodesic.",
+  "radar": "bigeodesics-in-first-passage-percolation",
+  "radar_more": [],
+  "note": "Requires non-atomic weights and a moment condition on the minimum of four weights.",
+  "outside": {
+   "what": "Janjigian, Rassoul-Agha and Seppäläinen adapt and improve the differentiability argument for the planar corner growth model, with a Lean proof.",
+   "url": "https://arxiv.org/abs/2611.33433"
+  }
+ },
+ {
+  "family": "213",
+  "problem": "Benjamini-Schramm conjecture on critical percolation",
+  "posed": 1996,
+  "posed_by": "Itai Benjamini and Oded Schramm",
+  "class": "full",
+  "plain": "On every quasi-transitive graph with a non-trivial threshold, bond percolation has no infinite cluster exactly at the critical probability.",
+  "radar": "benjamini-schramm-criticality",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "214",
+  "problem": "Benjamini-Schramm non-uniqueness conjecture",
+  "posed": 1996,
+  "posed_by": "Itai Benjamini and Oded Schramm",
+  "class": "full",
+  "plain": "On every non-amenable quasi-transitive graph there is a range of probabilities for which percolation has infinitely many infinite clusters.",
+  "radar": "pc-less-than-pu",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "215",
+  "problem": "Mass gap of the two-dimensional O(3) and O(n) spin models",
+  "posed": 1975,
+  "posed_by": "Alexander Polyakov",
+  "class": "full",
+  "plain": "Two-dimensional O(n) spin models with n at least three have exponentially decaying correlations at every positive temperature; the O(3) continuum limit is constructed.",
+  "radar": "o3-mass-gap",
+  "radar_more": [],
+  "note": "Christophe Garban reports that many people have read and understood the short lattice paper. The longer continuum papers have no comparable independent account that we found.",
+  "outside": {
+   "what": "Ding, Huang and Yang prove exponential decay for N at least three at every temperature, by a different method and reportedly without AI.",
+   "url": "https://arxiv.org/abs/2611.04908"
+  }
+ },
+ {
+  "family": "216",
+  "problem": "Critical scaling of the two-dimensional XY model (Berezinskii-Kosterlitz-Thouless)",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "For the square-lattice XY model, the predicted critical decay of correlations and the predicted divergence of the correlation length are derived.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Some magnetisation and spin-field conclusions are conditional on height, renormalisation and field-input assumptions.",
+  "outside": null
+ },
+ {
+  "family": "217",
+  "problem": null,
+  "posed": null,
+  "posed_by": null,
+  "class": "theorem",
+  "plain": "In the low-temperature Sherrington-Kirkpatrick model, the free energy fluctuates on the scale n to the power 1/6 with a determined limit law.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Confirms a scale predicted in the physics literature.",
+  "outside": null
+ },
+ {
+  "family": "218",
+  "problem": "Universality of the critical planar Ising model",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "Weakly perturbed or weakly disordered planar Ising models have the same critical spin and interface limits as the standard model.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Restricted to sufficiently weak perturbations or disorder with square symmetry.",
+  "outside": null
+ },
+ {
+  "family": "219",
+  "problem": "Random-matrix bulk statistics for random regular graphs of fixed degree",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Eigenvalues in the bulk of a random regular graph of any fixed degree at least three follow the Gaussian orthogonal ensemble statistics.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "220",
+  "problem": "Sznitman's ballisticity conjecture for random walk in random environment",
+  "posed": 2001,
+  "posed_by": "Alain-Sol Sznitman",
+  "class": "full",
+  "plain": "A random walk in a uniformly elliptic independent environment that escapes in a direction does so with a positive deterministic speed.",
+  "radar": "sznitman-ballisticity-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "221",
+  "problem": "Mézard-Parisi formula for diluted spin glasses",
+  "posed": 2001,
+  "posed_by": "Marc Mézard and Giorgio Parisi",
+  "class": "part",
+  "plain": "The hierarchical cavity formula for the free energy is proved for diluted spin glasses with even interactions, including soft satisfiability models.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Restricted to even arity and to models meeting factorisation and positivity assumptions.",
+  "outside": {
+   "what": "Dmitry Panchenko links random K-SAT satisfiability to zero limiting energy and to the zero-temperature Mézard-Parisi formula, using OpenAI's deletion argument.",
+   "url": "https://arxiv.org/abs/2611.35973"
+  }
+ },
+ {
+  "family": "222",
+  "problem": "Free energy of Gaussian perceptron models",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "Variational formulas are proved for the free energy of several Gaussian perceptron models at every positive pattern density.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Potentials are bounded, and the jamming results depend on a stated order of limits.",
+  "outside": null
+ },
+ {
+  "family": "223",
+  "problem": "Conformal invariance of critical random-cluster interfaces",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Interfaces of critical planar random-cluster models converge to the Schramm-Loewner curves predicted for each q between zero and four.",
+  "radar": null,
+  "radar_more": [],
+  "note": "For q below one the domain must have a smooth boundary.",
+  "outside": null
+ },
+ {
+  "family": "224",
+  "problem": "Conformal invariance of Voronoi percolation",
+  "posed": 1998,
+  "posed_by": "Itai Benjamini and Oded Schramm",
+  "class": "part",
+  "plain": "Crossing probabilities of critical Poisson-Voronoi percolation, averaged over the random tiling, satisfy Cardy's formula.",
+  "radar": null,
+  "radar_more": [],
+  "note": "The critical statement is averaged over environments; conformal invariance of the full configuration is not claimed.",
+  "outside": null
+ },
+ {
+  "family": "225",
+  "problem": "Gaussian free field limit of the six-vertex model",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "Height functions of the balanced six-vertex model with a = b = 1 and c at most 2 converge to a Gaussian free field.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Unequal weights a and b are not covered.",
+  "outside": null
+ },
+ {
+  "family": "226",
+  "problem": "Double-dimer loops and CLE(4)",
+  "posed": null,
+  "posed_by": "Richard Kenyon",
+  "class": "part",
+  "plain": "Loops formed by two independent dimer coverings of a half-plane lattice converge to the conformal loop ensemble with parameter four.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Settles the Temperleyan square-lattice form in the half-plane only.",
+  "outside": null
+ },
+ {
+  "family": "227",
+  "problem": null,
+  "posed": null,
+  "posed_by": null,
+  "class": "theorem",
+  "plain": "Mixing times of heat-bath dynamics for the Sherrington-Kirkpatrick spin glass are determined above, at and below the critical temperature.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "228",
+  "problem": "Simon's problem on phase transitions in the continuum",
+  "posed": 1984,
+  "posed_by": "Barry Simon",
+  "class": "full",
+  "plain": "Pair interactions between classical particles in three dimensions are constructed for which a first-order phase transition is proved.",
+  "radar": null,
+  "radar_more": [],
+  "note": "The interactions are specially constructed and are not standard physical potentials.",
+  "outside": null
+ },
+ {
+  "family": "229",
+  "problem": "Reconstruction thresholds for broadcasting on trees with three or four states",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "For three-state symmetric and four-state ferromagnetic broadcasting on trees, the reconstruction threshold is exactly the Kesten-Stigum bound.",
+  "radar": null,
+  "radar_more": [],
+  "note": "The antiferromagnetic four-state case is not included in the summary.",
+  "outside": null
+ },
+ {
+  "family": "230",
+  "problem": "Schramm's question on the Hausdorff measure of SLE curves",
+  "posed": null,
+  "posed_by": "Oded Schramm",
+  "class": "full",
+  "plain": "An explicit gauge function gives Schramm-Loewner curves a positive and finite Hausdorff measure.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Dapeng Zhan studies the resulting measure and its use as a natural length for the curve.",
+   "url": "https://arxiv.org/abs/2610.15066"
+  }
+ },
+ {
+  "family": "231",
+  "problem": "Whether free uniform spanning forests are factors of independent labels",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "The free uniform spanning forest of any locally finite graph can be produced from independent vertex labels by one symmetric rule.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "232",
+  "problem": "Gaussian free field limits of triangular-lattice Lipschitz height functions",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "Several random height functions on the triangular lattice converge to Gaussian free fields, and one interface converges to SLE(4).",
+  "radar": null,
+  "radar_more": [],
+  "note": "Integer weights are restricted to a stated interval. Manuscripts were revised in October to repair proofs.",
+  "outside": null
+ },
+ {
+  "family": "233",
+  "problem": null,
+  "posed": null,
+  "posed_by": null,
+  "class": "theorem",
+  "plain": "Along the critical line of the Ashkin-Teller model, heights and current clusters converge jointly to objects built from one Gaussian free field.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Revised in October 2026: crossing, boundary, conditioning and convergence arguments were repaired.",
+  "outside": null
+ },
+ {
+  "family": "234",
+  "problem": null,
+  "posed": null,
+  "posed_by": null,
+  "class": "theorem",
+  "plain": "An exact variational formula is proved for the free energy of Ising spin glasses with rotationally invariant couplings at every temperature.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "235",
+  "problem": "Satisfiability threshold conjecture",
+  "posed": 1992,
+  "posed_by": "Vašek Chvátal and Bruce Reed",
+  "class": "full",
+  "plain": "Random k-SAT has a sharp limiting threshold for every k at least three, and the threshold for k = 3 is computable.",
+  "radar": "satisfiability-threshold-conjecture",
+  "radar_more": [],
+  "note": "OpenAI credits priority for the threshold's existence to Gaia Carenini's concurrent paper, ECCC TR26-229.",
+  "outside": {
+   "what": "David Gamarnik's human exposition of the proof, crediting Carenini first and OpenAI second.",
+   "url": "https://arxiv.org/abs/2611.10139"
+  }
+ },
+ {
+  "family": "236",
+  "problem": "Lyons's question on Ising models as factors of independent labels",
+  "posed": null,
+  "posed_by": "Russell Lyons",
+  "class": "part",
+  "plain": "On regular trees, the free Ising state is a factor of independent labels exactly up to the reconstruction threshold.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Settles the ferromagnetic case only.",
+  "outside": null
+ },
+ {
+  "family": "237",
+  "problem": "Nienhuis's exponent 3/4 for planar self-avoiding walk",
+  "posed": 1982,
+  "posed_by": "Bernard Nienhuis",
+  "class": "part",
+  "plain": "A uniformly random n-step self-avoiding walk on the honeycomb lattice has diameter n to the power 3/4, up to lower-order factors.",
+  "radar": "saw-three-quarter-exponent",
+  "radar_more": [],
+  "note": "Proves the diameter form on one lattice, not end-to-end distance or other lattices.",
+  "outside": null
+ },
+ {
+  "family": "238",
+  "problem": "Mixing time of the Thorp shuffle",
+  "posed": 1973,
+  "posed_by": "Edward Thorp",
+  "class": "full",
+  "plain": "For decks whose size is a power of two, the Thorp shuffle mixes the cards in a number of rounds proportional to the logarithm.",
+  "radar": "thorp-shuffle-mixing",
+  "radar_more": [],
+  "note": "Deck sizes that are not powers of two are not covered.",
+  "outside": null
+ },
+ {
+  "family": "239",
+  "problem": "Singularity probability of random symmetric sign matrices",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "A random symmetric matrix with entries plus or minus one is singular with probability about one half to the power n.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "240",
+  "problem": "Shelah's eventual categoricity conjecture",
+  "posed": 1976,
+  "posed_by": "Saharon Shelah",
+  "class": "full",
+  "plain": "If an abstract elementary class has a unique model in one sufficiently large cardinality, it does in all larger cardinalities.",
+  "radar": "shelah-categoricity-conjecture",
+  "radar_more": [],
+  "note": "Under the continuum hypothesis, one proposed threshold is shown to be insufficient, contradicting a theorem claimed by Espíndola. Only this threshold result has a Lean proof.",
+  "outside": null
+ },
+ {
+  "family": "241",
+  "problem": "Rigidity of the Turing degrees",
+  "posed": 1977,
+  "posed_by": null,
+  "class": "full",
+  "plain": "The ordering of problems by relative computability has no symmetry other than the identity.",
+  "radar": "rigidity-of-the-turing-degrees",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "242",
+  "problem": "Single-fold and finite-fold Diophantine representation",
+  "posed": 1974,
+  "posed_by": "Yuri Matiyasevich",
+  "class": "full",
+  "plain": "Every computably enumerable set can be described by a polynomial equation with exactly one auxiliary solution for each member.",
+  "radar": "single-fold-diophantine",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Domenico Cantone and Eugenio Omodeo give a modular simplification of the proof.",
+   "url": "https://arxiv.org/abs/2611.38234"
+  }
+ },
+ {
+  "family": "243",
+  "problem": "Whether choiceless polynomial time captures polynomial time",
+  "posed": 1999,
+  "posed_by": "Andreas Blass, Yuri Gurevich and Saharon Shelah",
+  "class": "full",
+  "plain": "Solving linear equations over the three-element field is a polynomial-time query that choiceless polynomial time with counting cannot express.",
+  "radar": "cpt-noncapture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "244",
+  "problem": "Whether the partition principle implies the axiom of choice",
+  "posed": 1905,
+  "posed_by": null,
+  "class": "full",
+  "plain": "A model of set theory is constructed in which the partition principle holds and the axiom of choice fails.",
+  "radar": "partition-principle",
+  "radar_more": [],
+  "note": "Assumes, as usual, that Zermelo-Fraenkel set theory is consistent.",
+  "outside": null
+ },
+ {
+  "family": "245",
+  "problem": "Barendregt-Geuvers-Klop conjecture",
+  "posed": 1993,
+  "posed_by": "Henk Barendregt, Herman Geuvers and Jan Willem Klop",
+  "class": "full",
+  "plain": "In every pure type system, if each term has some terminating reduction, then every reduction terminates.",
+  "radar": "barendregt-geuvers-klop",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "246",
+  "problem": "Cannon's conjecture",
+  "posed": 1994,
+  "posed_by": "James Cannon",
+  "class": "full",
+  "plain": "A hyperbolic group whose boundary is a two-sphere acts geometrically on hyperbolic three-space.",
+  "radar": "cannon-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "247",
+  "problem": "Burnside problem for finitely presented groups",
+  "posed": 1960,
+  "posed_by": null,
+  "class": "full",
+  "plain": "An infinite finitely presented group is constructed in which every element has finite order, a power of two.",
+  "radar": "finitely-presented-burnside",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "248",
+  "problem": "Amenability of Thompson's group F",
+  "posed": 1979,
+  "posed_by": "Richard Thompson; popularised by Ross Geoghegan",
+  "class": "full",
+  "plain": "Thompson's group F is shown to be non-amenable.",
+  "radar": "amenability-of-thompson-s-group-f",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Sang-hyun Kim and Yash Lodha give a streamlined write-up of OpenAI's proof; a second outside note is arXiv 2612.04474.",
+   "url": "https://arxiv.org/abs/2610.18360"
+  }
+ },
+ {
+  "family": "249",
+  "problem": "Eilenberg-Ganea conjecture",
+  "posed": 1957,
+  "posed_by": "Samuel Eilenberg and Tudor Ganea",
+  "class": "full",
+  "plain": "A group of cohomological dimension two is constructed that has no two-dimensional classifying space.",
+  "radar": "eilenberg-ganea-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "250",
+  "problem": "Boone-Higman conjecture",
+  "posed": 1973,
+  "posed_by": "William Boone and Graham Higman",
+  "class": "full",
+  "plain": "A finitely generated group has a decidable word problem exactly when it embeds in a finitely presented simple group.",
+  "radar": "boone-higman-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "251",
+  "problem": "Dixmier's unitarisability problem",
+  "posed": 1950,
+  "posed_by": "Jacques Dixmier",
+  "class": "full",
+  "plain": "A discrete group is amenable exactly when all its uniformly bounded Hilbert-space representations are similar to unitary ones.",
+  "radar": "dixmier-unitarizability-problem",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "252",
+  "problem": "Residual finiteness of hyperbolic groups",
+  "posed": 1987,
+  "posed_by": "Mikhael Gromov",
+  "class": "full",
+  "plain": "A torsion-free hyperbolic group is constructed that is not residually finite and not linear over any field.",
+  "radar": "residual-finiteness-of-hyperbolic-groups",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "A paper by Sandhu and Thom builds on this construction to obtain a non-sofic hyperbolic group.",
+   "url": "https://arxiv.org/abs/2610.24836"
+  }
+ },
+ {
+  "family": "253",
+  "problem": "Existence of finitely presented infinite simple amenable groups",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "An infinite group that is finitely presented, simple and amenable is constructed.",
+  "radar": "finitely-presented-simple-amenable",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "254",
+  "problem": "K(pi,1) conjecture for Artin groups",
+  "posed": 1972,
+  "posed_by": null,
+  "class": "full",
+  "plain": "The standard complex of every finite-rank Artin group has contractible universal cover, and intersections of parabolic subgroups are parabolic.",
+  "radar": "k-pi-1-conjecture-for-artin-groups",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "255",
+  "problem": "Eskin-Fisher-Whyte conjecture on polycyclic groups",
+  "posed": null,
+  "posed_by": "Alex Eskin, David Fisher and Kevin Whyte",
+  "class": "full",
+  "plain": "Any finitely generated group with the same large-scale geometry as a virtually polycyclic group is itself virtually polycyclic.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "256",
+  "problem": "Kervaire-Laudenbach conjecture and Howie's conjecture",
+  "posed": 1963,
+  "posed_by": "Michel Kervaire and François Laudenbach",
+  "class": "full",
+  "plain": "Non-singular finite systems of equations over any group can be solved in a larger group; one new generator and relation cannot trivialise a group.",
+  "radar": "kervaire-laudenbach-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "257",
+  "problem": "Whether every hyperbolic group is a CAT(0) group",
+  "posed": 1987,
+  "posed_by": "Mikhael Gromov",
+  "class": "full",
+  "plain": "A hyperbolic group is constructed that does not act geometrically on any CAT(0) space.",
+  "radar": "hyperbolic-not-cat0",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "258",
+  "problem": "Gersten's conjecture on one-relator groups",
+  "posed": 1992,
+  "posed_by": "Stephen Gersten",
+  "class": "full",
+  "plain": "One-relator groups without Baumslag-Solitar subgroups are hyperbolic, and hyperbolic one-relator groups are virtually compact special.",
+  "radar": "gersten-one-relator",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "259",
+  "problem": "Gaboriau's fixed price problem",
+  "posed": 2000,
+  "posed_by": "Damien Gaboriau",
+  "class": "full",
+  "plain": "A finitely generated group is constructed with two free measure-preserving actions of different cost.",
+  "radar": "gaboriau-fixed-price-problem",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "260",
+  "problem": "Penrose inequality",
+  "posed": 1973,
+  "posed_by": "Roger Penrose",
+  "class": "full",
+  "plain": "For asymptotically flat initial data, the mass is bounded below by the area of a surface enclosing the trapped region.",
+  "radar": "penrose-inequality",
+  "radar_more": [],
+  "note": "Uses the minimum enclosing area, under dominant energy, weak trapping and decay assumptions.",
+  "outside": {
+   "what": "Bray, Dolmen, Khuri and Schmidt publish their own proof for a class of data and discuss its relation to OpenAI's paper.",
+   "url": "https://arxiv.org/abs/2610.20559"
+  }
+ },
+ {
+  "family": "261",
+  "problem": "Localisation and delocalisation in the Anderson model",
+  "posed": 1958,
+  "posed_by": "Philip Anderson",
+  "class": "part",
+  "plain": "With uniform random potentials, all states are localised in two dimensions, and extended states exist in higher dimensions at weak disorder.",
+  "radar": "anderson-localization-delocalization",
+  "radar_more": [],
+  "note": "Restricted to uniformly distributed potentials; delocalisation is shown on an energy interval.",
+  "outside": {
+   "what": "Jaksic and Last observe that a structural argument shortens the final step of the weak-disorder proof.",
+   "url": "https://arxiv.org/abs/2610.11611"
+  }
+ },
+ {
+  "family": "262",
+  "problem": "Lieb-Thirring conjecture",
+  "posed": 1976,
+  "posed_by": "Elliott Lieb and Walter Thirring",
+  "class": "part",
+  "plain": "The sharp one-dimensional Lieb-Thirring inequality is proved for the open range of exponents, with all cases of equality.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Settles the one-dimensional range between 1/2 and 3/2; higher dimensions remain open.",
+  "outside": null
+ },
+ {
+  "family": "263",
+  "problem": "Ionisation conjecture",
+  "posed": 1984,
+  "posed_by": null,
+  "class": "full",
+  "plain": "In the Coulomb model, a molecule can bind only a bounded number of electrons more than its nuclear charge, per nucleus.",
+  "radar": "ionization-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "264",
+  "problem": "Strong cosmic censorship",
+  "posed": 1969,
+  "posed_by": "Roger Penrose",
+  "class": "part",
+  "plain": "For generic data near a rotating Kerr black hole, the spacetime cannot be extended across its horizon with locally square-integrable connection.",
+  "radar": "cosmic-censorship",
+  "radar_more": [],
+  "note": "Covers a neighbourhood of two-ended Kerr data, not general initial data.",
+  "outside": null
+ },
+ {
+  "family": "265",
+  "problem": "Area law for gapped two-dimensional quantum systems",
+  "posed": 2007,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Ground states of uniformly gapped two-dimensional lattice systems have entanglement entropy proportional to boundary length.",
+  "radar": "area-law-2d",
+  "radar_more": [],
+  "note": "Requires a unique ground state and a uniform gap.",
+  "outside": null
+ },
+ {
+  "family": "266",
+  "problem": "Mutually unbiased bases in dimension six",
+  "posed": 1989,
+  "posed_by": "Gerhard Zauner",
+  "class": "full",
+  "plain": "At most three mutually unbiased bases exist in six-dimensional complex space.",
+  "radar": "mutually-unbiased-bases-in-dimension-six",
+  "radar_more": [],
+  "note": "The exclusion is a certified computation under stated floating-point and compiler conditions.",
+  "outside": {
+   "what": "Wuttig and Tindall classify all triples by a topological argument with interval arithmetic, which also excludes a fourth basis.",
+   "url": "https://arxiv.org/abs/2611.06917"
+  }
+ },
+ {
+  "family": "267",
+  "problem": "Bose-Einstein condensation in an interacting gas",
+  "posed": 1956,
+  "posed_by": null,
+  "class": "full",
+  "plain": "A dilute gas of hard spheres in three dimensions has a condensate at sufficiently low positive temperature in the infinite-volume limit.",
+  "radar": "bose-einstein-condensation",
+  "radar_more": [],
+  "note": "Positive-temperature result is for hard spheres at small density.",
+  "outside": null
+ },
+ {
+  "family": "268",
+  "problem": "Haldane's conjecture on integer-spin chains",
+  "posed": 1983,
+  "posed_by": "Duncan Haldane",
+  "class": "part",
+  "plain": "The spin-one antiferromagnetic Heisenberg chain with periodic boundary has an energy gap that stays positive as the chain grows.",
+  "radar": "haldane-conjecture",
+  "radar_more": [],
+  "note": "Haldane's prediction covers all integer spins; only spin one is treated. The proof is computer-assisted.",
+  "outside": {
+   "what": "Lu checks, explains and formalises the computer-assisted proof in Lean, and certifies gaps in seven further systems.",
+   "url": "https://arxiv.org/abs/2611.11049"
+  }
+ },
+ {
+  "family": "269",
+  "problem": "Spectral gap of the Laughlin state",
+  "posed": 1983,
+  "posed_by": null,
+  "class": "full",
+  "plain": "The model Hamiltonian for the Laughlin state at filling one third has a uniform gap that survives weak disorder.",
+  "radar": "laughlin-gap",
+  "radar_more": [],
+  "note": "Treats the fermionic state at filling one third on the sphere.",
+  "outside": null
+ },
+ {
+  "family": "270",
+  "problem": "Threshold bound states of the BFSS matrix model",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "The matrix model has exactly one normalisable zero-energy state for every finite rank at least two.",
+  "radar": null,
+  "radar_more": [],
+  "note": "The companion result on positive-energy states contradicts a statement in the original BFSS paper.",
+  "outside": null
+ },
+ {
+  "family": "271",
+  "problem": "Spontaneous magnetisation of the quantum Heisenberg ferromagnet",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Quantum Heisenberg ferromagnets are magnetised at low temperature in three or more dimensions, with Bloch's temperature law in three.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "272",
+  "problem": "PPT-square conjecture",
+  "posed": 2012,
+  "posed_by": "Matthias Christandl",
+  "class": "full",
+  "plain": "A quantum channel is constructed whose square is not entanglement breaking although the channel has positive partial transpose.",
+  "radar": "ppt-squared-conjecture",
+  "radar_more": [],
+  "note": "The result on zero distillable secret key holds for a specified class of protocols.",
+  "outside": null
+ },
+ {
+  "family": "273",
+  "problem": "Entropy photon-number inequality",
+  "posed": 2008,
+  "posed_by": "Saikat Guha, Baris Erkmen and Jeffrey Shapiro",
+  "class": "full",
+  "plain": "Mixing two independent light signals at a beam splitter gives output entropy at least as large as the predicted bound.",
+  "radar": "entropy-photon-number-inequality",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "274",
+  "problem": "Whether parity is in QAC0",
+  "posed": 1999,
+  "posed_by": "Cristopher Moore",
+  "class": "full",
+  "plain": "Constant-depth quantum circuits of polynomial size with unbounded Toffoli gates cannot compute the parity of their input.",
+  "radar": "parity-not-in-qac0",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Grier, Morris and Vasconcelos give an accessible exposition; Gretta and Joshi strengthen the bound in arXiv 2612.13584.",
+   "url": "https://arxiv.org/abs/2612.13040"
+  }
+ },
+ {
+  "family": "275",
+  "problem": null,
+  "posed": null,
+  "posed_by": null,
+  "class": "theorem",
+  "plain": "Approximating the ground-state energy of electrons among fixed nuclei in continuous space is as hard as any problem in the class QMA.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "276",
+  "problem": "Classical capacity of the amplitude damping channel",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "An explicit one-variable formula gives the classical capacity of every generalised amplitude damping channel.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "277",
+  "problem": "Exponential parallel repetition for entangled games",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "For any two-player game with entangled value below one, the chance of winning too many repetitions decays exponentially.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "278",
+  "problem": "Non-interacting ensemble representability in density functional theory",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "A three-electron molecule is constructed whose density cannot come from non-interacting electrons in one potential of a standard class.",
+  "radar": null,
+  "radar_more": [],
+  "note": "The counterexample applies to one stated class of potentials; the nuclear charge is not given numerically.",
+  "outside": null
+ },
+ {
+  "family": "279",
+  "problem": "Exact polynomial-time quantum factoring",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Integers can be factored with certainty in polynomial time by quantum circuits using one fixed finite gate set.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "280",
+  "problem": "Strong locality conjecture for unitary vertex operator algebras",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "Unitary strongly rational vertex operator algebras generate conformal nets with matching representation categories.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Settles the strongly rational case only.",
+  "outside": null
+ },
+ {
+  "family": "281",
+  "problem": "Whether QAOA reaches the Sherrington-Kirkpatrick optimum",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "The quantum approximate optimisation algorithm reaches the optimal energy of the Sherrington-Kirkpatrick model as depth grows.",
+  "radar": null,
+  "radar_more": [],
+  "note": "System size tends to infinity before circuit depth, so no finite-size guarantee is given.",
+  "outside": null
+ },
+ {
+  "family": "282",
+  "problem": "Scale invariance versus conformal invariance in four dimensions",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "Under stated axioms, scale-invariant unitary quantum field theories in four dimensions are locally conformally invariant.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Conditional on net, field-reconstruction and spectral hypotheses. The conclusion concerns local identities only.",
+  "outside": null
+ },
+ {
+  "family": "283",
+  "problem": "Aaronson-Kuperberg unitary synthesis problem",
+  "posed": 2007,
+  "posed_by": "Scott Aaronson and Greg Kuperberg",
+  "class": "full",
+  "plain": "Every quantum operation on n qubits can be approximated by a polynomial-size circuit with access to a suitable Boolean oracle.",
+  "radar": "unitary-synthesis-problem",
+  "radar_more": [],
+  "note": "Error is a fixed constant, and the oracle need not be efficiently computable.",
+  "outside": {
+   "what": "Berry, Rawat, Simon and Low reduce the cost to linearly many queries with a classically computable oracle.",
+   "url": "https://arxiv.org/abs/2612.20543"
+  }
+ },
+ {
+  "family": "284",
+  "problem": "Largest gap between randomised and quantum query complexity",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "For total Boolean functions, randomised query complexity can be nearly the fourth power of quantum query complexity, matching the known upper bound.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "285",
+  "problem": "Baum-Connes conjecture and Kadison-Kaplansky conjecture",
+  "posed": 1982,
+  "posed_by": "Paul Baum and Alain Connes",
+  "class": "full",
+  "plain": "Groups are constructed for which the reduced Baum-Connes assembly map is not injective or not surjective; a torsion-free group has a non-trivial projection.",
+  "radar": "baum-connes-conjecture",
+  "radar_more": [
+   "kadison-kaplansky-conjecture",
+   "novikov-conjecture"
+  ],
+  "note": null,
+  "outside": {
+   "what": "Lück and Schick show that the surjectivity counterexample groups satisfy the full Farrell-Jones conjecture.",
+   "url": "https://arxiv.org/abs/2612.09636"
+  }
+ },
+ {
+  "family": "286",
+  "problem": "Connes' rigidity conjecture for property (T) groups",
+  "posed": null,
+  "posed_by": "Alain Connes",
+  "class": "part",
+  "plain": "For lattices with property (T) over local fields, the group von Neumann algebra determines the group and its twisting data up to stated equivalences.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Covers lattices over characteristic-zero local fields, not all property (T) groups.",
+  "outside": null
+ },
+ {
+  "family": "287",
+  "problem": "Free group factor isomorphism problem",
+  "posed": 1936,
+  "posed_by": "Francis Murray and John von Neumann",
+  "class": "full",
+  "plain": "The von Neumann algebras of free groups on two or more generators are all isomorphic.",
+  "radar": "free-group-factor-problem",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Dimitri Shlyakhtenko extends the method to semicircular C*-algebras in a paper stated not to depend on OpenAI's.",
+   "url": "https://arxiv.org/abs/2610.19590"
+  }
+ },
+ {
+  "family": "288",
+  "problem": "Kadison's similarity problem",
+  "posed": 1955,
+  "posed_by": "Richard Kadison",
+  "class": "full",
+  "plain": "Every bounded homomorphism from a C*-algebra to Hilbert-space operators is similar to one that preserves adjoints.",
+  "radar": "similarity-problem",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "289",
+  "problem": "Kadison-Kastler stability conjecture",
+  "posed": 1972,
+  "posed_by": "Richard Kadison and Daniel Kastler",
+  "class": "full",
+  "plain": "Two von Neumann algebras whose unit balls are close enough are conjugate by a unitary close to the identity.",
+  "radar": "kadison-kastler-conjecture",
+  "radar_more": [],
+  "note": "The corresponding statement fails for one-sided inclusions and for separable C*-algebras.",
+  "outside": null
+ },
+ {
+  "family": "290",
+  "problem": "Connes' bicentraliser problem",
+  "posed": 1980,
+  "posed_by": "Alain Connes",
+  "class": "full",
+  "plain": "Every type III1 factor with separable predual has trivial bicentraliser, and a relative version also holds.",
+  "radar": "connes-bicentralizer",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "291",
+  "problem": "Toms-Winter conjecture",
+  "posed": 2008,
+  "posed_by": "Andrew Toms and Wilhelm Winter",
+  "class": "full",
+  "plain": "Three regularity properties of simple nuclear C*-algebras coincide in the unital case; amenable group actions on such algebras are stably absorbing.",
+  "radar": "toms-winter-conjecture",
+  "radar_more": [],
+  "note": "The Toms-Winter result is stated for unital algebras.",
+  "outside": {
+   "what": "Eusebio Gardella extends the equivariant stability theorem from amenable groups to amenable actions.",
+   "url": "https://arxiv.org/abs/2611.00995"
+  }
+ },
+ {
+  "family": "292",
+  "problem": "Kirchberg's O2 embedding problem",
+  "posed": null,
+  "posed_by": "Eberhard Kirchberg",
+  "class": "full",
+  "plain": "A separable C*-algebra is constructed that does not embed in the norm ultrapower of the Cuntz algebra O2.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "293",
+  "problem": "Hyperinvariant subspace problem",
+  "posed": 1970,
+  "posed_by": null,
+  "class": "full",
+  "plain": "A bounded operator on Hilbert space is constructed for which no proper closed subspace is invariant under all commuting operators.",
+  "radar": "hyperinvariant-subspace-problem",
+  "radar_more": [],
+  "note": "This does not settle the ordinary invariant subspace problem.",
+  "outside": null
+ },
+ {
+  "family": "294",
+  "problem": "Kaplansky's quasitrace problem",
+  "posed": 1982,
+  "posed_by": "Irving Kaplansky",
+  "class": "full",
+  "plain": "A C*-algebra is constructed that has quasitraces, none of which is a trace.",
+  "radar": "kaplansky-quasitrace-problem",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Blackadar and Rørdam give their own presentation of the OpenAI proof.",
+   "url": "https://arxiv.org/abs/2612.08292"
+  }
+ },
+ {
+  "family": "295",
+  "problem": "Kadison-Ringrose cohomology conjecture",
+  "posed": 1971,
+  "posed_by": "Richard Kadison and John Ringrose",
+  "class": "full",
+  "plain": "All higher bounded Hochschild cohomology groups of a von Neumann algebra with coefficients in itself vanish.",
+  "radar": "kadison-ringrose-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "296",
+  "problem": "Generator problem for von Neumann algebras",
+  "posed": 1967,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Every type II1 factor with separable predual is generated by a single operator.",
+  "radar": "generator-problem-von-neumann-algebras",
+  "radar_more": [],
+  "note": "Stated for type II1 factors, the case to which the general problem is usually reduced.",
+  "outside": {
+   "what": "Dimitri Shlyakhtenko reports that specialists are sure families 287, 294 and 296 are correct, and that human proofs of 287 and 296 exist.",
+   "url": "https://serfatysylvia.github.io/AI-proofs-commentary/shlyakhtenko-operator-algebras.html"
+  }
+ },
+ {
+  "family": "297",
+  "problem": "Naimark's problem",
+  "posed": 1951,
+  "posed_by": "Mark Naimark",
+  "class": "full",
+  "plain": "A C*-algebra with only one irreducible representation, not isomorphic to the compact operators, is constructed without extra set-theoretic axioms.",
+  "radar": null,
+  "radar_more": [],
+  "note": "OpenAI presents this as an alternative to Tanaka's earlier construction, arXiv 2609.26930. The example is non-separable.",
+  "outside": null
+ },
+ {
+  "family": "298",
+  "problem": "Voiculescu's question on the two definitions of free entropy",
+  "posed": 1998,
+  "posed_by": "Dan Voiculescu",
+  "class": "full",
+  "plain": "A tuple of operators is constructed whose microstates and non-microstates free entropies are both finite but different.",
+  "radar": "voiculescu-free-entropy",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "David Jekel publishes a further paper on counterexamples, crediting OpenAI with the first finite example.",
+   "url": "https://arxiv.org/abs/2610.27243"
+  }
+ },
+ {
+  "family": "299",
+  "problem": "Kirchberg-Rørdam question on central sequence algebras and Jiang-Su stability",
+  "posed": null,
+  "posed_by": "Eberhard Kirchberg and Mikael Rørdam",
+  "class": "full",
+  "plain": "A separable unital C*-algebra absorbs the Jiang-Su algebra exactly when its central sequence algebra has no characters.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "300",
+  "problem": "Popa-Vaes quadratic paving conjecture",
+  "posed": 2015,
+  "posed_by": "Sorin Popa and Stefaan Vaes",
+  "class": "full",
+  "plain": "Self-adjoint operators in a von Neumann algebra can be paved relative to any maximal abelian subalgebra with quadratically many blocks.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "301",
+  "problem": "Robert's trace-cone question",
+  "posed": null,
+  "posed_by": "Leonel Robert",
+  "class": "full",
+  "plain": "After stabilisation with the Razak-Jacelon algebra, separable nuclear C*-algebras are classified by their cones of traces.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "302",
+  "problem": "Whether radius of comparison equals half the mean dimension",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "For minimal homeomorphisms, a comparison invariant of the associated C*-algebra equals half the mean dimension of the system.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Elliott and Niu publish a paper on the same relation, with arguments based on the OpenAI preprint.",
+   "url": "https://arxiv.org/abs/2610.11143"
+  }
+ },
+ {
+  "family": "303",
+  "problem": "Whether pure infiniteness implies strong pure infiniteness",
+  "posed": null,
+  "posed_by": "Eberhard Kirchberg and Mikael Rørdam",
+  "class": "full",
+  "plain": "Purely infinite C*-algebras are strongly purely infinite, so separable nuclear ones absorb the Cuntz algebra with infinitely many generators.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "304",
+  "problem": "Hilbert-Smith conjecture",
+  "posed": 1941,
+  "posed_by": "David Hilbert and Paul Smith",
+  "class": "full",
+  "plain": "A locally compact group acting faithfully and continuously on a connected finite-dimensional manifold must be a Lie group.",
+  "radar": "hilbert-smith-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "305",
+  "problem": "Four-dimensional disk embedding conjecture and Wall's conjecture on duality groups",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Four-dimensional disc embedding fails in general, and a duality group of dimension four is constructed that is not a closed aspherical manifold group.",
+  "radar": "wall-pd-group-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "306",
+  "problem": "Purely cosmetic surgery conjecture",
+  "posed": 1990,
+  "posed_by": "Cameron Gordon",
+  "class": "full",
+  "plain": "Different Dehn surgeries on a non-trivial knot in the three-sphere never give the same oriented manifold.",
+  "radar": "cosmetic-surgery-conjecture",
+  "radar_more": [],
+  "note": "The version for knots in general three-manifolds is not covered.",
+  "outside": null
+ },
+ {
+  "family": "307",
+  "problem": "Rational coarse Novikov conjecture",
+  "posed": 1995,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Bounded-geometry spaces are constructed for which the coarse assembly maps are not rationally injective.",
+  "radar": "coarse-novikov-conjecture",
+  "radar_more": [
+   "novikov-conjecture"
+  ],
+  "note": "Concerns the coarse conjecture; the original Novikov conjecture on higher signatures is not addressed by this result.",
+  "outside": null
+ },
+ {
+  "family": "308",
+  "problem": "Existence of Smith-Toda complexes",
+  "posed": 1971,
+  "posed_by": null,
+  "class": "full",
+  "plain": "For every height, a finite spectrum with the prescribed Brown-Peterson homology exists at some prime.",
+  "radar": "smith-toda-complexes",
+  "radar_more": [],
+  "note": "The prime depends on the height, so existence at every prime is not determined.",
+  "outside": {
+   "what": "Vigleik Angeltveit shows that V(4) exists for every prime at least 11, improving on the prime 1009.",
+   "url": "https://arxiv.org/abs/2610.23215"
+  }
+ },
+ {
+  "family": "309",
+  "problem": "Odd-primary Kervaire invariant problem at the prime three",
+  "posed": 1969,
+  "posed_by": null,
+  "class": "full",
+  "plain": "At the prime three, exactly three of the candidate Kervaire invariant classes survive, in stems 10, 106 and 322.",
+  "radar": "odd-kervaire-invariant",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "310",
+  "problem": "Quillen's conjecture on p-subgroup complexes",
+  "posed": 1978,
+  "posed_by": "Daniel Quillen",
+  "class": "full",
+  "plain": "If a finite group has no non-trivial normal p-subgroup, its complex of elementary abelian p-subgroups has non-zero rational homology.",
+  "radar": "quillen-conjecture-p-subgroup-complex",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "311",
+  "problem": "Hovey-Strickland conjecture",
+  "posed": 1999,
+  "posed_by": "Mark Hovey and Neil Strickland",
+  "class": "full",
+  "plain": "Dualisable K(n)-local spectra have exactly n + 2 thick tensor ideals, following a proof of Chai's invariant ideal conjecture.",
+  "radar": "hovey-strickland-conjecture",
+  "radar_more": [],
+  "note": "Uses an implication proved earlier by Barthel, Heard and Naumann.",
+  "outside": null
+ },
+ {
+  "family": "312",
+  "problem": "Grothendieck's homotopy hypothesis",
+  "posed": 1983,
+  "posed_by": "Alexander Grothendieck",
+  "class": "full",
+  "plain": "Grothendieck's algebraic infinity-groupoids describe the same homotopy theory as topological spaces.",
+  "radar": "homotopy-hypothesis",
+  "radar_more": [],
+  "note": "Stated for coherators in the Ara-Henry convention.",
+  "outside": null
+ },
+ {
+  "family": "313",
+  "problem": "Hovey-Strickland question on homotopy groups of the K(n)-local sphere",
+  "posed": 1999,
+  "posed_by": "Mark Hovey and Neil Strickland",
+  "class": "full",
+  "plain": "Every homotopy group of the K(n)-local sphere is a finitely generated module over the p-adic integers.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "314",
+  "problem": "Inclusions of prime ideals in equivariant stable homotopy theory",
+  "posed": 2017,
+  "posed_by": "Paul Balmer and Beren Sanders",
+  "class": "full",
+  "plain": "For finite p-groups, the loss of chromatic height between fixed-point functors equals the shortest length of a chain with cyclic quotients.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "315",
+  "problem": "Singer conjecture",
+  "posed": 1976,
+  "posed_by": "Isadore Singer",
+  "class": "part",
+  "plain": "For closed aspherical four-manifolds, the L2-Betti numbers of the universal cover vanish outside degree two.",
+  "radar": "singer-conjecture",
+  "radar_more": [],
+  "note": "Settles dimension four only.",
+  "outside": null
+ },
+ {
+  "family": "316",
+  "problem": "Curtis's conjecture",
+  "posed": 1969,
+  "posed_by": "Edward Curtis",
+  "class": "full",
+  "plain": "The mod-two Hurewicz image of the stable sphere consists only of Hopf invariant one and Kervaire invariant one classes.",
+  "radar": "curtis-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "317",
+  "problem": "Ara-Maltsiniotis conjecture on Thomason model structures",
+  "posed": null,
+  "posed_by": "Dimitri Ara and Georges Maltsiniotis",
+  "class": "full",
+  "plain": "Strict higher categories of every dimension model the homotopy theory of spaces through a Thomason model structure.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "318",
+  "problem": "Chromatic splitting conjecture",
+  "posed": 1995,
+  "posed_by": "Michael Hopkins",
+  "class": "full",
+  "plain": "The strong form fails at height three for primes at least five, and the weak form fails at certain larger heights.",
+  "radar": "chromatic-splitting-conjecture",
+  "radar_more": [],
+  "note": "A filtration by the predicted pieces still exists for large primes.",
+  "outside": null
+ },
+ {
+  "family": "319",
+  "problem": "Hahn-Wilson conjecture on fp-spectra",
+  "posed": null,
+  "posed_by": "Jeremy Hahn and Dylan Wilson",
+  "class": "full",
+  "plain": "At height two and large primes, a spectrum of finite presentation type two is constructed that the expected building block does not generate.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "320",
+  "problem": "Borel conjecture for aspherical manifolds",
+  "posed": 1953,
+  "posed_by": "Armand Borel",
+  "class": "full",
+  "plain": "Two closed aspherical four-manifolds are constructed that are homotopy equivalent but not homeomorphic.",
+  "radar": "borel-conjecture-topology",
+  "radar_more": [],
+  "note": "The counterexample is in dimension four; the conjecture in higher dimensions is not affected.",
+  "outside": null
+ },
+ {
+  "family": "321",
+  "problem": "Wall's D(2) problem",
+  "posed": 1965,
+  "posed_by": "C. T. C. Wall",
+  "class": "full",
+  "plain": "A finite three-dimensional complex is constructed that is two-dimensional homologically but is not equivalent to any finite two-dimensional complex.",
+  "radar": "wall-d-2-problem",
+  "radar_more": [],
+  "note": "The example has infinite fundamental group, so the case of finite groups is not addressed.",
+  "outside": null
+ },
+ {
+  "family": "322",
+  "problem": "Tingley's problem",
+  "posed": 1987,
+  "posed_by": "Daryl Tingley",
+  "class": "full",
+  "plain": "A distance-preserving bijection between unit spheres of two real Banach spaces extends to a linear isometry of the whole spaces.",
+  "radar": "tingley-problem",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "323",
+  "problem": "Separable quotient problem",
+  "posed": 1932,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Whether every infinite-dimensional Banach space has a separable infinite-dimensional quotient cannot be decided from the standard axioms of set theory.",
+  "radar": "separable-quotient-problem",
+  "radar_more": [],
+  "note": "The positive direction assumes consistency of a measurable cardinal; the counterexample assumes the continuum hypothesis.",
+  "outside": {
+   "what": "Spiros Argyros publishes a description of OpenAI's space with no separable quotient.",
+   "url": "https://arxiv.org/abs/2611.21328"
+  }
+ },
+ {
+  "family": "324",
+  "problem": "Lipschitz isomorphism problem for separable Banach spaces",
+  "posed": 1964,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Two separable Banach spaces are constructed that are bi-Lipschitz equivalent but not linearly isomorphic.",
+  "radar": "lipschitz-isomorphism-separable",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Tanaka builds on the construction to obtain non-isomorphic separable spaces at Lipschitz distance one.",
+   "url": "https://arxiv.org/abs/2611.06493"
+  }
+ },
+ {
+  "family": "325",
+  "problem": "Crouzeix's conjecture, complete form",
+  "posed": 2004,
+  "posed_by": "Michel Crouzeix",
+  "class": "full",
+  "plain": "The norm of a polynomial of an operator is at most twice its maximum on the numerical range, for matrix-valued polynomials too.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Putinar and Tsikalas place the mechanism of the proof in a general framework for matrix-valued functional calculus bounds.",
+   "url": "https://arxiv.org/abs/2611.01503"
+  }
+ },
+ {
+  "family": "326",
+  "problem": "Cotype-cotype conjecture",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "If a Banach space with the approximation property and its dual both have finite cotype, then the space has non-trivial type.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Requires the approximation property.",
+  "outside": {
+   "what": "An outside preprint shows that the approximation property cannot be replaced by the metric compact version.",
+   "url": "https://arxiv.org/abs/2612.19979"
+  }
+ },
+ {
+  "family": "327",
+  "problem": "Naor's question on Markov type and uniform convexity",
+  "posed": null,
+  "posed_by": "Assaf Naor",
+  "class": "full",
+  "plain": "A Banach space with non-trivial Markov type has an equivalent uniformly convex norm.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "328",
+  "problem": "Fixed point problem for reflexive Banach spaces",
+  "posed": 1965,
+  "posed_by": "William Kirk",
+  "class": "full",
+  "plain": "Every non-expansive map of a bounded closed convex set in a reflexive Banach space into itself has a fixed point.",
+  "radar": "kirk-fixed-point-problem",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "329",
+  "problem": "Duality conjecture for entropy numbers",
+  "posed": 1972,
+  "posed_by": "Albrecht Pietsch",
+  "class": "full",
+  "plain": "Covering numbers of convex bodies and of their polars are not comparable with universal constants.",
+  "radar": "duality-conjecture-for-entropy-numbers",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "330",
+  "problem": "Kalton's question on Lipschitz-free spaces",
+  "posed": null,
+  "posed_by": "Nigel Kalton",
+  "class": "full",
+  "plain": "A uniformly discrete metric space is constructed whose Lipschitz-free space lacks the bounded approximation property.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "331",
+  "problem": null,
+  "posed": null,
+  "posed_by": null,
+  "class": "theorem",
+  "plain": "A reflexive Banach space is constructed that is asymptotically midpoint uniformly convex but has no equivalent asymptotically uniformly convex norm.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Extends an earlier separation by Baudier to reflexive spaces.",
+  "outside": null
+ },
+ {
+  "family": "332",
+  "problem": "Ball's Lipschitz extension problem for maps into l1",
+  "posed": 1992,
+  "posed_by": "Keith Ball",
+  "class": "full",
+  "plain": "Lipschitz maps from a subset of Hilbert space into l1 extend to the whole space with a bounded loss.",
+  "radar": "ball-extension-l1",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "333",
+  "problem": "Isometric immersion of surfaces in four-dimensional space",
+  "posed": 1970,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Every closed smooth Riemannian surface can be immersed isometrically and smoothly in four-dimensional Euclidean space.",
+  "radar": "isometric-immersion-r4",
+  "radar_more": [],
+  "note": "Covers closed surfaces; non-compact surfaces are not included.",
+  "outside": null
+ },
+ {
+  "family": "334",
+  "problem": "Local isometric immersion of surfaces in three-dimensional space",
+  "posed": 1926,
+  "posed_by": null,
+  "class": "full",
+  "plain": "A smooth surface metric is constructed that cannot be realised in three-dimensional space on any neighbourhood of a certain point.",
+  "radar": "local-isometric-embedding-r3",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "335",
+  "problem": "Gromov-Lawson conjecture and Gromov's bound for simplicial volume",
+  "posed": 1983,
+  "posed_by": "Mikhael Gromov and H. Blaine Lawson",
+  "class": "full",
+  "plain": "Simplicial volume is bounded by an integral of negative scalar curvature; closed aspherical manifolds admit no metric of positive scalar curvature.",
+  "radar": "gromov-lawson-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "336",
+  "problem": "Gromov's macroscopic dimension conjecture for positive scalar curvature",
+  "posed": null,
+  "posed_by": "Mikhael Gromov",
+  "class": "full",
+  "plain": "Manifolds with uniformly positive scalar curvature, even in a spectral sense, are close to spaces of dimension at least two lower.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Yuchen Bi adapts ideas from this family to prove a weighted cube inequality in all dimensions.",
+   "url": "https://arxiv.org/abs/2610.28390"
+  }
+ },
+ {
+  "family": "337",
+  "problem": "Cartan-Hadamard conjecture",
+  "posed": 1976,
+  "posed_by": null,
+  "class": "full",
+  "plain": "In simply connected manifolds of non-positive curvature, the Euclidean isoperimetric inequality, or its hyperbolic counterpart, holds in every dimension.",
+  "radar": "cartan-hadamard-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Alexander Lytchak clarifies and streamlines the proof of the filling inequalities in CAT(0) spaces.",
+   "url": "https://arxiv.org/abs/2611.13159"
+  }
+ },
+ {
+  "family": "338",
+  "problem": "Yau's uniformisation conjecture",
+  "posed": 1974,
+  "posed_by": "Shing-Tung Yau",
+  "class": "full",
+  "plain": "Every complete non-compact Kähler manifold of positive holomorphic bisectional curvature is biholomorphic to complex Euclidean space.",
+  "radar": "yau-uniformization-conjecture",
+  "radar_more": [
+   "yau-conjectures"
+  ],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "339",
+  "problem": "Katok's entropy rigidity conjecture",
+  "posed": 1982,
+  "posed_by": "Anatole Katok",
+  "class": "full",
+  "plain": "On negatively curved closed manifolds, Liouville measure maximises entropy only when the metric is locally symmetric.",
+  "radar": "katok-entropy-rigidity",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "340",
+  "problem": "Nearby Lagrangian conjecture",
+  "posed": 1986,
+  "posed_by": "Vladimir Arnold",
+  "class": "full",
+  "plain": "An exact Lagrangian submanifold in a cotangent bundle is constructed that is not Hamiltonian isotopic to the zero section.",
+  "radar": "nearby-lagrangian-conjecture",
+  "radar_more": [],
+  "note": "The example is in a large unspecified dimension.",
+  "outside": null
+ },
+ {
+  "family": "341",
+  "problem": "Donaldson's hypersymplectic conjecture",
+  "posed": 2006,
+  "posed_by": "Simon Donaldson",
+  "class": "full",
+  "plain": "A hypersymplectic triple on a closed four-manifold can be deformed, without changing cohomology classes, to a hyperkähler triple.",
+  "radar": "donaldson-hypersymplectic",
+  "radar_more": [],
+  "note": "Revised in October 2026 to remove a dependence on a cone comparison in family 342.",
+  "outside": null
+ },
+ {
+  "family": "342",
+  "problem": "Donaldson's tamed-to-compatible question",
+  "posed": 2006,
+  "posed_by": "Simon Donaldson",
+  "class": "full",
+  "plain": "An almost complex structure on a closed four-manifold tamed by a symplectic form is also compatible with some symplectic form.",
+  "radar": "donaldson-tamed-to-compatible-question",
+  "radar_more": [],
+  "note": "Revised in October 2026: a claimed equality of cones was corrected and a strict-inclusion example added.",
+  "outside": null
+ },
+ {
+  "family": "343",
+  "problem": "Siegel-Yao conjecture on symplectic ball packing",
+  "posed": null,
+  "posed_by": "Kyler Siegel and Yuan Yao",
+  "class": "full",
+  "plain": "In dimension six and above, balls pack symplectically into a ball exactly when volume and pairwise size conditions hold.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "344",
+  "problem": "Blaschke conjecture",
+  "posed": 1921,
+  "posed_by": "Wilhelm Blaschke",
+  "class": "full",
+  "plain": "A closed manifold whose injectivity radius equals its diameter is a round sphere or a standard projective space.",
+  "radar": "blaschke-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "345",
+  "problem": "Closed geodesics on Riemannian spheres",
+  "posed": 1927,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Every Riemannian metric on a sphere of dimension at least two has infinitely many distinct closed geodesics.",
+  "radar": "closed-geodesics-spheres",
+  "radar_more": [],
+  "note": "Applies to Riemannian metrics;",
+  "outside": null
+ },
+ {
+  "family": "346",
+  "problem": "Regularity of stationary integral varifolds",
+  "posed": 1972,
+  "posed_by": null,
+  "class": "full",
+  "plain": "The singular set of a stationary integral varifold in Euclidean space has dimension at least one lower than the varifold.",
+  "radar": "stationary-varifold-regularity",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "347",
+  "problem": "Arnold conjecture, strong Morse-theoretic form",
+  "posed": 1965,
+  "posed_by": "Vladimir Arnold",
+  "class": "full",
+  "plain": "Hamiltonian maps are constructed with fewer fixed points than the minimum number of critical points of a smooth function.",
+  "radar": "arnold-conjecture",
+  "radar_more": [],
+  "note": "Hao Jiao posted a counterexample in September 2026. The Lean file covers the degenerate example only. Conflicts with a 2013 preprint by Ma (arXiv 0808.0613).",
+  "outside": {
+   "what": "Blakey and Krutowski give degenerate counterexamples on several families of flag varieties.",
+   "url": "https://arxiv.org/abs/2611.09694"
+  }
+ },
+ {
+  "family": "348",
+  "problem": "Classification of Einstein four-manifolds of non-negative sectional curvature",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Positive Einstein four-manifolds with non-negative sectional curvature are covered by a sphere, a projective plane or a product of spheres.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "349",
+  "problem": "Solomon-Yau least-volume conjecture",
+  "posed": null,
+  "posed_by": "Bruce Solomon and Shing-Tung Yau",
+  "class": "full",
+  "plain": "Among minimal hypersurfaces of a round sphere other than great spheres, the smallest volume is that of a Clifford product.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "350",
+  "problem": "Yau's conjecture on nodal sets of eigenfunctions",
+  "posed": 1982,
+  "posed_by": "Shing-Tung Yau",
+  "class": "full",
+  "plain": "The conjectured upper bound on nodal length holds on closed surfaces but fails for some smooth metrics in dimensions three, four and five.",
+  "radar": "yau-nodal-conjecture",
+  "radar_more": [
+   "yau-conjectures"
+  ],
+  "note": "The outcome is positive for surfaces and negative for higher dimensions with smooth metrics.",
+  "outside": null
+ },
+ {
+  "family": "351",
+  "problem": "Scalar curvature extension conjecture for Ricci flow",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Bounded scalar curvature prevents singularities of Ricci flow on closed four-manifolds, but not in general in higher dimensions.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "352",
+  "problem": "Chen's conjecture on long-time existence of Calabi flow",
+  "posed": null,
+  "posed_by": "Xiuxiong Chen",
+  "class": "full",
+  "plain": "A smooth Kähler metric on ten-dimensional complex projective space is constructed whose Calabi flow becomes singular in finite time.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "353",
+  "problem": "Affine Bernstein problem in higher dimensions",
+  "posed": 1977,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Complete affine-maximal graphs are paraboloids in dimensions three through nine; a counterexample exists in dimension ten.",
+  "radar": "affine-bernstein-higher-dimensions",
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "354",
+  "problem": "Isoperimetric problem in the cubic three-torus",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "In a cubic flat torus, regions of least surface area are balls, tubes, slabs or their complements, with exact transition volumes.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "355",
+  "problem": "Uniqueness of tangent flows for mean curvature flow",
+  "posed": null,
+  "posed_by": null,
+  "class": "part",
+  "plain": "At the first singular time of a mean curvature flow of closed embedded surfaces, the limiting shape at each singular point is unique.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Covers the first singular time of embedded surfaces in three-dimensional space only.",
+  "outside": null
+ },
+ {
+  "family": "356",
+  "problem": "Gigli's conjecture on Alexandrov curvature",
+  "posed": null,
+  "posed_by": "Nicola Gigli",
+  "class": "full",
+  "plain": "A lower bound on distributional sectional curvature characterises Alexandrov spaces among metric measure spaces with Ricci bounds.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "357",
+  "problem": null,
+  "posed": null,
+  "posed_by": null,
+  "class": "theorem",
+  "plain": "Near a regular point, a non-collapsed space with synthetic Ricci lower bound has bi-Lipschitz coordinates.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "358",
+  "problem": "Whether manifolds without conjugate points admit non-positive curvature",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "A closed three-manifold is constructed that has a metric without conjugate points but none of non-positive curvature.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "359",
+  "problem": "Bounded-domain uniformisation of negatively curved Kähler manifolds",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "A complete Kähler manifold with pinched negative curvature is constructed that has no bounded holomorphic coordinates.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "360",
+  "problem": "Villani's conjecture on convexity of injectivity domains",
+  "posed": null,
+  "posed_by": "Cédric Villani",
+  "class": "full",
+  "plain": "Under a weak curvature condition from optimal transport, injectivity domains are convex and optimal transport maps are Hölder continuous.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "361",
+  "problem": "Yau's comparison bound for harmonic functions of polynomial growth",
+  "posed": null,
+  "posed_by": "Shing-Tung Yau",
+  "class": "full",
+  "plain": "Metrics of non-negative Ricci curvature are constructed with more harmonic functions of given integer growth than Euclidean space has.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Holds for sufficiently large growth degrees, with the metric depending on the degree.",
+  "outside": null
+ },
+ {
+  "family": "362",
+  "problem": "Global regularity for the relativistic Vlasov-Maxwell system",
+  "posed": 1986,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Smooth solutions of the three-dimensional relativistic Vlasov-Maxwell equations exist for all time without a size restriction on the initial data.",
+  "radar": "relativistic-vlasov-maxwell",
+  "radar_more": [],
+  "note": "Stated for one species of particles with compactly supported density.",
+  "outside": null
+ },
+ {
+  "family": "363",
+  "problem": null,
+  "posed": null,
+  "posed_by": null,
+  "class": "theorem",
+  "plain": "The hard-sphere Boltzmann equation can have two different entropy solutions with the same initial data and exact local conservation laws.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "364",
+  "problem": "Hilbert's sixth problem: derivation of the Boltzmann equation",
+  "posed": 1900,
+  "posed_by": "David Hilbert",
+  "class": "part",
+  "plain": "The Boltzmann equation is derived from Newtonian dynamics, for a class of short-range potentials, as long as a regular solution exists.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Assumes a regular kinetic solution with Gaussian decay; fluid limits are not treated here.",
+  "outside": null
+ },
+ {
+  "family": "365",
+  "problem": "Anisotropic Calderón problem",
+  "posed": 1989,
+  "posed_by": "John Lee and Gunther Uhlmann",
+  "class": "full",
+  "plain": "In dimension three or more, electrical measurements on part of the boundary determine a smooth metric up to change of coordinates.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Uniqueness is for smooth metrics; a companion shows it fails for bounded measurable scalar conductivities.",
+  "outside": {
+   "what": "Cârstea and Oksanen formalise in Lean a special case, full data on the ball, and note that OpenAI's uniqueness result lacked Lean.",
+   "url": "https://arxiv.org/abs/2611.10537"
+  }
+ },
+ {
+  "family": "366",
+  "problem": "Mumford-Shah conjecture",
+  "posed": 1989,
+  "posed_by": "David Mumford and Jayant Shah",
+  "class": "full",
+  "plain": "Minimisers of the planar Mumford-Shah functional have discontinuity sets made of regular arcs, crack tips and triple junctions.",
+  "radar": "mumford-shah-conjecture",
+  "radar_more": [],
+  "note": "Covers interior regularity in the plane.",
+  "outside": {
+   "what": "Francesco Deangelis posted a separate AI-assisted proof two days before OpenAI's announcement; Antoine Lemenant describes having read it and finding the argument short.",
+   "url": "https://arxiv.org/abs/2609.26732"
+  }
+ },
+ {
+  "family": "367",
+  "problem": "Critical dimension for the one-phase Bernoulli problem",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Minimising free boundaries in the one-phase problem are smooth through dimension six, and singular examples begin in dimension seven.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "368",
+  "problem": "Ball-Evans approximation problem",
+  "posed": null,
+  "posed_by": "John Ball and Lawrence C. Evans",
+  "class": "full",
+  "plain": "Every Sobolev homeomorphism between three-dimensional domains is a limit of smooth diffeomorphisms in the same Sobolev norm.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Settles dimension three.",
+  "outside": null
+ },
+ {
+  "family": "369",
+  "problem": "Hot spots conjecture",
+  "posed": 1974,
+  "posed_by": "Jeffrey Rauch",
+  "class": "full",
+  "plain": "On a smooth simply connected planar domain, the first non-constant Neumann eigenfunctions have no interior maximum or minimum.",
+  "radar": "hot-spots-conjecture",
+  "radar_more": [],
+  "note": "The conjecture is known to fail for general domains with holes; this covers smooth simply connected domains.",
+  "outside": {
+   "what": "Rodrigo Bañuelos gives an exposition; Krzysztof Burdzy treats less regular domains in arXiv 2610.12622.",
+   "url": "https://arxiv.org/abs/2611.41068"
+  }
+ },
+ {
+  "family": "370",
+  "problem": "Lane-Emden conjecture",
+  "posed": 1981,
+  "posed_by": null,
+  "class": "full",
+  "plain": "The Lane-Emden system has no positive entire solutions in the full subcritical range, and the same holds for its weighted extension.",
+  "radar": "lane-emden-conjecture",
+  "radar_more": [],
+  "note": null,
+  "outside": {
+   "what": "Enzo Mitidieri proves non-existence by an independent method in explicit regions near the critical hyperbola.",
+   "url": "https://arxiv.org/abs/2612.07306"
+  }
+ },
+ {
+  "family": "371",
+  "problem": null,
+  "posed": null,
+  "posed_by": null,
+  "class": "theorem",
+  "plain": "For high odd nonlinearity powers in dimension twelve, an open set of data for the defocusing Schrödinger equation blows up in finite time.",
+  "radar": null,
+  "radar_more": [],
+  "note": "Finite-time blow-up in this setting was known for special data; the new claim is stability.",
+  "outside": null
+ },
+ {
+  "family": "372",
+  "problem": "Uniqueness in the inverse problem of isotropic elasticity",
+  "posed": null,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Boundary measurements of displacement and traction determine both elastic moduli of a smooth isotropic body in three dimensions.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "373",
+  "problem": null,
+  "posed": null,
+  "posed_by": null,
+  "class": "theorem",
+  "plain": "For three electrons with Coulomb repulsion, an optimal arrangement need not be determined by the position of the first electron.",
+  "radar": null,
+  "radar_more": [],
+  "note": null,
+  "outside": null
+ },
+ {
+  "family": "374",
+  "problem": "Letrouit's conjecture on stability of optimal transport maps",
+  "posed": null,
+  "posed_by": "Cyril Letrouit",
+  "class": "full",
+  "plain": "Optimal transport maps from a uniform convex source depend on the target with Hölder exponent one third, and no better.",
+  "radar": null,
+  "radar_more": [],
+  "note": "The conjectured exponent one half is disproved.",
+  "outside": null
+ },
+ {
+  "family": "375",
+  "problem": "De Giorgi's conjecture",
+  "posed": 1978,
+  "posed_by": "Ennio De Giorgi",
+  "class": "full",
+  "plain": "Bounded monotone solutions of the Allen-Cahn equation in eight dimensions depend on only one variable.",
+  "radar": "de-giorgi-conjecture",
+  "radar_more": [],
+  "note": "Two teams of mathematicians posted proofs of dimension four in September 2026.",
+  "outside": null
+ },
+ {
+  "family": "376",
+  "problem": null,
+  "posed": null,
+  "posed_by": null,
+  "class": "theorem",
+  "plain": "Smooth external forces can make a viscous incompressible fluid in three dimensions carry out any computation.",
+  "radar": null,
+  "radar_more": [],
+  "note": "The flows are driven by a designed force. One manuscript was revised in October 2026.",
+  "outside": null
+ },
+ {
+  "family": "377",
+  "problem": "Regularity of infinity-harmonic functions",
+  "posed": 1990,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Infinity-harmonic functions have Hölder continuous gradients in every dimension at least three.",
+  "radar": "infinity-harmonic-regularity",
+  "radar_more": [],
+  "note": "The exponent is not explicit, so the conjectured optimal exponent is not established.",
+  "outside": {
+   "what": "Kaj Nyström proves uniform gradient estimates for p-harmonic functions, using a Liouville theorem from OpenAI's work.",
+   "url": "https://arxiv.org/abs/2612.26771"
+  }
+ },
+ {
+  "family": "378",
+  "problem": "Exponential Time Hypothesis",
+  "posed": 1999,
+  "posed_by": "Russell Impagliazzo and Ramamohan Paturi",
+  "class": "full",
+  "plain": "An algorithm counts solutions of k-SAT formulas in subexponential time, so the Exponential Time Hypothesis is false.",
+  "radar": "exponential-time-hypothesis",
+  "radar_more": [
+   "strong-exponential-time-hypothesis"
+  ],
+  "note": "Anthropic released a separate disproof on the same day. Improvements appear only at impractically large input sizes.",
+  "outside": {
+   "what": "An MIT group analyses which ETH-based lower bounds survive the disproofs by OpenAI and Anthropic.",
+   "url": "https://arxiv.org/abs/2611.02650"
+  }
+ },
+ {
+  "family": "379",
+  "problem": "Matrix multiplication exponent; Valiant's conjecture; sunflower conjecture",
+  "posed": 1969,
+  "posed_by": "Volker Strassen",
+  "class": "full",
+  "plain": "The matrix multiplication exponent is exactly 9/4, VP differs from VNP, and sunflower-free families have exponential size bounds.",
+  "radar": "matrix-multiplication-exponent",
+  "radar_more": [
+   "sunflower-conjecture"
+  ],
+  "note": "The upper bound 9/4 over the complex numbers was released in October 2026. Anthropic also claims that VP differs from VNP.",
+  "outside": {
+   "what": "Ran Raz uses techniques from these papers to prove exponential lower bounds for non-commutative arithmetic circuits.",
+   "url": "https://arxiv.org/abs/2612.06725"
+  }
+ },
+ {
+  "family": "380",
+  "problem": "Smale's ninth problem and the polynomial Hirsch conjecture",
+  "posed": 1998,
+  "posed_by": "Steve Smale",
+  "class": "full",
+  "plain": "Linear programs with real data can be solved in strongly polynomial time, and some polytopes have superpolynomial diameter.",
+  "radar": "smale-s-ninth-problem-strongly-polynomial-linear-programming",
+  "radar_more": [
+   "parity-game-problem",
+   "polynomial-hirsch-conjecture",
+   "simple-stochastic-games-in-p"
+  ],
+  "note": "The Lean proof of the algorithm covers rational data only.",
+  "outside": {
+   "what": "John Fearnley gives a human-written account of the technique applied to contraction maps, which yields polynomial-time simple stochastic games.",
+   "url": "https://arxiv.org/abs/2612.02217"
+  }
+ },
+ {
+  "family": "381",
+  "problem": "Smooth Poincaré conjecture in dimension four",
+  "posed": 1982,
+  "posed_by": null,
+  "class": "full",
+  "plain": "Smooth four-manifolds are constructed that are homeomorphic but not diffeomorphic to the four-sphere, in infinitely many types.",
+  "radar": "smooth-4-dimensional-poincare-conjecture",
+  "radar_more": [],
+  "note": "Lean covers existence of one exotic sphere; the infinite families and the Khovanov argument rest on the manuscripts.",
+  "outside": {
+   "what": "Andrew Sutherland's rerun of the OpenAI Lean proof, alongside a separate Anthropic proof of the same statement.",
+   "url": "https://math.mit.edu/~drew/exotic4sphere/"
+  }
+ },
+ {
+  "family": "382",
+  "problem": "Schanuel's conjecture, with related conjectures on periods and p-adic regulators",
+  "posed": 1966,
+  "posed_by": "Stephen Schanuel",
+  "class": "full",
+  "plain": "Schanuel's conjecture on exponentials of complex numbers is proved, with consequences for e, pi, odd zeta values and p-adic regulators.",
+  "radar": "schanuel-conjecture",
+  "radar_more": [
+   "four-exponentials-conjecture",
+   "leopoldt-conjecture",
+   "mumford-tate-conjecture",
+   "odd-zeta-algebraic-independence",
+   "tarski-exponential-function-problem"
+  ],
+  "note": "Later results in families 383 to 386 build on this theory.",
+  "outside": {
+   "what": "Andrew Sutherland's rerun of the Lean proof of Schanuel's conjecture; it does not assess the written papers.",
+   "url": "https://math.mit.edu/~drew/schanuel/"
+  }
+ },
+ {
+  "family": "383",
+  "problem": "abc conjecture and Vojta's conjecture",
+  "posed": 1985,
+  "posed_by": "Joseph Oesterlé and David Masser",
+  "class": "full",
+  "plain": "The abc conjecture is proved over number fields with computable constants, with consequences for rational points and unlikely intersections.",
+  "radar": "abc-conjecture",
+  "radar_more": [
+   "lang-conjectures",
+   "vojta-conjecture",
+   "zilber-pink-conjecture"
+  ],
+  "note": "Levent Alpöge announced results on several of these problems, obtained with Claude, on 7 December 2026.",
+  "outside": {
+   "what": "Andrew Sutherland's rerun of the abc Lean proof; it does not assess whether the statements match the papers.",
+   "url": "https://math.mit.edu/~drew/abc/"
+  }
+ },
+ {
+  "family": "384",
+  "problem": "Riemann hypothesis, extended to Dedekind zeta functions",
+  "posed": 1859,
+  "posed_by": "Bernhard Riemann",
+  "class": "full",
+  "plain": "All non-trivial zeros of the Dedekind zeta function of any number field, including the Riemann zeta function, have real part one half.",
+  "radar": "riemann-hypothesis",
+  "radar_more": [
+   "lindelof-hypothesis"
+  ],
+  "note": "Alpöge and Claude released a Lean proof for Dirichlet L-functions, including the Riemann hypothesis, in November 2026.",
+  "outside": {
+   "what": "Baiying Liu gives two alternative written proofs, using an inequality derived from OpenAI's tensor theory.",
+   "url": "https://arxiv.org/abs/2612.28560"
+  }
+ },
+ {
+  "family": "385",
+  "problem": "Beal's conjecture and the Erdős-Mollin-Walsh conjecture",
+  "posed": 1993,
+  "posed_by": "Andrew Beal",
+  "class": "full",
+  "plain": "If two perfect powers with exponents at least three sum to a third, the bases share a prime factor.",
+  "radar": "beal-conjecture",
+  "radar_more": [
+   "erdos-mollin-walsh"
+  ],
+  "note": "Uses the height inequalities of families 382 and 383.",
+  "outside": {
+   "what": "Andrew Sutherland's rerun of the Lean proof of Beal's conjecture; all checks passed.",
+   "url": "https://math.mit.edu/~drew/beal/"
+  }
+ },
+ {
+  "family": "386",
+  "problem": "Birch and Swinnerton-Dyer conjecture, rank part",
+  "posed": 1965,
+  "posed_by": "Bryan Birch and Peter Swinnerton-Dyer",
+  "class": "full",
+  "plain": "For every rational elliptic curve, the rank equals the order of vanishing of its L-function; Tate-Shafarevich groups are finite.",
+  "radar": "birch-and-swinnerton-dyer-conjecture",
+  "radar_more": [
+   "parity-conjecture-elliptic-curves",
+   "tate-conjecture",
+   "tate-shafarevich-conjecture"
+  ],
+  "note": "The leading coefficient over the rationals is not determined in general. The Tate conjecture is treated for divisors only.",
+  "outside": {
+   "what": "Andrew Sutherland's rerun of the Lean proofs, including the rank statement; all 48 checks passed on 20 December 2026.",
+   "url": "https://math.mit.edu/~drew/openai-bsd/"
+  }
+ }
+]

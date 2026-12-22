@@ -1,0 +1,50 @@
+{
+  "id": "tate-conjecture",
+  "name": "Tate conjecture",
+  "field": "AG",
+  "posed": 1963,
+  "posed_by": "John Tate",
+  "plain": "Shapes defined by equations contain smaller shapes, also defined by equations. Can you detect all of them, up to combination, just from the symmetries of the number system over which the shape is defined?",
+  "why": "It is the arithmetic cousin of the Hodge conjecture. It would link counting solutions of equations to geometry and would settle several other questions. No known practical use.",
+  "impact": "theory",
+  "status": "partial",
+  "outcome": "proved",
+  "result": "OpenAI claims the conjecture for sub-shapes of codimension one (divisors) in positive characteristic, and in all codimensions for abelian varieties over finite fields. Lean covers only divisors on varieties of dimension at most two over finite fields. The general conjecture remains open.",
+  "caveat": "Higher codimension in general, and characteristic zero in general, stay open. Sutherland's Lean check covers only the low-dimensional divisor case. A separate November 2026 arXiv claim over finite fields was withdrawn.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unreleased internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "partial",
+      "what": "Proof of the Hodge conjecture for CM abelian varieties, giving Tate for abelian varieties over finite fields; that consequence is not in Lean.",
+      "links": {
+        "announcement": null,
+        "paper": "https://github.com/openai/math/blob/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/032.md",
+        "lean": null
+      }
+    },
+    {
+      "who": "OpenAI",
+      "model": "unreleased internal model",
+      "by": "AI",
+      "date": "2026-12-19",
+      "scope": "partial",
+      "what": "Proof for divisors on smooth proper varieties over finitely generated fields of positive characteristic.",
+      "links": {
+        "announcement": null,
+        "paper": "https://github.com/openai/math/blob/main/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/386.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/TateDivisorsSurface.lean#L327"
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tate_conjecture",
+    "https://math.mit.edu/~drew/openai-bsd",
+    "https://arxiv.org/abs/2611.28178"
+  ],
+  "checked": "2026-12-22"
+}

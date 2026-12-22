@@ -1,0 +1,19 @@
+{
+  "id": "ramanujan-petersson-conjecture",
+  "name": "Ramanujan-Petersson conjecture",
+  "field": "NT",
+  "posed": 1916,
+  "posed_by": "Srinivasa Ramanujan; generalized by Hans Petersson",
+  "plain": "Certain highly symmetric functions (modular and automorphic forms) have coefficients attached to each prime. The conjecture says these coefficients are never larger than a precise square-root-sized bound. Deligne proved it for the classical holomorphic case in 1974; broader cases remain open.",
+  "why": "The bound controls error terms across number theory and underlies explicit constructions of Ramanujan graphs, sparse networks with optimal connectivity used in computer science.",
+  "impact": "indirect",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": null,
+  "claims": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ramanujan%E2%80%93Petersson_conjecture"
+  ],
+  "checked": "2026-12-22"
+}

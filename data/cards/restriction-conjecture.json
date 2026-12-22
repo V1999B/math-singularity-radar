@@ -1,0 +1,38 @@
+{
+  "id": "restriction-conjecture",
+  "name": "Restriction conjecture",
+  "field": "AN",
+  "posed": 1967,
+  "posed_by": "Elias Stein",
+  "plain": "Combine waves of one fixed frequency coming from many directions. How strongly can they pile up, measured over all of space? The conjecture gives the exact range in which the total stays under control.",
+  "why": "It is a central question about how waves overlap, with consequences for equations describing light, sound and quantum particles. No direct practical use is known.",
+  "impact": "theory",
+  "status": "lean",
+  "outcome": "proved",
+  "result": "The estimate is proved for the sphere in every dimension from two up, inside the conjectured range; the paper adds the paraboloid and cone. Borderline cases are not claimed. It follows from the stronger local smoothing theorem, of which Xiangyu Wang published an exposition. The two-dimensional case was known since the 1970s.",
+  "caveat": "The Lean theorem covers the sphere only. Wang's account is one unrefereed note prepared with AI assistance, and Larry Guth reports having only begun to understand the paper. We found no independent re-run of the Lean check.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-26",
+      "scope": "full",
+      "what": "Derives the sphere, paraboloid and cone estimates, away from the borderline, from local smoothing.",
+      "links": {
+        "announcement": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+        "paper": "https://github.com/openai/math/blob/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf",
+        "code": null,
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/LocalSmoothing.lean#L109"
+      }
+    }
+  ],
+  "sources": [
+    "https://github.com/openai/math/blob/main/lean/docs/079.md",
+    "https://arxiv.org/abs/2611.30274",
+    "https://www.quantamagazine.org/updates/transformation/openai-releases-three-landmark-results-in-math-physics-and-computer-science/",
+    "https://en.wikipedia.org/wiki/Restriction_conjecture",
+    "https://serfatysylvia.github.io/AI-proofs-commentary/guth-kakeya-restriction.html"
+  ],
+  "checked": "2026-12-22"
+}

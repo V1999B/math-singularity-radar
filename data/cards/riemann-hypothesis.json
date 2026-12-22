@@ -1,0 +1,74 @@
+{
+  "id": "riemann-hypothesis",
+  "name": "Riemann hypothesis",
+  "field": "NT",
+  "posed": 1859,
+  "posed_by": "Bernhard Riemann",
+  "plain": "Prime numbers look scattered, but a function studied by Riemann controls how evenly they are spread. The hypothesis says that all of its meaningful zeros lie on one vertical line, which would make the primes as regular as they can be.",
+  "why": "It gives the sharpest general estimate for how many primes lie below a given size. Hundreds of theorems were proved only on the assumption that it, or its generalisations, are true. It does not itself break any encryption.",
+  "impact": "theory",
+  "status": "lean",
+  "outcome": "proved",
+  "result": "Clay asks for a proof that every nontrivial zero of zeta has real part 1/2. Both claims cover exactly that, with nothing left out. Alpöge’s also covers all Dirichlet L-functions; OpenAI’s covers the zeta function of every number field. In both, the formal statement has been proved in Lean and re-checked outside the claimants.",
+  "caveat": "Baiying Liu published a 698-page written account that does not use the Lean files, drafted with AI assistance; we found no named expert who reports checking it in full. Nothing is refereed. Clay still lists the problem as “Active”.",
+  "claims": [
+    {
+      "who": "Levent Alpöge (Anthropic), working with Claude",
+      "model": "Claude (unreleased internal model)",
+      "by": "human+AI",
+      "date": "2026-11-20",
+      "scope": "full",
+      "what": "Lean proof of the Riemann hypothesis and of its generalisation to all Dirichlet L-functions; the Lean FRO and Mathlib Initiative said they have full confidence the Riemann hypothesis proof is correct.",
+      "links": {
+        "announcement": "https://alpo.ge/remark.pdf",
+        "paper": null,
+        "code": "https://github.com/homeowmorphism/riemann-hypothesis-original",
+        "lean": "https://github.com/homeowmorphism/riemann-hypothesis-original/blob/main/src/Main.lean"
+      }
+    },
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-12-12",
+      "scope": "full",
+      "what": "Manuscript and Lean proof of the extended Riemann hypothesis for the Dedekind zeta function of every number field; the rational numbers give the classical case.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/history.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf",
+        "code": "https://github.com/openai/math",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/ExtendedRiemannHypothesis.lean"
+      }
+    },
+    {
+      "who": "Baiying Liu (Purdue University)",
+      "model": "GPT-6.2 (Codex), Claude Opus 5.5",
+      "by": "human+AI",
+      "date": "2026-11-27",
+      "scope": "full",
+      "what": "Written proof of the generalised Riemann hypothesis for all Dirichlet L-functions, following Sernau's arrangement of Alpöge's construction and citing only existing literature.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2611.38136",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://www.claymath.org/millennium/riemann-hypothesis/",
+    "https://www.claymath.org/wp-content/uploads/2022/05/riemann.pdf",
+    "https://www.claymath.org/news/millennium-prize-problems-update/",
+    "https://math.mit.edu/~drew/grh/",
+    "https://math.mit.edu/~drew/shortgrh/",
+    "https://math.mit.edu/~drew/erh/",
+    "https://arxiv.org/abs/2611.38136",
+    "https://arxiv.org/abs/2612.09198",
+    "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/",
+    "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/",
+    "https://officechai.com/ai/lean-community-certifies-levent-alpoges-claude-assisted-proof-of-the-riemann-hypothesis-as-correct/",
+    "https://arxiv.org/abs/2612.21460",
+    "https://arxiv.org/abs/2612.28560"
+  ],
+  "checked": "2026-12-22"
+}

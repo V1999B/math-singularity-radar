@@ -1,0 +1,20 @@
+{
+  "id": "greenberg-conjecture",
+  "name": "Greenberg conjecture",
+  "field": "NT",
+  "posed": 1976,
+  "posed_by": "Ralph Greenberg",
+  "plain": "Number fields have a 'class number' measuring how badly unique factorization fails. Climbing an infinite tower of fields built from a prime p, the conjecture says that, for totally real fields, the p-part of the class number stops growing.",
+  "why": "It is a basic prediction of Iwasawa theory about how arithmetic behaves in towers of fields. No known practical use.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": null,
+  "claims": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Greenberg's_conjectures",
+    "https://arxiv.org/abs/2609.40282"
+  ],
+  "checked": "2026-12-22"
+}

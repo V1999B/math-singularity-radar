@@ -1,0 +1,54 @@
+{
+  "id": "strong-exponential-time-hypothesis",
+  "name": "Strong exponential time hypothesis",
+  "field": "CS",
+  "posed": 1999,
+  "posed_by": "Russell Impagliazzo and Ramamohan Paturi",
+  "plain": "Take a list of yes/no conditions, each involving a few variables, and ask whether all can hold at once. The hypothesis says that as conditions get longer, no method beats trying essentially every combination by any fixed percentage in the exponent.",
+  "why": "Hundreds of results saying \"this algorithm cannot be improved\", for comparing texts, analysing networks and more, assumed this or its weaker sibling. If it is false, those limits lose their justification. The new algorithms are far too slow to use in practice.",
+  "impact": "indirect",
+  "status": "expert",
+  "outcome": "disproved",
+  "result": "Two independent AI algorithms solve these puzzles in slightly less than exponential time for every fixed condition length. That refutes the ordinary Exponential Time Hypothesis, and therefore the strong one, which is a bolder claim. Both Lean proofs cover these algorithms. Neither Lean headline theorem is worded as \"SETH is false\"; that is a short consequence.",
+  "caveat": "The saving is asymptotic and extremely small. The status follows from the refutation of the ordinary hypothesis, for which other researchers have published expositions and an alternative proof. An expert group led by Impagliazzo, Paturi and Williams has not published a verdict.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-26",
+      "scope": "full",
+      "what": "Deterministic algorithm counting solutions of every fixed-width formula in subexponential time and polynomial space, with a Lean proof (slightly weaker time bound than the paper).",
+      "links": {
+        "announcement": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+        "paper": "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/378.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/SubexponentialSAT.lean"
+      }
+    },
+    {
+      "who": "Anthropic",
+      "model": "internal research Claude model",
+      "by": "AI",
+      "date": "2026-10-26",
+      "scope": "full",
+      "what": "Separate subexponential counting algorithm for all clause widths, with a Lean proof that the Exponential Time Hypothesis is false.",
+      "links": {
+        "announcement": null,
+        "paper": "https://github.com/anthropics/formal-math/blob/main/eth/paper.pdf",
+        "code": "https://github.com/anthropics/formal-math/tree/main/eth",
+        "lean": "https://github.com/anthropics/formal-math/blob/main/eth/Challenge.lean"
+      }
+    }
+  ],
+  "sources": [
+    "https://github.com/openai/math/blob/main/history.md",
+    "https://ethdiscussion.blog/",
+    "https://ethdiscussion.blog/2026/10/26/eth-refutation-examination-and-discussion/",
+    "https://arxiv.org/abs/2611.02650",
+    "https://arxiv.org/abs/2612.27184",
+    "https://www.cs.cmu.edu/~odonnell/some_eth_false_exposition.pdf",
+    "https://en.wikipedia.org/wiki/Exponential_time_hypothesis#Definition"
+  ],
+  "checked": "2026-12-22"
+}

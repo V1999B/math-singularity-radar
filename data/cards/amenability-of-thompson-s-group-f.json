@@ -1,0 +1,38 @@
+{
+  "id": "amenability-of-thompson-s-group-f",
+  "name": "Amenability of Thompson's group F",
+  "field": "GT",
+  "posed": 1979,
+  "posed_by": "Richard Thompson; popularised by Ross Geoghegan",
+  "plain": "Thompson's group F consists of certain ways to stretch and squeeze a line segment in straight pieces. \"Amenable\" means one can take fair averages over the whole infinite group. Can one do so for F?",
+  "why": "F was a standard test case for the boundary between amenable and non-amenable groups, and earlier proofs in both directions contained errors. The answer matters to group theory and geometry. No known practical use.",
+  "impact": "theory",
+  "status": "expert",
+  "outcome": "resolved",
+  "result": "F is not amenable: no fair averaging exists. The full statement is checked in Lean. Sang-hyun Kim and Yash Lodha published a complete human-written, streamlined proof with a generalisation; Kate Juschenko published another explanation; Koji Fujiwara has built further results on it.",
+  "caveat": "The expert write-ups are short preprints, and we found no journal publication yet. Earlier claimed solutions of this problem, in both directions, were found to be incorrect.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "full",
+      "what": "Proof that Thompson's group F has no invariant mean, checked in Lean.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/README.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/Thompsons-group-F-is-nonamenable-September-23-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/248.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/ThompsonNonamenability.lean"
+      }
+    }
+  ],
+  "sources": [
+    "https://arxiv.org/abs/2610.18360",
+    "https://arxiv.org/abs/2612.04474",
+    "https://arxiv.org/abs/2610.27932",
+    "https://github.com/carlostoledo1891/cert-machine/blob/9814e4c06281e34a113ce853d7d99ccce160b750/certs/openai-math-kernel.json",
+    "https://en.wikipedia.org/wiki/Thompson_groups#Amenability"
+  ],
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "kaplansky-conjectures-group-rings",
+  "name": "Kaplansky conjectures (group rings)",
+  "field": "ALG",
+  "posed": 1956,
+  "posed_by": "Irving Kaplansky",
+  "plain": "From a group with no elements of finite order and a field, build the 'group ring' of formal combinations of group elements. Kaplansky conjectured this ring behaves like ordinary numbers: no two nonzero elements multiply to zero, and no unusual idempotents or invertible elements.",
+  "why": "The conjectures test how much a group's structure controls the algebra built from it, and connect to topology and operator algebras. No known practical use.",
+  "impact": "theory",
+  "status": "partial",
+  "outcome": null,
+  "result": "The zero-divisor and idempotent conjectures fail in every positive characteristic: OpenAI's Lean-checked counterexample over the two-element field, then odd-prime examples by S. V. Ivanov and by Mghirbi and Douglas. The unit conjecture was disproved in 2021 (Gardam). Characteristic zero stays open in general; the zero-divisor conjecture is claimed there for torsion-free subgroups of hyperbolic groups.",
+  "caveat": "Follow-up papers are unrefereed preprints, and some reuse OpenAI's geometric argument rather than rechecking it. Andrei Jaikin-Zapirain's exposition covers the related direct-finiteness counterexample.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "partial",
+      "what": "Finitely presented torsion-free group G with nonzero zero divisors in F_2[G], with Lean proof; also torsion-free direct-finiteness counterexamples in characteristic two.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/CONTENTS.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/A-Torsion-Free-Group-Algebra-with-Zero-Divisors-September-23-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/196.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/TorsionFreeZeroDivisors.lean"
+      }
+    },
+    {
+      "who": "S. V. Ivanov",
+      "model": "Claude",
+      "by": "human+AI",
+      "date": "2026-10-13",
+      "scope": "partial",
+      "what": "Extends the zero-divisor counterexample to every odd prime characteristic.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2610.17662",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://mathworld.wolfram.com/KaplanskyZero-DivisorConjecture.html",
+    "https://arxiv.org/abs/2611.04599",
+    "https://arxiv.org/abs/2611.08268",
+    "https://arxiv.org/abs/2612.02155",
+    "https://arxiv.org/abs/2102.11818",
+    "https://en.wikipedia.org/wiki/Kaplansky's_conjectures",
+    "https://arxiv.org/abs/2612.29630"
+  ],
+  "checked": "2026-12-22"
+}

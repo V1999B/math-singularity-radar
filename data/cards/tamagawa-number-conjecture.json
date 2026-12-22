@@ -1,0 +1,17 @@
+{
+  "id": "tamagawa-number-conjecture",
+  "name": "Tamagawa number conjecture",
+  "field": "NT",
+  "posed": 1990,
+  "posed_by": "Spencer Bloch and Kazuya Kato",
+  "plain": "Equations have attached functions, built from counting their solutions in clock-style arithmetic. Does the value of such a function at a whole number equal an exact formula in the equation's own arithmetic data?",
+  "why": "It is a grand version of the Birch and Swinnerton-Dyer conjecture, covering far more than elliptic curves, and predicts exact values rather than just sizes. No known practical use.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": null,
+  "claims": [],
+  "sources": [],
+  "checked": "2026-12-22"
+}

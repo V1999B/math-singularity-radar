@@ -1,0 +1,19 @@
+{
+  "id": "cerny-conjecture",
+  "name": "Černý conjecture",
+  "field": "CS",
+  "posed": 1964,
+  "posed_by": "Ján Černý",
+  "plain": "A simple machine with n states moves between them as buttons are pressed. If some button sequence always brings it to the same state, wherever it started, is there one with at most (n−1)² presses?",
+  "why": "Such reset sequences are used to bring devices of unknown state to a known one, in testing and robotics. The conjecture asks for the exact worst case; practical methods do not depend on it.",
+  "impact": "indirect",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": null,
+  "claims": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Synchronizing_word#Length"
+  ],
+  "checked": "2026-12-22"
+}

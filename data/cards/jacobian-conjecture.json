@@ -1,0 +1,38 @@
+{
+  "id": "jacobian-conjecture",
+  "name": "Jacobian conjecture",
+  "field": "AG",
+  "posed": 1939,
+  "posed_by": "Ott-Heinrich Keller",
+  "plain": "Take a transformation of space given by polynomial formulas that never locally squashes or stretches volume unevenly. Must it be perfectly reversible, with the reverse also given by polynomials?",
+  "why": "It was a basic test of whether good behaviour near every point guarantees good behaviour overall. It is tied to several other algebra questions, which are also false in higher dimensions. No known practical use.",
+  "impact": "theory",
+  "status": "accepted",
+  "outcome": "disproved",
+  "result": "An explicit polynomial map of three-dimensional space has constant Jacobian determinant -2 but sends three different points to the same place. Adding unused coordinates breaks the conjecture in every dimension above two. The two-dimensional case is still open.",
+  "caveat": "The two-variable case, the most studied one, remains open. How the example was found was not fully explained at the time of announcement.",
+  "claims": [
+    {
+      "who": "Levent Alpöge (Anthropic); question suggested by Akhil Mathew",
+      "model": "Claude Fable 5",
+      "by": "human+AI",
+      "date": "2026-07-19",
+      "scope": "full",
+      "what": "Explicit counterexample in three variables, checkable with any computer algebra system.",
+      "links": {
+        "announcement": null,
+        "paper": null,
+        "code": null,
+        "lean": "https://github.com/Arthur742Ramos/jacobian-conjecture-lean/blob/main/Challenge.lean#L79"
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jacobian_conjecture",
+    "https://arxiv.org/abs/2609.17795",
+    "https://arxiv.org/abs/2608.00222",
+    "https://isa-afp.org/browser_info/current/AFP/Jacobian_Counterexample/document.pdf",
+    "https://www.johndcook.com/blog/2026/07/21/jacobian-conjecture/"
+  ],
+  "checked": "2026-12-22"
+}

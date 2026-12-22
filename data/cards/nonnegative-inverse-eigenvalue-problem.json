@@ -1,0 +1,19 @@
+{
+  "id": "nonnegative-inverse-eigenvalue-problem",
+  "name": "Nonnegative inverse eigenvalue problem",
+  "field": "ALG",
+  "posed": 1949,
+  "posed_by": "Kh. R. Suleimanova (after a 1937 question of Andrey Kolmogorov)",
+  "plain": "A square table of numbers has characteristic values that describe its long-run behaviour. Which lists of values can come from a table containing no negative numbers?",
+  "why": "Tables without negative entries describe random processes, populations and economies, so the answer would say which long-run behaviours are possible in such models.",
+  "impact": "indirect",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": "Complete answers are known only for tables up to four by four.",
+  "claims": [],
+  "sources": [
+    "https://arxiv.org/abs/2612.06145"
+  ],
+  "checked": "2026-12-22"
+}

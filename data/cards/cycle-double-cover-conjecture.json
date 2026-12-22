@@ -1,0 +1,39 @@
+{
+  "id": "cycle-double-cover-conjecture",
+  "name": "Cycle double cover conjecture",
+  "field": "COMB",
+  "posed": 1973,
+  "posed_by": "George Szekeres (1973) and, independently, Paul Seymour (1979)",
+  "plain": "Take a network in which cutting any single link never disconnects it. Can you always choose a list of closed loops so that every link is used by exactly two of them?",
+  "why": "It was one of the best-known open questions about networks, tied to drawing them on surfaces such as a doughnut. There is no known practical use.",
+  "impact": "theory",
+  "status": "expert",
+  "outcome": "proved",
+  "result": "The full conjecture is proved for every finite bridgeless graph, in about three pages, using known results on “eight-flows” plus a short algebraic step. The stronger strong-embedding conjecture stays open for general graphs.",
+  "caveat": "Not yet refereed, as far as we found. The key ingredients date back to work from the 1980s. The Lean proof comes from OpenAI itself.",
+  "claims": [
+    {
+      "who": "OpenAI (announced by Ethan Knight)",
+      "model": "GPT-5.6 Sol Ultra",
+      "by": "AI",
+      "date": "2026-07-10",
+      "scope": "full",
+      "what": "Posted a three-page proof with the prompt used, later with a Lean proof of the full statement.",
+      "links": {
+        "announcement": null,
+        "paper": "https://cdn.openai.com/pdf/04d1d1e4-bc75-476a-97cf-49055cd98d31/cdc_proof.pdf",
+        "code": "https://github.com/openai/cdc-lean",
+        "lean": "https://github.com/openai/cdc-lean/blob/main/CDCLean/Main.lean#L58"
+      }
+    }
+  ],
+  "sources": [
+    "https://arxiv.org/abs/2607.15399",
+    "https://arxiv.org/abs/2607.16356",
+    "https://arxiv.org/abs/2609.10618",
+    "https://www.scientificamerican.com/article/chatgpt-just-proved-another-50-year-old-math-conjecture/",
+    "https://en.wikipedia.org/wiki/Cycle_double_cover",
+    "https://cdn.openai.com/pdf/04d1d1e4-bc75-476a-97cf-49055cd98d31/cdc_prompt.pdf"
+  ],
+  "checked": "2026-12-22"
+}

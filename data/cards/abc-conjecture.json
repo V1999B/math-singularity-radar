@@ -1,0 +1,53 @@
+{
+  "id": "abc-conjecture",
+  "name": "abc conjecture",
+  "field": "NT",
+  "posed": 1985,
+  "posed_by": "Joseph Oesterlé and David Masser",
+  "plain": "Take two whole numbers with no common factor and their sum, like 3 + 125 = 128. Multiply the distinct primes involved (2·3·5 = 30). The conjecture says the sum can exceed that product by more than a tiny power only finitely often.",
+  "why": "It links adding numbers to multiplying them, which is why so many questions about whole-number equations reduce to it: Fermat-type equations, Mordell's theorem in effective form, and more. No known practical use.",
+  "impact": "theory",
+  "status": "lean",
+  "outcome": "proved",
+  "result": "Two independent Lean-checked proofs. OpenAI's integer statement matches Google DeepMind's Formal Conjectures wording and comes with an explicit constant; Alpöge's group proves versions over number fields. Andrew Sutherland's outside checks pass for both. The written arguments have not been checked by human experts.",
+  "caveat": "Andrew Sutherland's outside checks confirm only that Lean accepts the proofs of the published statements. Neither the 82-page OpenAI paper nor the Alpöge–Claude proofs (no paper yet) have been read and vouched for by experts.",
+  "claims": [
+    {
+      "who": "Levent Alpöge, an anonymous colleague and Claude",
+      "model": "Claude",
+      "by": "human+AI",
+      "date": "2026-12-07",
+      "scope": "full",
+      "what": "Announced Lean statements of abc over number fields and related Diophantine results; proofs sent to outside checker on 12 December, all 41 statements pass.",
+      "links": {
+        "announcement": "https://x.com/__alpoge__/status/2130080183470411888",
+        "paper": null,
+        "code": "https://github.com/AndrewVSutherland/alpoge-anon-claude",
+        "lean": null
+      }
+    },
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-12-12",
+      "scope": "full",
+      "what": "Explicit bound c ≤ K_ε·rad(abc)^(1+ε) with computable optimal constant, and the classical finiteness statement, with Lean proofs.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/history.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/383.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/ClassicalABC.lean"
+      }
+    }
+  ],
+  "sources": [
+    "https://math.mit.edu/~drew/abc/",
+    "https://math.mit.edu/~drew/alpoge-anon-claude/",
+    "https://alpo.ge/statements_only.tar.gz",
+    "https://xenospectrum.com/en/openai-abc-conjecture-lean-mochizuki-iut/",
+    "https://shiftdelete.net/en/openai-abc-conjecture-proof-12-math-papers",
+    "https://en.wikipedia.org/wiki/Abc_conjecture"
+  ],
+  "checked": "2026-12-22"
+}

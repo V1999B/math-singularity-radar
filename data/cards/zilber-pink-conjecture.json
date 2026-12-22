@@ -1,0 +1,53 @@
+{
+  "id": "zilber-pink-conjecture",
+  "name": "Zilber-Pink conjecture",
+  "field": "AG",
+  "posed": 2002,
+  "posed_by": "Boris Zilber; Richard Pink; also Bombieri, Masser and Zannier",
+  "plain": "Some geometric spaces contain special sub-shapes with extra symmetry. If a shape meets them more often than a simple dimension count predicts, must a finite list of sub-shapes explain all those coincidences?",
+  "why": "It is one roof over many theorems saying equations have few special solutions, including Mordell-Lang and André-Oort. It matters inside number theory; no practical use is known.",
+  "impact": "theory",
+  "status": "lean",
+  "outcome": "proved",
+  "result": "Both claims cover Pink's setting of mixed Shimura varieties over the complex numbers and go beyond finiteness. OpenAI gives a computable bound on the total degree of the exceptional sub-shapes, and an algorithm listing them when everything is defined over algebraic numbers.",
+  "caveat": "Sutherland's checks passed for both Lean proofs, but both rely on custom definitions of the objects involved, and the checks do not settle whether these match the standard ones. No specialist review found.",
+  "claims": [
+    {
+      "who": "Levent Alpöge (Anthropic) and an anonymous colleague",
+      "model": "Claude",
+      "by": "human+AI",
+      "date": "2026-12-07",
+      "scope": "full",
+      "what": "Announced with statements only; Lean proofs shared on 12 December with obfuscated names, then published in a readable edition by Sutherland.",
+      "links": {
+        "announcement": null,
+        "paper": null,
+        "code": "https://github.com/AndrewVSutherland/alpoge-anon-claude",
+        "lean": null
+      }
+    },
+    {
+      "who": "OpenAI",
+      "model": "unreleased internal model",
+      "by": "AI",
+      "date": "2026-12-12",
+      "scope": "full",
+      "what": "Paper and Lean proof of an effective version for mixed Shimura varieties.",
+      "links": {
+        "announcement": null,
+        "paper": "https://github.com/openai/math/blob/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/383.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/EffectiveZilberPink.lean#L1003"
+      }
+    }
+  ],
+  "sources": [
+    "https://math.mit.edu/~drew/zilber-pink/",
+    "https://math.mit.edu/~drew/alpoge-anon-claude/",
+    "https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/",
+    "https://www.newscientist.com/article/2603171-mathematician-reports-eight-career-defining-ai-assisted-solutions/",
+    "https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/",
+    "https://en.wikipedia.org/wiki/Zilber%E2%80%93Pink_conjecture"
+  ],
+  "checked": "2026-12-22"
+}

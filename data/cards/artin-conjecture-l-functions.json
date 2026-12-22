@@ -1,0 +1,52 @@
+{
+  "id": "artin-conjecture-l-functions",
+  "name": "Artin conjecture (L-functions)",
+  "field": "NT",
+  "posed": 1923,
+  "posed_by": "Emil Artin",
+  "plain": "Symmetries among the roots of an equation can be packed into an infinite formula, much like the Riemann zeta function. Artin conjectured that, leaving aside the trivial case, this formula never blows up to infinity anywhere.",
+  "why": "These formulas control how prime numbers split up in larger number systems. The conjecture is a basic test case for the Langlands programme. There is no known practical use.",
+  "impact": "theory",
+  "status": "lean",
+  "outcome": "proved",
+  "result": "The Lean theorem covers every nontrivial irreducible representation of the Galois group of any finite Galois extension of number fields: its L-function extends to a function with no poles. It does not prove the stronger Langlands prediction that each one comes from an automorphic form.",
+  "caveat": "Alpöge’s release was code with scrambled names; Sutherland’s independent checks passed. Liu’s readable alternative proofs build on OpenAI’s theory and are not fully formalised. No refereeing yet.",
+  "claims": [
+    {
+      "who": "Levent Alpöge (Anthropic) and an unnamed colleague",
+      "model": "Claude",
+      "by": "human+AI",
+      "date": "2026-12-07",
+      "scope": "full",
+      "what": "Announced with formal statements on 7 December; Lean proofs followed on 12 December.",
+      "links": {
+        "announcement": "https://x.com/__alpoge__/status/2130080183470411888",
+        "paper": null,
+        "code": "https://github.com/AndrewVSutherland/alpoge-anon-claude",
+        "lean": "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/main/projects/14-l-function-zeros/src/Statements/ArtinHolomorphyProved.lean"
+      }
+    },
+    {
+      "who": "Baiying Liu",
+      "model": "OpenAI Codex (GPT-6.3 Astra) and Claude (Fable 5.2)",
+      "by": "human+AI",
+      "date": "2026-12-16",
+      "scope": "full",
+      "what": "Gives two alternative written proofs using an inequality derived from OpenAI’s tensor theory.",
+      "links": {
+        "announcement": null,
+        "paper": "https://hexagonmath.org/2612.02665v2",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/main/statements/ArtinHolomorphy.lean",
+    "https://math.mit.edu/~drew/alpoge-anon-claude/",
+    "https://github.com/lsernau/abc-lean",
+    "https://mathworld.wolfram.com/ArtinsFirstConjecture.html",
+    "https://github.com/openai/math/blob/main/lean/docs/384.md"
+  ],
+  "checked": "2026-12-22"
+}

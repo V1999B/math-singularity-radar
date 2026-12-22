@@ -1,0 +1,35 @@
+{
+  "id": "total-coloring-conjecture",
+  "name": "Total coloring conjecture",
+  "field": "COMB",
+  "posed": 1965,
+  "posed_by": "Mehdi Behzad and, independently, Vadim Vizing",
+  "plain": "Colour both the dots and the links of a network so that nothing touching shares a colour. If the busiest dot has D links, are D + 2 colours always enough?",
+  "why": "Colouring networks is a standard way to model timetables and channel assignment, where clashes must be avoided. This particular bound is mainly a question about the structure of networks, not a tool in use.",
+  "impact": "theory",
+  "status": "partial",
+  "outcome": null,
+  "result": "In December 2026 Chen, Folz and Shan posted a proof for every simple network whose busiest dot has sufficiently many links, whatever the network's size. How many is \"sufficiently many\" is not stated, so the conjecture stays open for networks with moderate numbers of links.",
+  "caveat": "A recent, unrefereed preprint; no independent check found. The authors say ChatGPT Astra 6.1 helped develop the proof ideas.",
+  "claims": [
+    {
+      "who": "Guantao Chen, Frederic Folz and Songling Shan",
+      "model": "ChatGPT Astra 6.1 (assistance)",
+      "by": "human+AI",
+      "date": "2026-12-14",
+      "scope": "partial",
+      "what": "The conjecture holds for all simple graphs of sufficiently large maximum degree.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2612.22204",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://arxiv.org/html/2612.22204",
+    "https://en.wikipedia.org/wiki/Total_coloring"
+  ],
+  "checked": "2026-12-22"
+}

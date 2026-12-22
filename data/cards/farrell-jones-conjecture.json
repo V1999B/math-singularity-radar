@@ -1,0 +1,20 @@
+{
+  "id": "farrell-jones-conjecture",
+  "name": "Farrell-Jones conjecture",
+  "field": "TOP",
+  "posed": 1993,
+  "posed_by": "F. Thomas Farrell and Lowell E. Jones",
+  "plain": "For any group, the conjecture says certain algebraic invariants of the group (its K-theory and L-theory) can be assembled from those of its simplest pieces, the finite and virtually cyclic subgroups.",
+  "why": "It implies many other conjectures, including the Borel conjecture that spaces with contractible universal covers are determined by their loops in high dimensions. No known practical use.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": null,
+  "claims": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Farrell%E2%80%93Jones_conjecture",
+    "https://arxiv.org/abs/2507.11337"
+  ],
+  "checked": "2026-12-22"
+}

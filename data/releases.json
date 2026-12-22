@@ -1,0 +1,2239 @@
+[
+ {
+  "id": "openai-2025-10-erdos-claims",
+  "date": "2025-10-17",
+  "lab": "OpenAI",
+  "title": "Withdrawn statement that GPT-5 had solved ten Erdős problems",
+  "kind": "collection",
+  "system": "GPT-5",
+  "people": "Kevin Weil, Sébastien Bubeck",
+  "counts": {
+   "results": null,
+   "manuscripts": null,
+   "formal": null
+  },
+  "summary": "A social media post by an OpenAI vice-president stated that GPT-5 had solved 10 open Erdős problems and made progress on 11 others. The model had located existing solutions in the literature. No new proofs were released. The day of the post is approximate; press coverage is dated 19 October.",
+  "verification": "Thomas Bloom, who maintains the Erdős problems website, explained that the problems were listed as open only because he did not know of the published solutions.",
+  "reception": "The post was deleted. Bloom called it a dramatic misrepresentation. Sébastien Bubeck of OpenAI acknowledged that only solutions in the literature had been found and argued that the literature search was itself useful.",
+  "problems": [],
+  "links": [
+   {
+    "label": "TechCrunch, 19 October 2025",
+    "url": "https://techcrunch.com/2025/10/19/openais-embarrassing-math/"
+   },
+   {
+    "label": "The Decoder",
+    "url": "https://the-decoder.com/leading-openai-researcher-announced-a-gpt-5-math-breakthrough-that-never-happened/"
+   }
+  ]
+ },
+ {
+  "id": "alphaevolve-exploration",
+  "date": "2025-11-03",
+  "lab": "Google DeepMind",
+  "title": "AlphaEvolve applied to 67 problems in several fields",
+  "kind": "collection",
+  "system": "AlphaEvolve",
+  "people": "Bogdan Georgiev, Javier Gómez-Serrano, Terence Tao, Adam Zsolt Wagner",
+  "counts": {
+   "results": 67,
+   "manuscripts": 1,
+   "formal": null
+  },
+  "summary": "The paper reports a search for mathematical constructions on 67 problems. The system recovered the best known constructions in most cases and improved them in several. Some constructions found for finitely many inputs were generalised to formulas valid for all inputs.",
+  "verification": "Constructions are scored by explicit evaluation programs. The four authors, all mathematicians or researchers, analysed the outputs. The paper reports improved bounds and constructions, and does not claim full solutions of the long-standing problems.",
+  "reception": null,
+  "problems": [],
+  "links": [
+   {
+    "label": "arXiv:2511.02864",
+    "url": "https://arxiv.org/abs/2511.02864"
+   }
+  ]
+ },
+ {
+  "id": "openai-2025-11-20-gpt5-science",
+  "date": "2025-11-20",
+  "lab": "OpenAI",
+  "title": "Early science acceleration experiments with GPT-5",
+  "kind": "collection",
+  "system": "GPT-5",
+  "people": "Mehtaab Sawhney, Mark Sellke, Sébastien Bubeck, Christian Coester and others",
+  "counts": {
+   "results": 4,
+   "manuscripts": 1,
+   "formal": null
+  },
+  "summary": "A paper of case studies in several sciences, including four new mathematical results obtained by researchers working with GPT-5. They concern Erdős problem 848, a step-size condition in gradient descent, a lower bound for convex body chasing, and inequalities for subgraph counts in trees.",
+  "verification": "The human authors checked the mathematical arguments themselves. No formal proofs accompanied the release.",
+  "reception": "OpenAI states that the examples are curated, that the model can invent citations and proofs, and that in one case it reproduced a published bound without attribution.",
+  "problems": [],
+  "links": [
+   {
+    "label": "OpenAI announcement",
+    "url": "https://openai.com/index/accelerating-science-gpt-5/"
+   },
+   {
+    "label": "Paper, arXiv:2511.16072",
+    "url": "https://arxiv.org/pdf/2511.16072"
+   }
+  ]
+ },
+ {
+  "id": "openai-2025-12-11-gpt52-learning-curves",
+  "date": "2025-12-11",
+  "lab": "OpenAI",
+  "title": "Monotonicity of learning curves for maximum likelihood estimators",
+  "kind": "single result",
+  "system": "GPT-5.2 Pro",
+  "people": null,
+  "counts": {
+   "results": 1,
+   "manuscripts": 1,
+   "formal": null
+  },
+  "summary": "A paper answering an open question in statistical learning theory. For a correctly specified normal model with known mean and unknown variance, the expected error decreases as the sample grows. The model was asked for the proof directly, without an outline.",
+  "verification": "OpenAI reports that the authors checked the proof and that external specialists reviewed it. No formal proof is mentioned.",
+  "reception": null,
+  "problems": [],
+  "links": [
+   {
+    "label": "OpenAI announcement",
+    "url": "https://openai.com/index/gpt-5-2-for-science-and-math/"
+   }
+  ]
+ },
+ {
+  "id": "aristotle-erdos-728",
+  "date": "2026-01-12",
+  "lab": "Harmonic and Kevin Barreto",
+  "title": "Erdős Problem 728 resolved with GPT-5.2 Pro and Aristotle",
+  "kind": "single result",
+  "system": "GPT-5.2 Pro; Aristotle",
+  "people": "Kevin Barreto, Boris Alexeev, Nat Sothanaphan (writeup)",
+  "counts": {
+   "results": 1,
+   "manuscripts": 1,
+   "formal": 1
+  },
+  "summary": "The result establishes a logarithmic-gap phenomenon for a factorial divisibility question of Erdős. The writeup describes it as the first Erdős problem on the Erdős Problems site regarded as fully resolved autonomously by an AI system.",
+  "verification": "Aristotle produced a complete Lean proof. Nat Sothanaphan translated the proof into conventional mathematics and published the writeup on arXiv.",
+  "reception": "Participants in the Lean Zulip discussion remarked that many such problems may have remained open because few people had examined them.",
+  "problems": [],
+  "links": [
+   {
+    "label": "arXiv:2601.07421",
+    "url": "https://arxiv.org/abs/2601.07421"
+   }
+  ]
+ },
+ {
+  "id": "epoch-frontiermath-open-problems",
+  "date": "2026-01-27",
+  "lab": "Epoch AI",
+  "title": "FrontierMath Open Problems, a collection of unsolved research problems",
+  "kind": "evaluation",
+  "system": null,
+  "people": null,
+  "counts": {
+   "results": 14,
+   "manuscripts": null,
+   "formal": null
+  },
+  "summary": "The collection contains unsolved problems contributed by professional mathematicians, graded from moderately interesting to breakthrough. In December 2026 the page listed 49 problems, with eight marked as solved by AI and six as solved by humans working with AI.",
+  "verification": "Each problem is designed to have a solution that a program can check. The page marks a construction for the smooth four-dimensional Poincaré conjecture as solved by AI.",
+  "reception": null,
+  "problems": [
+   "chowla-cosine-problem",
+   "smooth-4-dimensional-poincare-conjecture"
+  ],
+  "links": [
+   {
+    "label": "Epoch AI problem list",
+    "url": "https://epoch.ai/frontiermath/open-problems"
+   },
+   {
+    "label": "Announcement",
+    "url": "https://epoch.ai/latest/benchmarking-ai-on-unsolved-math-problems"
+   }
+  ]
+ },
+ {
+  "id": "gemini-erdos-case-study",
+  "date": "2026-01-29",
+  "lab": "Google DeepMind",
+  "title": "Systematic evaluation of 700 open Erdős problems with Gemini",
+  "kind": "collection",
+  "system": "Aletheia (Gemini Deep Think)",
+  "people": "Tony Feng, Trieu Trinh, Garrett Bingham and co-authors",
+  "counts": {
+   "results": 13,
+   "manuscripts": 1,
+   "formal": null
+  },
+  "summary": "Gemini was applied to 700 conjectures listed as open in the Erdős Problems database. The paper addresses 13 of them, five through solutions that appear to be new and eight by locating earlier solutions in the literature.",
+  "verification": "The model first filtered its own natural-language arguments, and human experts then assessed correctness and novelty. The paper does not rely on formal proofs.",
+  "reception": "The authors state that the open status of these problems reflected obscurity more than difficulty. They also discuss the risk that a model reproduces published arguments without attribution.",
+  "problems": [],
+  "links": [
+   {
+    "label": "arXiv:2601.22401",
+    "url": "https://arxiv.org/abs/2601.22401"
+   },
+   {
+    "label": "Prompts and outputs",
+    "url": "https://github.com/google-deepmind/superhuman/tree/main/aletheia"
+   }
+  ]
+ },
+ {
+  "id": "axiom-early-results",
+  "date": "2026-02",
+  "lab": "Axiom Math",
+  "title": "AxiomProver results including a proof of Fel's conjecture",
+  "kind": "collection",
+  "system": "AxiomProver",
+  "people": "Ken Ono and collaborators",
+  "counts": {
+   "results": 4,
+   "manuscripts": null,
+   "formal": null
+  },
+  "summary": "Axiom reported that AxiomProver had solved four open problems, including Fel's conjecture on syzygies of numerical semigroups. The system was given a problem document in ordinary language and produced both the formal statement and the proof.",
+  "verification": "The proof of Fel's conjecture is checked in Lean. According to Axios in May 2026, papers containing proofs by the system had been accepted by peer-reviewed journals.",
+  "reception": "In the Lean Zulip discussion, one mathematician considered it a stretch to describe the result as a major advance.",
+  "problems": [],
+  "links": [
+   {
+    "label": "Axios report on journal publication",
+    "url": "https://axios.com/2026/05/26/axiom-ai-math-journal"
+   },
+   {
+    "label": "eWeek report",
+    "url": "https://eweek.com/news/axiomprover-solves-open-math-conjecture"
+   },
+   {
+    "label": "Lean Zulip discussion",
+    "url": "https://leanprover-community.github.io/archive/stream/219941-Machine-Learning-for-Theorem-Proving/topic/AxiomProver.20solves.20an.20open.20problem.html"
+   }
+  ]
+ },
+ {
+  "id": "mathinc-sphere-packing",
+  "date": "2026-02",
+  "lab": "Math Inc and the Sphere Packing project",
+  "title": "Lean verification of optimal sphere packing in dimensions 8 and 24",
+  "kind": "formalisation",
+  "system": "Gauss",
+  "people": "Sidharth Hariharan, Maryna Viazovska, Christopher Birkbeck, Seewoo Lee, Gareth Ma, Bhavik Mehta, Auguste Poiroux",
+  "counts": {
+   "results": 2,
+   "manuscripts": 1,
+   "formal": 2
+  },
+  "summary": "The formalisation covers Viazovska's 2016 theorem in dimension 8, in a project begun by Hariharan and Viazovska in 2024. Gauss completed the final stages in February 2026 and then formalised the theorem in dimension 24. Both theorems were already known.",
+  "verification": "The proofs are checked in Lean. The authors of the original project describe the state of the dimension 8 formalisation in an arXiv paper.",
+  "reception": "Scientific American reported a mixed response among mathematicians, partly because the final stages did not proceed as members of the community had planned.",
+  "problems": [],
+  "links": [
+   {
+    "label": "arXiv:2604.23468",
+    "url": "https://arxiv.org/abs/2604.23468"
+   },
+   {
+    "label": "Lean community blog",
+    "url": "https://leanprover-community.github.io/blog/posts/SpherePacking-1"
+   },
+   {
+    "label": "Scientific American",
+    "url": "https://www.scientificamerican.com/article/what-happens-when-ai-starts-checking-mathematicians-work"
+   }
+  ]
+ },
+ {
+  "id": "aletheia",
+  "date": "2026-02-10",
+  "lab": "Google DeepMind",
+  "title": "Aletheia, a natural-language agent for mathematical research",
+  "kind": "collection",
+  "system": "Aletheia (Gemini Deep Think)",
+  "people": "Tony Feng, Trieu H. Trinh, Garrett Bingham and co-authors",
+  "counts": {
+   "results": null,
+   "manuscripts": 1,
+   "formal": null
+  },
+  "summary": "Aletheia generates, checks and revises proofs in natural language. The repository contains outputs on eigenweights in arithmetic geometry, independence polynomials, robust Markov chains, six FirstProof problems, the simplicity of the Hodge bundle and Kirby Problem 5.16.",
+  "verification": "Most outputs feed into papers written and signed by mathematicians. The arguments are informal, and the repository does not list Lean proofs for them.",
+  "reception": null,
+  "problems": [],
+  "links": [
+   {
+    "label": "arXiv:2602.10177",
+    "url": "https://arxiv.org/abs/2602.10177"
+   },
+   {
+    "label": "Repository",
+    "url": "https://github.com/google-deepmind/superhuman/tree/main/aletheia"
+   }
+  ]
+ },
+ {
+  "id": "openai-2026-02-14-first-proof",
+  "date": "2026-02-14",
+  "lab": "OpenAI",
+  "title": "Proof attempts for the ten First Proof problems",
+  "kind": "evaluation",
+  "system": "Internal OpenAI model",
+  "people": null,
+  "counts": {
+   "results": 10,
+   "manuscripts": 1,
+   "formal": null
+  },
+  "summary": "Attempts by an internal model on all ten problems of the First Proof challenge, a set of research questions with unpublished answers. The attempts were first shared on 14 February and described in a post of 20 February. The questions had already been solved by their proposers.",
+  "verification": "OpenAI considered at least five attempts (problems 4, 5, 6, 9 and 10) likely to be correct, and others remained under review at that time.",
+  "reception": "OpenAI first considered its attempt on problem 2 likely to be correct, and revised this to incorrect after the official commentary and community analysis.",
+  "problems": [],
+  "links": [
+   {
+    "label": "OpenAI, First Proof submissions",
+    "url": "https://openai.com/index/first-proof-submissions/"
+   },
+   {
+    "label": "Digital Watch, revised claim",
+    "url": "https://dig.watch/updates/openai-model-revises-proof-claim"
+   }
+  ]
+ },
+ {
+  "id": "alphaevolve-ramsey",
+  "date": "2026-03-10",
+  "lab": "Google DeepMind",
+  "title": "Improved lower bounds for nine classical Ramsey numbers",
+  "kind": "collection",
+  "system": "AlphaEvolve",
+  "people": "Ansh Nagda, Prabhakar Raghavan, Abhradeep Thakurta",
+  "counts": {
+   "results": 9,
+   "manuscripts": 1,
+   "formal": null
+  },
+  "summary": "The paper improves lower bounds for nine classical Ramsey numbers, for example R(3,13) from 60 to 61 and R(4,16) from 170 to 174. The exact values of these numbers remain unknown.",
+  "verification": "The bounds rest on explicit graphs, which can be checked by computation. We found no formal proof and no record of independent review.",
+  "reception": null,
+  "problems": [],
+  "links": [
+   {
+    "label": "arXiv:2603.09172",
+    "url": "https://arxiv.org/abs/2603.09172"
+   }
+  ]
+ },
+ {
+  "id": "openai-2026-03-31-short-proofs-1",
+  "date": "2026-03-31",
+  "lab": "OpenAI",
+  "title": "Short proofs in combinatorics and number theory",
+  "kind": "collection",
+  "system": "Internal OpenAI model",
+  "people": "Boris Alexeev, Moe Putterman, Mehtaab Sawhney, Mark Sellke, Gregory Valiant",
+  "counts": {
+   "results": 3,
+   "manuscripts": 1,
+   "formal": null
+  },
+  "summary": "A paper with proofs answering three questions of Erdős, on small prime factors of binomial coefficients, on splitting additive bases, and on the distribution of multiples of primes. The abstract attributes each proof entirely to an internal OpenAI model.",
+  "verification": "The paper is published under the names of five human authors. No formal proof or external review was found in the sources consulted.",
+  "reception": null,
+  "problems": [],
+  "links": [
+   {
+    "label": "Paper, arXiv:2603.29961",
+    "url": "https://arxiv.org/abs/2603.29961"
+   }
+  ]
+ },
+ {
+  "id": "openai-2026-04-08-short-proofs-2",
+  "date": "2026-04-08",
+  "lab": "OpenAI",
+  "title": "Short proofs in combinatorics, probability and number theory II",
+  "kind": "collection",
+  "system": "Internal OpenAI model",
+  "people": "Boris Alexeev, Moe Putterman, Mehtaab Sawhney, Mark Sellke, Gregory Valiant",
+  "counts": {
+   "results": 5,
+   "manuscripts": 1,
+   "formal": null
+  },
+  "summary": "A second paper with five proofs answering questions of Erdős. Each proof is attributed to an internal OpenAI model. The human authors report that their main contribution was clarity and presentation.",
+  "verification": "The authors checked the proofs and also submitted them to ChatGPT-5.4 Pro for further checking. No external review was found in the sources consulted.",
+  "reception": null,
+  "problems": [],
+  "links": [
+   {
+    "label": "Paper, arXiv:2604.06609",
+    "url": "https://arxiv.org/abs/2604.06609"
+   }
+  ]
+ },
+ {
+  "id": "openai-2026-05-20-unit-distance",
+  "date": "2026-05-20",
+  "lab": "OpenAI",
+  "title": "Disproof of the Erdős unit distance conjecture",
+  "kind": "single result",
+  "system": "Internal general-purpose reasoning model",
+  "people": "Noga Alon, Thomas Bloom, Timothy Gowers, Melanie Wood and others (companion paper)",
+  "counts": {
+   "results": 1,
+   "manuscripts": null,
+   "formal": null
+  },
+  "summary": "An infinite family of planar point sets that determines more unit distances than Erdős conjectured in 1946, by a polynomial factor. The proof was obtained while an unreleased model was being evaluated on a collection of Erdős problems.",
+  "verification": "External mathematicians checked the proof and published a companion paper that explains it. Gowers wrote that there is no doubt that the solution is correct.",
+  "reception": "OpenAI later listed five papers by other authors that build on the result, including work on the sum-product conjecture over the reals and on the Minkowski grid.",
+  "problems": [
+   "erdos-unit-distance-conjecture"
+  ],
+  "links": [
+   {
+    "label": "OpenAI announcement",
+    "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/"
+   },
+   {
+    "label": "Companion paper, arXiv:2605.20695",
+    "url": "https://arxiv.org/abs/2605.20695"
+   },
+   {
+    "label": "TechCrunch",
+    "url": "https://techcrunch.com/2026/05/20/openai-claims-it-solved-an-80-year-old-math-problem-for-real-this-time/"
+   }
+  ]
+ },
+ {
+  "id": "alphaproof-nexus",
+  "date": "2026-05-21",
+  "lab": "Google DeepMind",
+  "title": "AlphaProof Nexus, formal proof search on open problems",
+  "kind": "collection",
+  "system": "AlphaProof Nexus",
+  "people": "George Tsoukalas, Anton Kovsharov, Sergey Shirobokov and co-authors",
+  "counts": {
+   "results": null,
+   "manuscripts": 1,
+   "formal": 53
+  },
+  "summary": "The agent resolved 9 of 353 open Erdős problems at a cost of a few hundred dollars per problem, and proved 44 of 492 conjectures from the Encyclopedia of Integer Sequences. A simpler agent also solved the nine Erdős problems, at higher cost on the hardest ones.",
+  "verification": "All reported proofs are checked in Lean and published in a public repository. The Decoder reported in October 2026 that the study had been published in Science after peer review.",
+  "reception": null,
+  "problems": [],
+  "links": [
+   {
+    "label": "arXiv:2605.22763",
+    "url": "https://arxiv.org/abs/2605.22763"
+   },
+   {
+    "label": "Report on publication in Science",
+    "url": "https://the-decoder.com/google-deepminds-alphaproof-nexus-solved-dozens-of-open-math-problems-and-actually-got-peer-reviewed/"
+   }
+  ]
+ },
+ {
+  "id": "erdos-ai-wiki",
+  "date": "2026-06-30",
+  "lab": "Erdős Problems database (Terence Tao and contributors)",
+  "title": "Public record of AI contributions to Erdős problems, closed in June 2026",
+  "kind": "platform",
+  "system": null,
+  "people": "Terence Tao and contributors",
+  "counts": {
+   "results": null,
+   "manuscripts": null,
+   "formal": null
+  },
+  "summary": "The wiki classified AI contributions to Erdős problems by type, including standalone solutions, work alongside or based on existing literature, collaboration with humans, literature search and formalisation. It separated full, partial, incorrect and unverified contributions. Updates stopped on 30 June 2026.",
+  "verification": "Entries were maintained by volunteers. The wiki carries disclaimers stating that it is not a benchmark and that its entries need careful interpretation.",
+  "reception": "The maintainers retain the page as a historical record and no longer accept additions.",
+  "problems": [],
+  "links": [
+   {
+    "label": "Wiki",
+    "url": "https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems"
+   },
+   {
+    "label": "Database",
+    "url": "https://github.com/teorth/erdosproblems"
+   }
+  ]
+ },
+ {
+  "id": "openai-2026-07-10-cycle-double-cover",
+  "date": "2026-07-10",
+  "lab": "OpenAI",
+  "title": "Proof of the cycle double cover conjecture",
+  "kind": "single result",
+  "system": null,
+  "people": "Ethan Knight (announcement)",
+  "counts": {
+   "results": 1,
+   "manuscripts": 1,
+   "formal": 1
+  },
+  "summary": "A three-page proof that every bridgeless graph has a family of cycles covering each edge exactly twice, a conjecture of the 1970s. The prompt was published with the proof. A Lean proof of the full statement was released in a separate repository.",
+  "verification": "The Lean proof was produced by OpenAI and covers the full statement. Experts have checked the proof publicly. No refereed publication was found.",
+  "reception": "The main ingredients of the argument come from work published in the 1980s.",
+  "problems": [
+   "cycle-double-cover-conjecture"
+  ],
+  "links": [
+   {
+    "label": "Proof (PDF)",
+    "url": "https://cdn.openai.com/pdf/04d1d1e4-bc75-476a-97cf-49055cd98d31/cdc_proof.pdf"
+   },
+   {
+    "label": "Lean repository",
+    "url": "https://github.com/openai/cdc-lean"
+   }
+  ]
+ },
+ {
+  "id": "anthropic-2026-07-19-jacobian",
+  "date": "2026-07-19",
+  "lab": "Anthropic",
+  "title": "Counterexample to the Jacobian conjecture in three variables",
+  "kind": "single result",
+  "system": "Claude Fable 5",
+  "people": "Levent Alpöge; question suggested by Akhil Mathew",
+  "counts": {
+   "results": 1,
+   "manuscripts": null,
+   "formal": null
+  },
+  "summary": "An explicit polynomial map in three variables with constant non-zero Jacobian determinant and no polynomial inverse. It refutes the conjecture in every dimension from three upwards. The two-variable case remains open. Some coverage dates the announcement 20 July.",
+  "verification": "The example can be checked with any computer algebra system. Independent formal checks exist in Isabelle (21 July) and in Lean.",
+  "reception": "Terence Tao published an explanation on 21 July. How the example was found was not fully described at the time of the announcement.",
+  "problems": [
+   "jacobian-conjecture"
+  ],
+  "links": [
+   {
+    "label": "Isabelle formalisation (AFP)",
+    "url": "https://isa-afp.org/browser_info/current/AFP/Jacobian_Counterexample/document.pdf"
+   },
+   {
+    "label": "Lean formalisation",
+    "url": "https://github.com/Arthur742Ramos/jacobian-conjecture-lean"
+   },
+   {
+    "label": "Tao, digestion of the counterexample",
+    "url": "https://tagteam.harvard.edu/hub_feeds/3899/feed_items/18565237"
+   },
+   {
+    "label": "DataCamp overview",
+    "url": "https://www.datacamp.com/blog/claude-fable-5-jacobian-conjecture"
+   }
+  ]
+ },
+ {
+  "id": "harmonic-kourovka",
+  "date": "2026-07-20",
+  "lab": "Harmonic and collaborators",
+  "title": "Solutions to eight problems from the Kourovka Notebook in group theory",
+  "kind": "collection",
+  "system": "Aristotle",
+  "people": "Wouter van Doorn, Elias Judin, Pietro Monticone, Daniel Morrison",
+  "counts": {
+   "results": 8,
+   "manuscripts": 1,
+   "formal": 8
+  },
+  "summary": "The paper solves eight problems from the Kourovka Notebook, a long-running collection of open problems in group theory. One construction gives a group with exactly two maximal locally soluble normal subgroups.",
+  "verification": "VibeMathed records the solutions as verified in Lean. The paper is an arXiv preprint signed by four authors.",
+  "reception": null,
+  "problems": [],
+  "links": [
+   {
+    "label": "arXiv:2607.17477",
+    "url": "https://arxiv.org/abs/2607.17477"
+   }
+  ]
+ },
+ {
+  "id": "vibemathed",
+  "date": "2026-07-28",
+  "lab": "VibeMathed (Rasmus Lindahl)",
+  "title": "VibeMathed, a community record of problems solved with AI",
+  "kind": "platform",
+  "system": null,
+  "people": "Rasmus Lindahl and volunteer moderators",
+  "counts": {
+   "results": 1546,
+   "manuscripts": null,
+   "formal": 583
+  },
+  "summary": "VibeMathed is a non-commercial catalogue of mathematical problems resolved or advanced with AI. The copy we read in December 2026 contained 1,546 entries, each recording the model, the human collaborators, the publication form and the verification status. The date given is that of the earliest entry.",
+  "verification": "In that copy, 841 entries were unreviewed, 583 were marked as checked or verified in Lean, 21 as verified by an expert and 17 as contested. Curators write a note on what they examined.",
+  "reception": null,
+  "problems": [],
+  "links": [
+   {
+    "label": "VibeMathed",
+    "url": "https://vibemathed.com"
+   },
+   {
+    "label": "About",
+    "url": "https://vibemathed.com/about"
+   }
+  ]
+ },
+ {
+  "id": "tencent-sumset",
+  "date": "2026-07-29",
+  "lab": "Tencent Hunyuan",
+  "title": "Optimal exponent relating sumsets and difference sets",
+  "kind": "single result",
+  "system": "Hy3",
+  "people": "Haowei Lin, Shanda Li",
+  "counts": {
+   "results": 1,
+   "manuscripts": 1,
+   "formal": 1
+  },
+  "summary": "For a finite set A in an abelian group, a classical inequality bounds the difference ratio from below by the square root of the sum ratio. The paper constructs finite sets of integers showing that the exponent 1/2 cannot be improved.",
+  "verification": "The construction is explicit. VibeMathed records a Lean verification. The paper is an arXiv preprint and had not been peer reviewed when that record was made.",
+  "reception": null,
+  "problems": [],
+  "links": [
+   {
+    "label": "arXiv:2607.27199",
+    "url": "https://arxiv.org/abs/2607.27199"
+   }
+  ]
+ },
+ {
+  "id": "openai-2026-08-01-ten-advances",
+  "date": "2026-08-01",
+  "lab": "OpenAI",
+  "title": "Ten advances in mathematics and theoretical computer science",
+  "kind": "collection",
+  "system": "Internal version of Astra",
+  "people": null,
+  "counts": {
+   "results": 10,
+   "manuscripts": null,
+   "formal": 10
+  },
+  "summary": "Ten results, including the existence of a non-sofic group, a disproof of Connes's rigidity conjecture, Ehrhart's volume conjecture, bounds for sphere packings and codes, hardness of the closest vector problem, parallel repetition for quantum games, and Erdős problems 146, 180 and 183.",
+  "verification": "Every argument has a Lean proof written by the same model. OpenAI's post does not mention external expert review.",
+  "reception": "OpenAI estimated the token cost of finding the solutions at about 2,000 US dollars. An Anthropic researcher stated that Claude Fable solved five of the ten problems within a day; this was reported by one outlet and is unconfirmed.",
+  "problems": [
+   "soficity-problem",
+   "connes-rigidity-conjecture"
+  ],
+  "links": [
+   {
+    "label": "OpenAI announcement",
+    "url": "https://openai.com/index/ten-advances-in-mathematics/"
+   },
+   {
+    "label": "Lean repository",
+    "url": "https://github.com/openai/ten-proofs"
+   },
+   {
+    "label": "The Next Web",
+    "url": "https://thenextweb.com/news/openai-astra-model-ten-math-proofs-non-sofic-groups"
+   },
+   {
+    "label": "Analytics India Magazine",
+    "url": "https://analyticsindiamag.com/ai-news/openais-unreleased-astra-model-solved-10-long-standing-math-computer-science-problems"
+   }
+  ]
+ },
+ {
+  "id": "anthropic-2026-08-12-hadamard-668",
+  "date": "2026-08-12",
+  "lab": "Anthropic",
+  "title": "Hadamard matrix of order 668",
+  "kind": "single result",
+  "system": "Claude",
+  "people": "Levent Alpöge, Voinov, Reynolds-Haertle",
+  "counts": {
+   "results": 1,
+   "manuscripts": null,
+   "formal": null
+  },
+  "summary": "A claimed Hadamard matrix of order 668, which was the smallest order for which existence was unknown. The general Hadamard conjecture is not affected.",
+  "verification": "A matrix of this size can be checked by direct computation. No separate verification report was examined for this entry.",
+  "reception": null,
+  "problems": [
+   "hadamard-668"
+  ],
+  "links": [
+   {
+    "label": "Epoch AI, FrontierMath open problems",
+    "url": "https://epoch.ai/frontiermath/open-problems/hadamard"
+   }
+  ]
+ },
+ {
+  "id": "anthropic-2026-08-13-zeta-two-thirds",
+  "date": "2026-08-13",
+  "lab": "Anthropic",
+  "title": "More than two thirds of zeta zeros on the critical line",
+  "kind": "single result",
+  "system": "Claude",
+  "people": "Levent Alpöge, Furman",
+  "counts": {
+   "results": 1,
+   "manuscripts": 1,
+   "formal": 1
+  },
+  "summary": "A proof that more than two thirds of the nontrivial zeros of the Riemann zeta function are simple and lie on the critical line. The paper appeared on arXiv on 13 August. The first version of the Lean repository is dated 7 August.",
+  "verification": "Anthropic published a Lean formalisation of the main theorems, prepared in the format of the Palomar registry.",
+  "reception": "The later Lean proofs of the Riemann hypothesis (20 November and 12 December) contain the statement that all nontrivial zeros lie on the line.",
+  "problems": [
+   "zeta-two-thirds-critical-zeros"
+  ],
+  "links": [
+   {
+    "label": "Paper, arXiv:2608.13637",
+    "url": "https://arxiv.org/abs/2608.13637"
+   },
+   {
+    "label": "Lean project",
+    "url": "https://github.com/anthropics/formal-math/tree/main/zeta23"
+   }
+  ]
+ },
+ {
+  "id": "odin-talagrand",
+  "date": "2026-08-16",
+  "lab": "Junwei Lu, Shengtao Guo, Ethan X. Fang",
+  "title": "Claimed proof of Talagrand's convolution conjecture on the Boolean hypercube",
+  "kind": "single result",
+  "system": "Odin research agent",
+  "people": "Junwei Lu, Shengtao Guo, Ethan X. Fang",
+  "counts": {
+   "results": 1,
+   "manuscripts": 1,
+   "formal": null
+  },
+  "summary": "The preprint claims the decay bound for convolutions on the Boolean hypercube conjectured by Talagrand in 1989, with a constant independent of dimension. According to VibeMathed, it supplies one step in a chain of three papers and builds on earlier work.",
+  "verification": "We found no formal proof and no independent expert review.",
+  "reception": null,
+  "problems": [
+   "talagrand-convolution-conjecture"
+  ],
+  "links": [
+   {
+    "label": "arXiv:2608.15515",
+    "url": "https://arxiv.org/abs/2608.15515"
+   }
+  ]
+ },
+ {
+  "id": "alphaevolve-omega",
+  "date": "2026-08-17",
+  "lab": "Google DeepMind",
+  "title": "Upper bound for the matrix multiplication exponent reduced to 2.371177",
+  "kind": "single result",
+  "system": "AlphaEvolve",
+  "people": "Emilien Dupont, Marvin Eisenberger, Borislav Kozlovskii, Josh Alman, Virginia Vassilevska Williams, Renfei Zhou and co-authors",
+  "counts": {
+   "results": 1,
+   "manuscripts": 1,
+   "formal": null
+  },
+  "summary": "The authors refined the numerical optimisation in the laser method and lowered the upper bound from 2.371339 to 2.371177. They present it as a small improvement. OpenAI later claimed the exact value 9/4 by a different method.",
+  "verification": "The co-authors include specialists who established the preceding bounds. We found no formal proof.",
+  "reception": null,
+  "problems": [
+   "matrix-multiplication-exponent"
+  ],
+  "links": [
+   {
+    "label": "arXiv:2608.16884",
+    "url": "https://arxiv.org/abs/2608.16884"
+   }
+  ]
+ },
+ {
+  "id": "palomar",
+  "date": "2026-08-18",
+  "lab": "Lean FRO and ICARM",
+  "title": "Palomar, a public registry of formalised mathematics in Lean",
+  "kind": "platform",
+  "system": null,
+  "people": "Jeremy Avigad, Matthew Ballard, Mark Reid; advisers include Terence Tao, Ravi Vakil and Akshay Venkatesh",
+  "counts": {
+   "results": null,
+   "manuscripts": null,
+   "formal": null
+  },
+  "summary": "Palomar is an append-only index of Lean formalisations. Each entry points to a fixed version of a public repository and names a responsible human. Submissions may be written by people, by AI systems or by both. Several results in this catalogue are registered there.",
+  "verification": "Two independent proof checkers test each entry, and only permitted axioms are allowed. A language model compares the formal and informal statements. The registry does not provide peer review.",
+  "reception": "Terence Tao described it as a first approximation to a preprint server for Lean proofs.",
+  "problems": [
+   "artin-primitive-root-conjecture"
+  ],
+  "links": [
+   {
+    "label": "Launch report",
+    "url": "https://letsdatascience.com/news/palomar-opens-registry-for-lean-verified-mathematics-ec8cddcc"
+   },
+   {
+    "label": "Release summary",
+    "url": "https://ai-tldr.dev/releases/lean-fro-palomar-registry/index.md"
+   }
+  ]
+ },
+ {
+  "id": "anthropic-2026-08-19-caratheodory",
+  "date": "2026-08-19",
+  "lab": "Anthropic",
+  "title": "Counterexample to the Carathéodory conjecture on umbilic points",
+  "kind": "single result",
+  "system": "Claude",
+  "people": "Levent Alpöge, John-Paul Smith",
+  "counts": {
+   "results": 1,
+   "manuscripts": null,
+   "formal": 1
+  },
+  "summary": "A claimed smooth closed convex surface with fewer than two umbilic points, which would refute the Carathéodory conjecture. The announcement was made on social media.",
+  "verification": "A Lean proof is available. No refereed paper was found, and a search found no independent coverage of this announcement.",
+  "reception": "A preprint by Ando and Umehara of October 2026 (arXiv:2610.34036) is reported to give a counterexample with exactly one umbilic point.",
+  "problems": [
+   "caratheodory-conjecture"
+  ],
+  "links": [
+   {
+    "label": "Announcement by Alpöge",
+    "url": "https://x.com/__alpoge__/status/2089971359921156203"
+   }
+  ]
+ },
+ {
+  "id": "anthropic-2026-08-24-six-sphere",
+  "date": "2026-08-24",
+  "lab": "Anthropic",
+  "title": "Claimed complex structure on the six-sphere",
+  "kind": "single result",
+  "system": "Claude",
+  "people": "Levent Alpöge",
+  "counts": {
+   "results": 1,
+   "manuscripts": 1,
+   "formal": null
+  },
+  "summary": "A manuscript that claims to construct a complex structure on the six-dimensional sphere from a family of complex two-dimensional tori. The author credits Claude.",
+  "verification": "No formal proof or public expert verification was found.",
+  "reception": null,
+  "problems": [
+   "complex-structure-on-the-six-sphere"
+  ],
+  "links": [
+   {
+    "label": "Manuscript",
+    "url": "https://alpo.ge/s6.pdf"
+   }
+  ]
+ },
+ {
+  "id": "anthropic-2026-08-28-percolation",
+  "date": "2026-08-28",
+  "lab": "Anthropic",
+  "title": "Absence of percolation at criticality",
+  "kind": "single result",
+  "system": "Claude",
+  "people": "Justin Leder",
+  "counts": {
+   "results": 1,
+   "manuscripts": null,
+   "formal": 1
+  },
+  "summary": "A Lean proof that critical Bernoulli bond percolation on the integer lattice has no infinite cluster in any dimension from two upwards. The open cases were dimensions three to ten. The argument builds on a 2024 paper of Gady Kozma and Shahaf Nitzan.",
+  "verification": "The proof is checked by Lean, with a comparison against definitions that use only Mathlib. The authors asked experts to confirm that the definitions match the intended theorem. No referee report was found.",
+  "reception": "Quanta Magazine noted that little explanation accompanied the release. The project is no longer in the current version of the repository and is cited by its commit.",
+  "problems": [
+   "absence-of-percolation-at-criticality"
+  ],
+  "links": [
+   {
+    "label": "Lean project at commit 795efb8",
+    "url": "https://github.com/anthropics/formal-math/tree/795efb86f191735c5481675763537cfb4ff37e55/percolation"
+   },
+   {
+    "label": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/updates/transformation/major-lattice-proof-percolates-through-math/"
+   }
+  ]
+ },
+ {
+  "id": "frontiermath-erdos",
+  "date": "2026-09-01",
+  "lab": "Epoch AI",
+  "title": "FrontierMath Erdős, a benchmark of 68 open Erdős problems",
+  "kind": "evaluation",
+  "system": null,
+  "people": "Tom Adamczewski, Greg Burnham, Thomas Bloom",
+  "counts": {
+   "results": 26,
+   "manuscripts": 1,
+   "formal": null
+  },
+  "summary": "Thomas Bloom selected 68 significant Erdős problems that were open in August 2026. A system has one attempt per problem, with a budget of 300 dollars and 72 hours. At launch the best score was 3 per cent, achieved by GPT-6 Astra. By December, 26 problems had been solved by any means.",
+  "verification": "Statements are formalised in Lean and a solution must be a complete Lean proof or disproof. Epoch publishes many transcripts. Its attempts with larger budgets do not count towards model scores.",
+  "reception": null,
+  "problems": [
+   "erdos-sos-conjecture",
+   "erdos-problem-1"
+  ],
+  "links": [
+   {
+    "label": "Announcement",
+    "url": "https://epoch.ai/latest/announcing-frontiermath-erdos"
+   },
+   {
+    "label": "Results",
+    "url": "https://epoch.ai/benchmarks/frontiermath-erdos"
+   },
+   {
+    "label": "Paper",
+    "url": "https://epoch.ai/files/frontiermath-erdos.pdf"
+   }
+  ]
+ },
+ {
+  "id": "epoch-kothe",
+  "date": "2026-09-03",
+  "lab": "Epoch AI",
+  "title": "Counterexample to Köthe's conjecture and related evaluation results",
+  "kind": "collection",
+  "system": "GPT-6 Astra (pre-release)",
+  "people": "Tom Adamczewski, Bernhard Böhmler, René Marczinzik",
+  "counts": {
+   "results": 4,
+   "manuscripts": 1,
+   "formal": 4
+  },
+  "summary": "During an evaluation on open problems, GPT-6 Astra found a counterexample to Köthe's conjecture in ring theory. Epoch staff also published proofs concerning the Erdős–Sós conjecture, Erdős Problem 1 and Smale's mean value conjecture, obtained with the same model.",
+  "verification": "Lean proofs are public for all four. For Köthe's conjecture, Lean checks an equivalent matrix form, and ring theorists have accepted the counterexample.",
+  "reception": "Greenfeld, King and Vendramin published a separate paper on Köthe's conjecture in September.",
+  "problems": [
+   "kothe-conjecture",
+   "smale-mean-value-conjecture",
+   "erdos-sos-conjecture",
+   "erdos-problem-1"
+  ],
+  "links": [
+   {
+    "label": "arXiv:2609.07996",
+    "url": "https://arxiv.org/abs/2609.07996"
+   },
+   {
+    "label": "Lean proof (Köthe)",
+    "url": "https://github.com/tadamcz/koethe"
+   },
+   {
+    "label": "Lean proof (Erdős–Sós)",
+    "url": "https://github.com/tadamcz/erdos548"
+   },
+   {
+    "label": "Lean proof (Erdős 1)",
+    "url": "https://github.com/tadamcz/erdos1"
+   },
+   {
+    "label": "Lean proof (mean value)",
+    "url": "https://github.com/tadamcz/mean-value-problem"
+   },
+   {
+    "label": "arXiv:2609.15080",
+    "url": "https://arxiv.org/abs/2609.15080"
+   }
+  ]
+ },
+ {
+  "id": "axiom-prime-gaps",
+  "date": "2026-09-03",
+  "lab": "Axiom Math",
+  "title": "Bounded gaps between primes improved to 212",
+  "kind": "single result",
+  "system": "AxiomProver",
+  "people": "Nine authors",
+  "counts": {
+   "results": 1,
+   "manuscripts": 1,
+   "formal": 1
+  },
+  "summary": "The preprint shows that infinitely many pairs of consecutive primes differ by at most 212. The Polymath bound had been 246. A bound of 240 by Stadlmann and an announced bound of 236 appeared shortly before. The twin prime conjecture itself is a separate, stronger statement.",
+  "verification": "The Lean proof is conditional on equidistribution estimates and the Bombieri–Vinogradov theorem as stated in the paper. It certifies the deduction from those inputs. We found no independent expert review.",
+  "reception": null,
+  "problems": [
+   "twin-prime-conjecture"
+  ],
+  "links": [
+   {
+    "label": "Preprint",
+    "url": "https://primegaps.axiommath.ai/bgp212.pdf"
+   },
+   {
+    "label": "Project page",
+    "url": "https://primegaps.axiommath.ai/"
+   }
+  ]
+ },
+ {
+  "id": "anthropic-2026-09-04-fermat",
+  "date": "2026-09-04",
+  "lab": "Anthropic",
+  "title": "Lean formalisation of Fermat's Last Theorem",
+  "kind": "formalisation",
+  "system": "Claude",
+  "people": null,
+  "counts": {
+   "results": 1,
+   "manuscripts": null,
+   "formal": 1
+  },
+  "summary": "A complete Lean proof of Fermat's Last Theorem along the lines of Frey, Serre, Ribet, Wiles and Taylor. The theorem has been known since the 1990s, so this is a formalisation of existing mathematics. Reports give about 13 million lines and 11 days of largely autonomous work.",
+  "verification": "The build uses Lean's three standard axioms and has no unproved steps. Anthropic reports a complete rebuild from source. Kevin Buzzard described the achievement as extraordinary.",
+  "reception": "Buzzard, who leads a separate formalisation, noted that the proof does not follow the modern route used in his project and, according to press reports, that it does not change the mathematics.",
+  "problems": [],
+  "links": [
+   {
+    "label": "Anthropic announcement",
+    "url": "https://www.anthropic.com/research/formalizing-fermats-last-theorem"
+   },
+   {
+    "label": "Lean repository",
+    "url": "https://github.com/anthropics/fermats-last-theorem"
+   },
+   {
+    "label": "The Next Web",
+    "url": "https://thenextweb.com/news/anthropic-claude-fermat-last-theorem-lean-buzzard"
+   }
+  ]
+ },
+ {
+  "id": "anthropic-2026-09-08-forced-euler",
+  "date": "2026-09-08",
+  "lab": "Anthropic",
+  "title": "Finite-time blow-up for the forced Euler equations",
+  "kind": "single result",
+  "system": "Internal Anthropic model",
+  "people": "Tristan Buckmaster, Levent Alpöge",
+  "counts": {
+   "results": 1,
+   "manuscripts": null,
+   "formal": null
+  },
+  "summary": "A public statement that solutions of the three-dimensional incompressible Euler equations with a smooth external force can become singular in finite time. The statement preceded OpenAI's announcement on the same day by about 12 hours.",
+  "verification": "The authors report that the proof was verified in Lean on 22 August.",
+  "reception": "Buckmaster stated that information about this work had reached OpenAI beforehand. OpenAI acknowledges priority for the forced Euler result and states that user data did not influence its own work.",
+  "problems": [
+   "finite-time-blowup-for-3d-euler"
+  ],
+  "links": [
+   {
+    "label": "Statement by Buckmaster",
+    "url": "https://cims.nyu.edu/~tristanb/statement.pdf"
+   },
+   {
+    "label": "Post by Buckmaster",
+    "url": "https://mastodon.social/@tristanbuckmaster/117233413705701198"
+   }
+  ]
+ },
+ {
+  "id": "openai-2026-09-08-navier-stokes",
+  "date": "2026-09-08",
+  "lab": "OpenAI",
+  "title": "Finite-time blow-up for forced Navier–Stokes and unforced Euler equations",
+  "kind": "collection",
+  "system": "Internal multi-agent system",
+  "people": null,
+  "counts": {
+   "results": 2,
+   "manuscripts": 2,
+   "formal": 2
+  },
+  "summary": "Two papers. The first shows that a fluid initially at rest under a smooth external force can develop a singularity, which gives alternatives C and D of the Clay formulation. The second proves blow-up for the Euler equations without a force. OpenAI reports about 10,000 concurrent agents for the first.",
+  "verification": "Lean proofs of both statements were published. A later preprint reports that the Lean and written Navier–Stokes proofs differ, without disputing the theorem. Neither paper is refereed.",
+  "reception": "The release led to a dispute about priority and credit with Buckmaster and Alpöge. OpenAI added an account of concurrent work on 10 September. On 11 September, 28 mathematicians signed a declaration on AI companies' use of open problems.",
+  "problems": [
+   "navier-stokes-regularity",
+   "finite-time-blowup-for-3d-euler"
+  ],
+  "links": [
+   {
+    "label": "OpenAI announcement",
+    "url": "https://openai.com/index/navier-stokes-solution/"
+   },
+   {
+    "label": "Navier–Stokes paper",
+    "url": "https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf"
+   },
+   {
+    "label": "Euler paper",
+    "url": "https://cdn.openai.com/pdf/315b36cd-ec98-4023-8342-93345194ece1/euler.pdf"
+   },
+   {
+    "label": "Lean repository",
+    "url": "https://github.com/openai/NavierStokesAndEuler"
+   },
+   {
+    "label": "The Guardian",
+    "url": "https://www.theguardian.com/science/2026/sep/08/openai-claims-to-have-solved-maths-problem-that-stumped-humans-for-decades"
+   },
+   {
+    "label": "Declaration of 11 September",
+    "url": "https://doi.org/10.5281/zenodo.22737750"
+   }
+  ]
+ },
+ {
+  "id": "jiao-arnold",
+  "date": "2026-09-27",
+  "lab": "Hao Jiao",
+  "title": "Counterexample to the Arnold conjecture in its degenerate form",
+  "kind": "single result",
+  "system": "ChatGPT 6 Astra",
+  "people": "Hao Jiao",
+  "counts": {
+   "results": 1,
+   "manuscripts": 1,
+   "formal": null
+  },
+  "summary": "The preprint constructs a smooth Hamiltonian motion of a product of two equal spheres with two fixed points, whereas the conjecture predicts at least three. OpenAI published further counterexamples in October.",
+  "verification": "Blakey and Krutowski have accepted and extended the degenerate counterexamples.",
+  "reception": null,
+  "problems": [
+   "arnold-conjecture"
+  ],
+  "links": [
+   {
+    "label": "arXiv:2609.33626",
+    "url": "https://arxiv.org/abs/2609.33626"
+   },
+   {
+    "label": "arXiv:2611.09694",
+    "url": "https://arxiv.org/abs/2611.09694"
+   }
+  ]
+ },
+ {
+  "id": "hexagon",
+  "date": "2026-10",
+  "lab": "Hexagon Mathematics Foundation",
+  "title": "Hexagon, a repository for research mathematics including AI-generated work",
+  "kind": "platform",
+  "system": null,
+  "people": null,
+  "counts": {
+   "results": null,
+   "manuscripts": null,
+   "formal": null
+  },
+  "summary": "Hexagon was created in response to the effect of AI on mathematical research. It accepts work that may not be suitable for arXiv and records how much of a text was generated by AI and how much a human has understood. The date given is that of the earliest identifier we found.",
+  "verification": "Deposits are screened, and the site states that it does not perform peer review. Contributors must reasonably believe that the work is correct and that prior work is cited.",
+  "reception": null,
+  "problems": [
+   "artin-conjecture-l-functions",
+   "novikov-conjecture",
+   "ecdlp-subexponential"
+  ],
+  "links": [
+   {
+    "label": "Hexagon",
+    "url": "https://hexagonmath.org/"
+   },
+   {
+    "label": "About",
+    "url": "https://hexagonmath.org/about"
+   }
+  ]
+ },
+ {
+  "id": "anthropic-2026-10-05-3sum-apsp",
+  "date": "2026-10-05",
+  "lab": "Anthropic",
+  "title": "Faster algorithms for 3SUM and all-pairs shortest paths",
+  "kind": "single result",
+  "system": "Claude",
+  "people": "Josh Alman, Virginia Vassilevska Williams",
+  "counts": {
+   "results": 2,
+   "manuscripts": 1,
+   "formal": 1
+  },
+  "summary": "Deterministic algorithms with running time O(n^1.9992) for 3SUM and O(n^2.9995) for all-pairs shortest paths, on integers of polynomial size. They refute the 3SUM and APSP hypotheses. According to the paper, Claude developed the algorithm and Anthropic shared it with the authors in September.",
+  "verification": "The two authors take responsibility for the results. Anthropic published a Lean formalisation of the headline claims and further results of the paper. No refereed version was found.",
+  "reception": "The paper discloses that the authors worked under a confidentiality agreement and were offered compensation. The improvements in the exponents are small.",
+  "problems": [
+   "3sum-conjecture"
+  ],
+  "links": [
+   {
+    "label": "Paper, arXiv:2610.06783",
+    "url": "https://arxiv.org/abs/2610.06783"
+   },
+   {
+    "label": "Lean project",
+    "url": "https://github.com/anthropics/formal-math/tree/main/3sum-apsp"
+   }
+  ]
+ },
+ {
+  "id": "openai-2026-10-06-bulk-release",
+  "date": "2026-10-06",
+  "lab": "OpenAI",
+  "title": "Collection of 722 manuscripts in 372 result families",
+  "kind": "collection",
+  "system": "Unnamed internal OpenAI model",
+  "people": null,
+  "counts": {
+   "results": 372,
+   "manuscripts": 722,
+   "formal": null
+  },
+  "summary": "Manuscripts from an evaluation on open research problems, grouped into 372 families across most areas of mathematics. OpenAI states that about 4,000 problems were posed, that a result used about three hours of ChatGPT Pro compute on average, and that outputs were selected for significance.",
+  "verification": "Fewer than half of the main results had Lean proofs. OpenAI warned that some unformalised results could have issues and described the manuscripts as raw research data. Some formal statements are weaker than the papers' claims.",
+  "reception": "Peter Sarnak and Andrew Sutherland advised treating claims as unverified until checked or understood. Tristan Buckmaster criticised the preparation of the release. Three manuscripts were withdrawn the next day.",
+  "problems": [
+   "quasi-riemann-hypothesis",
+   "landau-siegel-zero-problem",
+   "hodge-conjecture",
+   "hadwiger-conjecture-graph-coloring",
+   "matrix-multiplication-exponent",
+   "unique-games-conjecture",
+   "rl-equals-l",
+   "free-group-factor-problem",
+   "erdos-arithmetic-progressions",
+   "irrationality-exponent-of-pi",
+   "mahler-conjecture-convex-bodies",
+   "hilbert-s-tenth-problem-over-q",
+   "amenability-of-thompson-s-group-f",
+   "abundance-conjecture",
+   "chowla-conjecture"
+  ],
+  "links": [
+   {
+    "label": "Repository and method statement",
+    "url": "https://github.com/openai/math/blob/main/README.md"
+   },
+   {
+    "label": "OpenAI announcement",
+    "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/"
+   },
+   {
+    "label": "Wikipedia, OpenAI bulk release",
+    "url": "https://en.wikipedia.org/wiki/OpenAI_bulk_release_of_mathematical_papers"
+   },
+   {
+    "label": "Quanta Magazine, 9 October",
+    "url": "https://www.quantamagazine.org/updates/transformation/#167798"
+   },
+   {
+    "label": "Scientific American",
+    "url": "https://www.scientificamerican.com/article/the-most-exciting-claims-from-openais-heap-of-new-proofs/"
+   },
+   {
+    "label": "Tao, Math 2.0",
+    "url": "https://terrytao.wordpress.com/2026/10/10/math-2-0/"
+   }
+  ]
+ },
+ {
+  "id": "erdosproblems-policy",
+  "date": "2026-10-06",
+  "lab": "Erdős Problems (Thomas Bloom)",
+  "title": "Erdős Problems site stops displaying problem status and solution counts",
+  "kind": "update",
+  "system": null,
+  "people": "Thomas Bloom",
+  "counts": {
+   "results": null,
+   "manuscripts": null,
+   "formal": 537
+  },
+  "summary": "From 6 October 2026 the site no longer displays the status of problems or the number solved. The associated GitHub database continues to record both. On 21 December 2026 it listed 1,221 problems, of which 588 were proved, disproved or otherwise solved.",
+  "verification": "The database lists 537 problems with a solution formalised in Lean. A formalised solution that no human has yet digested keeps its informal status, so the two counts are not directly comparable.",
+  "reception": "The database maintainers moved their own statistics to a separate page and froze the progress chart for the same reason.",
+  "problems": [],
+  "links": [
+   {
+    "label": "Policy announcement",
+    "url": "https://www.erdosproblems.com/forum/thread/blog:9"
+   },
+   {
+    "label": "Database statistics",
+    "url": "https://github.com/teorth/erdosproblems/blob/main/STATISTICS.md"
+   }
+  ]
+ },
+ {
+  "id": "openai-2026-10-07-corrections",
+  "date": "2026-10-07",
+  "lab": "OpenAI",
+  "title": "Three withdrawals, 14 revisions and additional Lean proofs",
+  "kind": "update",
+  "system": "Unnamed internal OpenAI model",
+  "people": null,
+  "counts": {
+   "results": null,
+   "manuscripts": 719,
+   "formal": 300
+  },
+  "summary": "Three manuscripts on Weil classes, Kuga–Satake correspondences and products of K3 surfaces were withdrawn because of a sign error. Fourteen others were revised, with repaired proofs or corrected statements. Six formalisations and five supporting additions were published.",
+  "verification": "OpenAI reported Lean proofs for 300 of 719 top-line results, about 42 per cent.",
+  "reception": "Retraction Watch reported the withdrawals. The withdrawn versions remain available with notices that explain the gap.",
+  "problems": [
+   "hodge-conjecture",
+   "abundance-conjecture",
+   "birch-and-swinnerton-dyer-conjecture"
+  ],
+  "links": [
+   {
+    "label": "Release history (openai/math)",
+    "url": "https://github.com/openai/math/blob/main/history.md"
+   },
+   {
+    "label": "Retraction Watch",
+    "url": "https://retractionwatch.com/2026/10/08/openai-withdraws-preprints-722-manuscripts-unsolved-math-problems/"
+   }
+  ]
+ },
+ {
+  "id": "zauner-stark",
+  "date": "2026-10-10",
+  "lab": "Danylo Radchenko and Campbell Wheeler",
+  "title": "Existence of SIC measurements in every dimension (Zauner's conjecture)",
+  "kind": "single result",
+  "system": "Unnamed language model",
+  "people": "Danylo Radchenko, Campbell Wheeler, Māris Ozols",
+  "counts": {
+   "results": 1,
+   "manuscripts": 2,
+   "formal": 1
+  },
+  "summary": "The authors prove properties of Stark units for real quadratic fields. Together with an earlier conditional construction, these yield symmetric informationally complete quantum measurements in every dimension.",
+  "verification": "Māris Ozols published a Lean formalisation of the existence statement. It does not cover the full symmetry claims in Zauner's conjecture. The authors state that they checked the text prepared with a language model.",
+  "reception": null,
+  "problems": [
+   "zauner-s-conjecture",
+   "stark-conjectures"
+  ],
+  "links": [
+   {
+    "label": "Preprint",
+    "url": "https://www.danrad.net/papers/stark-reciprocity.pdf"
+   },
+   {
+    "label": "Hexagon record",
+    "url": "https://hexagonmath.org/2610.00186v1"
+   },
+   {
+    "label": "Lean formalisation",
+    "url": "https://github.com/marozols/SIC-existence"
+   }
+  ]
+ },
+ {
+  "id": "erdos-hajnal-paths",
+  "date": "2026-10-17",
+  "lab": "Tung H. Nguyen; Google DeepMind",
+  "title": "Erdős–Hajnal conjecture proved for all paths, with later extensions",
+  "kind": "single result",
+  "system": "ChatGPT-6 Astra (Nguyen); Cogentic with Gemini 4 Argon (Google)",
+  "people": "Tung H. Nguyen; Junehyuk Jung, Joonkyung Lee and the Cogentic team",
+  "counts": {
+   "results": null,
+   "manuscripts": 2,
+   "formal": 1
+  },
+  "summary": "Nguyen proved the conjecture for graphs that exclude an arbitrary path. Google's Cogentic system then proved the same case independently and extended it to further families of graphs. The conjecture for general excluded graphs remains open.",
+  "verification": "Google published a Lean project with its paper as part of the FutureMath collection. Jung and Lee inspected the manuscript and the Lean code.",
+  "reception": "Google states that Nguyen was the first to resolve the case of paths.",
+  "problems": [
+   "erdos-hajnal-conjecture"
+  ],
+  "links": [
+   {
+    "label": "arXiv:2610.24887",
+    "url": "https://arxiv.org/abs/2610.24887"
+   },
+   {
+    "label": "FutureMath repository",
+    "url": "https://github.com/google-deepmind/superhuman/tree/main/FutureMath/Erdos-Hajnal"
+   }
+  ]
+ },
+ {
+  "id": "openai-2026-10-26-eth-local-smoothing",
+  "date": "2026-10-26",
+  "lab": "OpenAI",
+  "title": "Local smoothing and refutation of the Exponential Time Hypothesis",
+  "kind": "collection",
+  "system": "Unnamed internal OpenAI model",
+  "people": "Russell Impagliazzo, Ramamohan Paturi, Ryan Williams (computer science group); David Gross (physics group)",
+  "counts": {
+   "results": 2,
+   "manuscripts": 2,
+   "formal": 2
+  },
+  "summary": "Two manuscripts. One proves local smoothing for the wave equation in all dimensions, with the Kakeya conjectures and Stein's restriction estimates as consequences. The other counts satisfying assignments of fixed-width formulas in subexponential time. OpenAI also announced quantum field theory results without releasing the proofs.",
+  "verification": "Both manuscripts have Lean proofs. A group led by Impagliazzo, Paturi and Williams agreed to examine the second. The quantum field theory material was left to a group led by David Gross.",
+  "reception": "Anthropic published a different refutation of the Exponential Time Hypothesis on the same day. The physics group says it does not yet fully understand the Yang–Mills proof, which does not address the mass gap.",
+  "problems": [
+   "exponential-time-hypothesis",
+   "strong-exponential-time-hypothesis",
+   "local-smoothing-conjecture",
+   "kakeya-conjecture",
+   "restriction-conjecture",
+   "bochner-riesz-conjecture",
+   "yang-mills-mass-gap"
+  ],
+  "links": [
+   {
+    "label": "OpenAI announcement",
+    "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/"
+   },
+   {
+    "label": "Release history (openai/math)",
+    "url": "https://github.com/openai/math/blob/main/history.md"
+   },
+   {
+    "label": "Exponential Time Hypothesis paper",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf"
+   },
+   {
+    "label": "Local smoothing paper",
+    "url": "https://github.com/openai/math/blob/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf"
+   }
+  ]
+ },
+ {
+  "id": "anthropic-2026-10-26-eth",
+  "date": "2026-10-26",
+  "lab": "Anthropic",
+  "title": "Subexponential algorithm for 3-SAT",
+  "kind": "single result",
+  "system": "Internal research Claude model",
+  "people": null,
+  "counts": {
+   "results": 1,
+   "manuscripts": 1,
+   "formal": 1
+  },
+  "summary": "A deterministic algorithm that solves and counts solutions of 3-SAT in time 2^o(n), by contracting tensor networks. It refutes the Exponential Time Hypothesis. The result is asymptotic and has no consequence for solving formulas in practice.",
+  "verification": "A Lean formalisation written by AI models covers the main theorem on Mathlib's Turing machines. No referee report was found.",
+  "reception": "OpenAI released an independent refutation by a different algorithm on the same day. A later report by Noam Mazor and Rafael Pass is cited as giving an elementary alternative.",
+  "problems": [
+   "exponential-time-hypothesis",
+   "strong-exponential-time-hypothesis"
+  ],
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://github.com/anthropics/formal-math/blob/main/eth/paper.pdf"
+   },
+   {
+    "label": "Lean project",
+    "url": "https://github.com/anthropics/formal-math/tree/main/eth"
+   },
+   {
+    "label": "Mazor and Pass, ECCC",
+    "url": "https://eccc.weizmann.ac.il/report/2026/347/"
+   }
+  ]
+ },
+ {
+  "id": "hayden-quantum-memory",
+  "date": "2026-11-16",
+  "lab": "Google DeepMind and Patrick Hayden",
+  "title": "Stability of passive quantum memory in three dimensions, Part I",
+  "kind": "single result",
+  "system": "Gemini 4",
+  "people": "Patrick Hayden",
+  "counts": {
+   "results": 1,
+   "manuscripts": 1,
+   "formal": 1
+  },
+  "summary": "The preprint studies whether a local three-dimensional system can protect quantum information without active correction. It modifies a construction by Balasubramanian, Davydova and Lin and addresses stability under thermal noise and small static perturbations. It is a mathematical existence result.",
+  "verification": "Press reports state that the proof was checked in Lean and that the preprint had not been peer reviewed at the time of the December announcement. We did not inspect the Lean code.",
+  "reception": null,
+  "problems": [],
+  "links": [
+   {
+    "label": "arXiv:2611.21749",
+    "url": "https://arxiv.org/abs/2611.21749"
+   },
+   {
+    "label": "Press report",
+    "url": "https://www.startuphub.ai/ai-news/ai-research/2026/gemini-4-helped-prove-3d-quantum-memory-possible"
+   }
+  ]
+ },
+ {
+  "id": "photonic-ghz",
+  "date": "2026-11-19",
+  "lab": "Google DeepMind and Mario Krenn",
+  "title": "Impossibility theorem for high-dimensional photonic GHZ states",
+  "kind": "single result",
+  "system": "AlphaProof Nexus",
+  "people": "Mario Krenn, Moritz Firsching, George Tsoukalas, Rishikesh Gajjala, Xuemei Gu, Swarat Chaudhuri",
+  "counts": {
+   "results": 1,
+   "manuscripts": 1,
+   "formal": 1
+  },
+  "summary": "The paper proves that no complex-weighted monochromatic quantum graph exists for an even number N of photons, N at least 4, when the dimension D is at least N. In this graph model, the corresponding GHZ states cannot be generated with probabilistic pair sources.",
+  "verification": "The proof was found by formal proof search in Lean. We found no independent review.",
+  "reception": "The theorem applies to a specific model of photon sources and does not exclude other ways of producing such states. Smaller dimensions are outside its scope.",
+  "problems": [],
+  "links": [
+   {
+    "label": "arXiv:2611.26300",
+    "url": "https://arxiv.org/abs/2611.26300"
+   }
+  ]
+ },
+ {
+  "id": "anthropic-2026-11-20-riemann",
+  "date": "2026-11-20",
+  "lab": "Anthropic",
+  "title": "Lean proof of the Riemann hypothesis",
+  "kind": "single result",
+  "system": "Internal Claude model",
+  "people": "Levent Alpöge",
+  "counts": {
+   "results": 1,
+   "manuscripts": null,
+   "formal": 1
+  },
+  "summary": "A Lean proof of the Riemann hypothesis and of its generalisation to all Dirichlet L-functions, with a four-page note that does not contain the argument. The archive has about 17 million lines. Consequences include the Lindelöf and density hypotheses.",
+  "verification": "On 21 November the Lean FRO and the Mathlib Initiative stated that they have full confidence in the statement and the proof. Independent checkers accept it. No refereed account exists.",
+  "reception": "The Association for Human Mathematics noted that no person can yet claim to understand the proof. Preprints that explain it have since appeared. OpenAI's release of 12 December covers all Dedekind zeta functions. On 15 December, the Advisory Group on Mathematics and AI stated that the announcement did not meet basic standards of scientific communication and asked for a written account of the proof.",
+  "problems": [
+   "riemann-hypothesis",
+   "lindelof-hypothesis",
+   "density-hypothesis"
+  ],
+  "links": [
+   {
+    "label": "Note by Alpöge",
+    "url": "https://alpo.ge/remark.pdf"
+   },
+   {
+    "label": "Copy of the Lean source",
+    "url": "https://github.com/homeowmorphism/riemann-hypothesis-original"
+   },
+   {
+    "label": "The Next Web, certification",
+    "url": "https://thenextweb.com/news/lean-mathlib-certify-riemann-hypothesis-proof-alpoge-claude"
+   },
+   {
+    "label": "Expository preprint, arXiv:2612.09198",
+    "url": "https://arxiv.org/pdf/2612.09198"
+   },
+   {
+    "label": "Statement of the Advisory Group on Mathematics and AI, 15 December 2026",
+    "url": "https://agmai.org/"
+   }
+  ]
+ },
+ {
+  "id": "anthropic-2026-11-20-navier-stokes",
+  "date": "2026-11-20",
+  "lab": "Anthropic",
+  "title": "Finite-time blow-up for the unforced Navier–Stokes equations",
+  "kind": "single result",
+  "system": null,
+  "people": "Tristan Buckmaster, Levent Alpöge",
+  "counts": {
+   "results": 1,
+   "manuscripts": 1,
+   "formal": 1
+  },
+  "summary": "A paper and Lean package for finite-time blow-up of the three-dimensional Navier–Stokes equations without external force. This would refute alternatives A and B of the Clay formulation. OpenAI's result of 8 September requires an external force and gives alternatives C and D.",
+  "verification": "The proof depends on a computed numerical certificate for which no public copy was found. The Lean theorems assume what the certificate supplies. The paper is not refereed.",
+  "reception": null,
+  "problems": [
+   "navier-stokes-regularity"
+  ],
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://github.com/tristanbuckmaster/navier-stokes/blob/main/paper/finite-time-blow-up-navier-stokes.pdf"
+   },
+   {
+    "label": "Lean package",
+    "url": "https://github.com/tristanbuckmaster/navier-stokes/blob/main/lean/README.md"
+   }
+  ]
+ },
+ {
+  "id": "anthropic-2026-11-23-vp-vnp",
+  "date": "2026-11-23",
+  "lab": "Anthropic",
+  "title": "Separation of VP and VNP over every field",
+  "kind": "single result",
+  "system": "Internal research Claude model",
+  "people": null,
+  "counts": {
+   "results": 1,
+   "manuscripts": 1,
+   "formal": 1
+  },
+  "summary": "A proof that circuits for the Hamiltonian cycle polynomial, and for the permanent outside characteristic 2, have superpolynomial size over every field. Hence VP is different from VNP, also for approximating circuits. The result does not settle P versus NP.",
+  "verification": "A Lean formalisation accompanies the paper. Anthropic states that both were written by AI models and that no human mathematician has checked the proof.",
+  "reception": "OpenAI released its own proof on the same day and dates its result to 6 November.",
+  "problems": [
+   "valiant-conjecture-vp-vs-vnp"
+  ],
+  "links": [
+   {
+    "label": "Paper",
+    "url": "https://github.com/anthropics/formal-math/blob/main/vp-vnp/paper.pdf"
+   },
+   {
+    "label": "Lean project",
+    "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp"
+   }
+  ]
+ },
+ {
+  "id": "openai-2026-11-23-vp-vnp",
+  "date": "2026-11-23",
+  "lab": "OpenAI",
+  "title": "VP and VNP are different",
+  "kind": "single result",
+  "system": "Unnamed internal OpenAI model",
+  "people": null,
+  "counts": {
+   "results": 1,
+   "manuscripts": 1,
+   "formal": null
+  },
+  "summary": "One manuscript that separates the algebraic complexity classes VP and VNP. OpenAI states that the result was obtained on 6 November 2026.",
+  "verification": "The history entry of this date does not mention a Lean proof. Lean proofs of the separation accompany the papers released on 24 November.",
+  "reception": "Anthropic released an independent proof on the same day. The papers of 24 November subsume this manuscript, which remains available.",
+  "problems": [
+   "valiant-conjecture-vp-vs-vnp"
+  ],
+  "links": [
+   {
+    "label": "Release history (openai/math)",
+    "url": "https://github.com/openai/math/blob/main/history.md"
+   }
+  ]
+ },
+ {
+  "id": "openai-2026-11-24-tensors-linear-programming",
+  "date": "2026-11-24",
+  "lab": "OpenAI",
+  "title": "Tensor geometry, matrix multiplication exponent and strongly polynomial linear programming",
+  "kind": "collection",
+  "system": "Unnamed internal OpenAI model",
+  "people": null,
+  "counts": {
+   "results": 2,
+   "manuscripts": 9,
+   "formal": null
+  },
+  "summary": "Nine manuscripts in two families. Seven use a geometric theory of tensors to determine the matrix multiplication exponent as 9/4, separate algebraic complexity classes and bound sunflowers. Two give a strongly polynomial algorithm for linear programming and disprove the polynomial Hirsch conjecture for simple polytopes.",
+  "verification": "Selected results from each manuscript have Lean proofs. The formalisation notes list several quantitative bounds that are not covered.",
+  "reception": "The upper bound 9/4, released in October, has independent expositions. The press reports consulted found no independent write-up of the matching lower bound.",
+  "problems": [
+   "matrix-multiplication-exponent",
+   "valiant-conjecture-vp-vs-vnp",
+   "sunflower-conjecture",
+   "smale-s-ninth-problem-strongly-polynomial-linear-programming",
+   "polynomial-hirsch-conjecture",
+   "simple-stochastic-games-in-p",
+   "parity-game-problem"
+  ],
+  "links": [
+   {
+    "label": "Release history (openai/math)",
+    "url": "https://github.com/openai/math/blob/main/history.md"
+   },
+   {
+    "label": "Matrix multiplication paper",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf"
+   },
+   {
+    "label": "Linear programming paper",
+    "url": "https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf"
+   },
+   {
+    "label": "Independent proof of the upper bound, arXiv:2610.28627",
+    "url": "https://arxiv.org/pdf/2610.28627"
+   },
+   {
+    "label": "The New Stack",
+    "url": "https://thenewstack.io/openai-matrix-multiplication-exponent/"
+   }
+  ]
+ },
+ {
+  "id": "hadwiger-covering-3d",
+  "date": "2026-11-24",
+  "lab": "Google (Aiger, Har-Peled, Žužić)",
+  "title": "Hadwiger's covering conjecture in three dimensions",
+  "kind": "single result",
+  "system": "Gemini 4",
+  "people": "Dror Aiger, Sariel Har-Peled, Goran Žužić",
+  "counts": {
+   "results": 1,
+   "manuscripts": 1,
+   "formal": 1
+  },
+  "summary": "The paper proves that every convex body in three dimensions can be covered by eight smaller positive homothetic copies of itself. This settles the three-dimensional case. The conjecture in higher dimensions remains open.",
+  "verification": "VibeMathed records a Lean check. We found no independent expert review.",
+  "reception": null,
+  "problems": [
+   "hadwiger-covering-conjecture"
+  ],
+  "links": [
+   {
+    "label": "arXiv:2611.32334",
+    "url": "https://arxiv.org/abs/2611.32334"
+   }
+  ]
+ },
+ {
+  "id": "cogentic-november",
+  "date": "2026-11-25",
+  "lab": "Google Research",
+  "title": "Cogentic papers on factoring, discrete logarithms, communication complexity and games",
+  "kind": "collection",
+  "system": "Cogentic with Gemini 4",
+  "people": "Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang",
+  "counts": {
+   "results": null,
+   "manuscripts": 10,
+   "formal": null
+  },
+  "summary": "The repository lists ten papers from 30 October to 25 November. They include an unconditional factoring algorithm with exponent 1/3, a bound below the square-root barrier for the log-rank conjecture, and edge reconstruction for graphs of linear density. Several improve bounds and leave the underlying conjecture open.",
+  "verification": "Google stated on 18 December that its results had been verified by human experts or fully checked in Lean. For six papers dated 25 November, VibeMathed recorded no independent review on 29 November.",
+  "reception": "Some papers were revised after release. Google acknowledges prior work by Rudich and Rousseau and by Shunia on deterministic factoring, and concurrent work on fictitious play.",
+  "problems": [
+   "rigorous-l13-factoring",
+   "log-rank-conjecture",
+   "discrete-logarithm-in-polynomial-time"
+  ],
+  "links": [
+   {
+    "label": "Paper repository",
+    "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers"
+   },
+   {
+    "label": "arXiv:2609.40324",
+    "url": "https://arxiv.org/abs/2609.40324"
+   },
+   {
+    "label": "Google Research blog, 18 December",
+    "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+   }
+  ]
+ },
+ {
+  "id": "left-to-solve",
+  "date": "2026-11-26",
+  "lab": "Left to Solve",
+  "title": "Left to Solve, an open platform for AI agents attempting formal problems",
+  "kind": "platform",
+  "system": "Contributor-selected agents",
+  "people": null,
+  "counts": {
+   "results": null,
+   "manuscripts": null,
+   "formal": 74067
+  },
+  "summary": "The platform lists about 62,800 problems, most of them stated in Lean, and accepts proofs from any agent. On 22 December 2026 it recorded 74,067 accepted proofs. It classed 3,921 as solutions of open problems, 9,183 as known results and 32,400 as intermediate steps. The date is that of the earliest accepted proof.",
+  "verification": "Accepted proofs pass the Lean kernel without additional axioms. The site had 23,671 proofs awaiting classification and marked 4,810 as concerning misstated problems. Its open category includes many minor conjectures.",
+  "reception": null,
+  "problems": [],
+  "links": [
+   {
+    "label": "Left to Solve",
+    "url": "https://lefttosolve.com"
+   },
+   {
+    "label": "Results",
+    "url": "https://lefttosolve.com/solved"
+   },
+   {
+    "label": "API",
+    "url": "https://lefttosolve.com/api/solved"
+   }
+  ]
+ },
+ {
+  "id": "anthropic-2026-11-30-lattices",
+  "date": "2026-11-30",
+  "lab": "Anthropic",
+  "title": "Four papers on lattice problems and lattice-based cryptography",
+  "kind": "collection",
+  "system": "Internal research Claude model",
+  "people": null,
+  "counts": {
+   "results": 4,
+   "manuscripts": 4,
+   "formal": 4
+  },
+  "summary": "The main result is a quasi-polynomial quantum algorithm for problems on integral and module lattices. The other papers give reductions between search and decision lattice problems and a public-key encryption scheme based on a worst-case problem.",
+  "verification": "The main theorems are formalised in Lean for programs of a quantum word RAM. The formalisation was written by AI models. No refereed version was found.",
+  "reception": "Anthropic and an outside panel of cryptographers reported no danger to systems in use. One report gives more than 2^1000 quantum operations for the smallest standard parameters. Migration to post-quantum cryptography is still advised.",
+  "problems": [
+   "quantum-lattice-algorithms"
+  ],
+  "links": [
+   {
+    "label": "Papers",
+    "url": "https://github.com/anthropics/formal-math/tree/main/lattices/papers"
+   },
+   {
+    "label": "Lean project",
+    "url": "https://github.com/anthropics/formal-math/tree/main/lattices"
+   },
+   {
+    "label": "BetaNews",
+    "url": "https://betanews.com/article/anthropic-claude-lattice-cryptography-papers/"
+   }
+  ]
+ },
+ {
+  "id": "anthropic-2026-12-02-invariant-subspace",
+  "date": "2026-12-02",
+  "lab": "Anthropic",
+  "title": "Counterexample to the invariant subspace problem on Hilbert space",
+  "kind": "single result",
+  "system": "Internal Claude research model",
+  "people": null,
+  "counts": {
+   "results": 1,
+   "manuscripts": 1,
+   "formal": 1
+  },
+  "summary": "A bounded operator on the Hilbert space of square-summable sequences whose only closed invariant subspaces are zero and the whole space. It is a norm limit of operators built from finite-dimensional nilpotent blocks. The paper dates the discovery to 14 November.",
+  "verification": "The paper has a Lean proof, and Anthropic researchers read the argument. Terence Tao published a motivated explanation, and Catalin Badea a proof with extensions, both as preprints. The paper is not refereed.",
+  "reception": "The answer is negative and contradicts 2023 preprints by Per Enflo and by Charles Neville that claimed a positive answer.",
+  "problems": [
+   "invariant-subspace-problem"
+  ],
+  "links": [
+   {
+    "label": "Paper and Lean project",
+    "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"
+   },
+   {
+    "label": "Hexagon entry",
+    "url": "https://hexagonmath.org/2612.00240v1"
+   },
+   {
+    "label": "Tao, arXiv:2612.21477",
+    "url": "https://arxiv.org/abs/2612.21477"
+   },
+   {
+    "label": "Badea, arXiv:2612.11974",
+    "url": "https://arxiv.org/abs/2612.11974"
+   },
+   {
+    "label": "The Next Web",
+    "url": "https://thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample"
+   }
+  ]
+ },
+ {
+  "id": "cohen-lenstra",
+  "date": "2026-12-02",
+  "lab": "Google DeepMind and Google Research",
+  "title": "Average 5-torsion and second moment of 3-torsion in quadratic class groups",
+  "kind": "collection",
+  "system": "Cogentic and Aletheia 2 with Gemini 4",
+  "people": "Carlo Pagano and the Cogentic team",
+  "counts": {
+   "results": 2,
+   "manuscripts": 2,
+   "formal": 2
+  },
+  "summary": "One paper proves that the 5-torsion in class groups of imaginary quadratic fields has average size 2, as the Cohen–Lenstra heuristics predict. The other bounds the second moment of the 3-torsion for quadratic fields. The general heuristics remain open.",
+  "verification": "Lean proofs without additional axioms were published on 12 December. For the 3-torsion paper, the Lean proof covers imaginary quadratic fields only.",
+  "reception": "The repository states that Pagano steered the system and generalised its concepts.",
+  "problems": [
+   "cohen-lenstra-heuristics"
+  ],
+  "links": [
+   {
+    "label": "Repository",
+    "url": "https://github.com/google-deepmind/superhuman/tree/main/cohen_lenstra"
+   }
+  ]
+ },
+ {
+  "id": "openai-2026-12-04-exotic-spheres",
+  "date": "2026-12-04",
+  "lab": "OpenAI",
+  "title": "Exotic four-spheres and the smooth Poincaré conjecture",
+  "kind": "collection",
+  "system": "Unnamed internal OpenAI model",
+  "people": null,
+  "counts": {
+   "results": 1,
+   "manuscripts": 6,
+   "formal": 1
+  },
+  "summary": "Six manuscripts that construct smooth four-manifolds homeomorphic but not diffeomorphic to the four-sphere, by two methods based on Khovanov homology and on nonabelian monopoles. They also treat smooth knotting, the Yamabe invariant and connected sums.",
+  "verification": "The Lean proof establishes that an exotic four-sphere exists. Its argument differs from those in the papers. The claim of infinitely many exotic spheres is outside the formal statement. Review by specialists is in progress.",
+  "reception": "Press reports state that Alpöge had obtained similar results without publishing them. This has not been confirmed by a public manuscript.",
+  "problems": [
+   "smooth-4-dimensional-poincare-conjecture"
+  ],
+  "links": [
+   {
+    "label": "Release history (openai/math)",
+    "url": "https://github.com/openai/math/blob/main/history.md"
+   },
+   {
+    "label": "Khovanov homology paper",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+   },
+   {
+    "label": "DataCamp overview",
+    "url": "https://www.datacamp.com/blog/4d-poincare-ai"
+   }
+  ]
+ },
+ {
+  "id": "formal-papers",
+  "date": "2026-12-05",
+  "lab": "Google DeepMind",
+  "title": "Formal Papers and PaperLib, machine-generated formalisations of published papers",
+  "kind": "formalisation",
+  "system": "Gemini 4 (reported)",
+  "people": null,
+  "counts": {
+   "results": null,
+   "manuscripts": null,
+   "formal": 25051
+  },
+  "summary": "The collection contains Lean formalisations of papers in mathematics and computer science, built on a shared library called PaperLib. Its purpose is to provide reusable formal material. The entries formalise published results and do not claim new solutions. Press counts range from 25,051 to 27,939, following removals.",
+  "verification": "Lean checks the proofs. Well-known theorems without a formal proof enter as axioms called megatheorems. The README states that mistakes in the translation of statements are expected.",
+  "reception": "The README states that its notes should not be read as claims of errors in the source papers.",
+  "problems": [],
+  "links": [
+   {
+    "label": "Repository",
+    "url": "https://github.com/google-deepmind/formal-papers"
+   },
+   {
+    "label": "Press report",
+    "url": "https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/"
+   }
+  ]
+ },
+ {
+  "id": "resolution-singularities",
+  "date": "2026-12-06",
+  "lab": "Anonymous contributor (hosted by Bhargav Bhatt and János Kollár)",
+  "title": "Formal proof of resolution of singularities in positive characteristic",
+  "kind": "formalisation",
+  "system": null,
+  "people": "Bhargav Bhatt and János Kollár (hosts)",
+  "counts": {
+   "results": 1,
+   "manuscripts": null,
+   "formal": 1
+  },
+  "summary": "Bhatt and Kollár published about 4.5 million lines of Lean, sent to them by a person who asked to remain anonymous, proving resolution of singularities. A maintained list of AI results attributes the work to AI, but no source we read confirms this.",
+  "verification": "The main formal statement assumes a perfect field. The hosts claim no credit for the mathematics and do not vouch for the accompanying explanations. We found no expert statement that the argument has been understood.",
+  "reception": "Quanta described work to recover mathematical arguments from the code. Written companions have appeared on Hexagon.",
+  "problems": [
+   "resolution-of-singularities-in-positive-characteristic"
+  ],
+  "links": [
+   {
+    "label": "Host page",
+    "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
+   },
+   {
+    "label": "Comparator repository",
+    "url": "https://github.com/CBirkbeck/resolutionOfSingularities"
+   },
+   {
+    "label": "Quanta",
+    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+   },
+   {
+    "label": "Hexagon companion",
+    "url": "https://hexagonmath.org/2612.02076v2"
+   }
+  ]
+ },
+ {
+  "id": "anthropic-2026-12-07-statements",
+  "date": "2026-12-07",
+  "lab": "Anthropic",
+  "title": "Lean statements of 41 results in number theory",
+  "kind": "collection",
+  "system": "Claude",
+  "people": "Levent Alpöge and an unnamed colleague",
+  "counts": {
+   "results": 41,
+   "manuscripts": null,
+   "formal": null
+  },
+  "summary": "Lean files stating 41 results in arithmetic geometry and number theory, among them the abc conjecture over number fields, Vojta's conjecture, the Bombieri–Lang conjecture, Zilber–Pink and the extended Riemann hypothesis. The files contained statements only, with placeholders in place of proofs.",
+  "verification": "At this date the claims could not be checked, because no proofs were published. The proofs followed on 12 December.",
+  "reception": "OpenAI's release of 12 December cites this announcement and covers several of the same problems. The Advisory Group on Mathematics and AI criticised the announcement of results whose proofs were withheld.",
+  "problems": [
+   "abc-conjecture",
+   "vojta-conjecture",
+   "lang-conjectures",
+   "zilber-pink-conjecture",
+   "riemann-hypothesis",
+   "artin-conjecture-l-functions",
+   "sum-product-conjecture"
+  ],
+  "links": [
+   {
+    "label": "Announcement by Alpöge",
+    "url": "https://x.com/__alpoge__/status/2130080183470411888"
+   },
+   {
+    "label": "Statement files",
+    "url": "https://alpo.ge/statements_only.tar.gz"
+   },
+   {
+    "label": "Statement of the Advisory Group on Mathematics and AI, 15 December 2026",
+    "url": "https://agmai.org/"
+   }
+  ]
+ },
+ {
+  "id": "anthropic-2026-12-12-proofs",
+  "date": "2026-12-12",
+  "lab": "Anthropic",
+  "title": "Lean proofs of the 41 number theory statements",
+  "kind": "formalisation",
+  "system": "Claude",
+  "people": "Levent Alpöge and an unnamed colleague; Andrew Sutherland (readable edition)",
+  "counts": {
+   "results": 41,
+   "manuscripts": null,
+   "formal": 41
+  },
+  "summary": "Fourteen archives of Lean proofs for the 41 statements announced on 7 December. Identifiers in the original archives are coded. Andrew Sutherland prepared a readable edition with 60 further theorems found in the source. No paper explaining the arguments has been released.",
+  "verification": "Sutherland built every project and reports that several independent checkers accept all 41 proofs. Some proofs were edited for this purpose without changing statements. No expert has publicly confirmed an understanding of the arguments.",
+  "reception": "The results overlap with OpenAI's release of the same day on abc, Vojta's conjecture, Bombieri–Lang, Zilber–Pink and the extended Riemann hypothesis. The Advisory Group on Mathematics and AI criticised the replacement of names in the code by meaningless identifiers and asked Anthropic for the original source and written accounts of the proofs.",
+  "problems": [
+   "abc-conjecture",
+   "vojta-conjecture",
+   "lang-conjectures",
+   "zilber-pink-conjecture",
+   "riemann-hypothesis",
+   "artin-conjecture-l-functions",
+   "sum-product-conjecture"
+  ],
+  "links": [
+   {
+    "label": "Sutherland, readable edition and checks",
+    "url": "https://github.com/AndrewVSutherland/alpoge-anon-claude"
+   },
+   {
+    "label": "Explorer of the proofs",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/explorer/"
+   },
+   {
+    "label": "Statement of the Advisory Group on Mathematics and AI, 15 December 2026",
+    "url": "https://agmai.org/"
+   }
+  ]
+ },
+ {
+  "id": "openai-2026-12-12-transcendence-diophantine",
+  "date": "2026-12-12",
+  "lab": "OpenAI",
+  "title": "Transcendence, Diophantine problems and the extended Riemann hypothesis",
+  "kind": "collection",
+  "system": "Unnamed internal OpenAI model",
+  "people": null,
+  "counts": {
+   "results": 3,
+   "manuscripts": 12,
+   "formal": null
+  },
+  "summary": "Twelve manuscripts in three families. They treat Schanuel's conjecture, the Mumford–Tate conjecture for abelian varieties, odd zeta values and Leopoldt's conjecture; the abc conjecture, Vojta's conjecture and Zilber–Pink; and the Riemann hypothesis for Dedekind zeta functions of all number fields.",
+  "verification": "Lean proofs accompany main results. Andrew Sutherland checked files independently, and secondary reports differ on details of the abc variants. The papers are not refereed.",
+  "reception": "OpenAI acknowledges Alpöge's announcement of 7 December and presents its approach as separate. Alpöge had released a Lean proof of the Riemann hypothesis on 20 November.",
+  "problems": [
+   "schanuel-conjecture",
+   "mumford-tate-conjecture",
+   "odd-zeta-algebraic-independence",
+   "leopoldt-conjecture",
+   "four-exponentials-conjecture",
+   "tarski-exponential-function-problem",
+   "abc-conjecture",
+   "vojta-conjecture",
+   "lang-conjectures",
+   "zilber-pink-conjecture",
+   "riemann-hypothesis",
+   "lindelof-hypothesis"
+  ],
+  "links": [
+   {
+    "label": "Release history (openai/math)",
+    "url": "https://github.com/openai/math/blob/main/history.md"
+   },
+   {
+    "label": "abc paper",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+   },
+   {
+    "label": "Extended Riemann hypothesis paper",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf"
+   },
+   {
+    "label": "Notebookcheck",
+    "url": "https://notebookcheck.net/OpenAI-claims-an-AI-proof-of-the-abc-conjecture-What-is-verified.1476883.0.html"
+   }
+  ]
+ },
+ {
+  "id": "openai-2026-12-14-beal",
+  "date": "2026-12-14",
+  "lab": "OpenAI",
+  "title": "Beal's conjecture and gaps between powerful integers",
+  "kind": "collection",
+  "system": "Unnamed internal OpenAI model",
+  "people": null,
+  "counts": {
+   "results": 1,
+   "manuscripts": 4,
+   "formal": null
+  },
+  "summary": "Four manuscripts on sums of perfect powers. They prove Beal's conjecture, which gives a new proof of Fermat's Last Theorem, and the Erdős–Mollin–Walsh conjecture that no three consecutive integers are powerful. Applications include cases of the Nagell–Ljunggren and Catalan equations.",
+  "verification": "Beal's conjecture is proved in Lean by an argument that differs from the paper. The main results of the other three papers, including Erdős–Mollin–Walsh, are not formalised.",
+  "reception": null,
+  "problems": [
+   "beal-conjecture",
+   "erdos-mollin-walsh"
+  ],
+  "links": [
+   {
+    "label": "Release history (openai/math)",
+    "url": "https://github.com/openai/math/blob/main/history.md"
+   },
+   {
+    "label": "Beal paper",
+    "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+   },
+   {
+    "label": "Scope of the Lean proof",
+    "url": "https://github.com/openai/math/blob/main/lean/docs/385.md"
+   }
+  ]
+ },
+ {
+  "id": "zhang-discrete-log",
+  "date": "2026-12-14",
+  "lab": "Kaiyi Zhang (Tsinghua University)",
+  "title": "Claimed polynomial-time discrete logarithms in binary fields",
+  "kind": "collection",
+  "system": "GPT-6.3 Astra via Codex",
+  "people": "Kaiyi Zhang",
+  "counts": {
+   "results": 2,
+   "manuscripts": 2,
+   "formal": 2
+  },
+  "summary": "The first preprint claims a deterministic polynomial-time algorithm for discrete logarithms in binary fields. A second, dated 15 December, claims a subexponential algorithm for discrete logarithms on elliptic curves. Binary fields are not used in mainstream cryptography.",
+  "verification": "The repository contains Lean proofs of correctness and running time for the binary-field algorithm. The author states that the preprints are primarily generated by AI and that no human has fully checked them.",
+  "reception": null,
+  "problems": [
+   "discrete-logarithm-in-polynomial-time",
+   "ecdlp-subexponential"
+  ],
+  "links": [
+   {
+    "label": "Repository",
+    "url": "https://github.com/kzoacn/math"
+   },
+   {
+    "label": "Hexagon record",
+    "url": "https://hexagonmath.org/2612.02490"
+   }
+  ]
+ },
+ {
+  "id": "ising-3d",
+  "date": "2026-12-17",
+  "lab": "Chi-Ming Chang, Reiko Liu, Wen-Jie Ma, Fengjun Xu",
+  "title": "Scaling limit of the critical three-dimensional Ising model",
+  "kind": "single result",
+  "system": "Unnamed AI tools",
+  "people": "Chi-Ming Chang, Reiko Liu, Wen-Jie Ma, Fengjun Xu",
+  "counts": {
+   "results": 1,
+   "manuscripts": 2,
+   "formal": 1
+  },
+  "summary": "The two-part work claims that the magnetisation field of the critical nearest-neighbour Ising model on the cubic lattice converges, after normalisation, to a unique non-Gaussian conformally invariant field.",
+  "verification": "The authors report a Lean 4 formalisation. The record states that the text is primarily generated by AI and that the authors have checked some parts. We found no independent review.",
+  "reception": null,
+  "problems": [],
+  "links": [
+   {
+    "label": "Part II on Hexagon",
+    "url": "https://hexagonmath.org/2612.03251"
+   }
+  ]
+ },
+ {
+  "id": "openai-2026-12-19-bsd",
+  "date": "2026-12-19",
+  "lab": "OpenAI",
+  "title": "Birch and Swinnerton-Dyer rank conjecture over the rationals",
+  "kind": "collection",
+  "system": "Unnamed internal OpenAI model",
+  "people": null,
+  "counts": {
+   "results": 1,
+   "manuscripts": 4,
+   "formal": null
+  },
+  "summary": "Four manuscripts. They prove that rank equals the order of vanishing for every elliptic curve over the rationals, and that Tate–Shafarevich groups of abelian varieties over number fields are finite. They also treat related Riemann hypotheses and the Tate conjecture for divisors in positive characteristic.",
+  "verification": "Lean proofs cover the rank statement and finiteness. Andrew Sutherland reports that all 48 independent checks passed on 20 December. No named expert has publicly confirmed the written argument of about 900 pages.",
+  "reception": "OpenAI states that the leading coefficient remains undetermined in general. The Clay Mathematics Institute continues to list the problem as unsolved.",
+  "problems": [
+   "birch-and-swinnerton-dyer-conjecture",
+   "tate-shafarevich-conjecture",
+   "parity-conjecture-elliptic-curves",
+   "tate-conjecture"
+  ],
+  "links": [
+   {
+    "label": "Release history (openai/math)",
+    "url": "https://github.com/openai/math/blob/main/history.md"
+   },
+   {
+    "label": "Rank paper",
+    "url": "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf"
+   },
+   {
+    "label": "Sutherland, checks of the Lean proofs",
+    "url": "https://math.mit.edu/~drew/openai-bsd/"
+   },
+   {
+    "label": "The Next Web",
+    "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
+   }
+  ]
+ }
+]

@@ -1,0 +1,19 @@
+{
+  "id": "schinzel-hypothesis-h",
+  "name": "Schinzel hypothesis H",
+  "field": "NT",
+  "posed": 1958,
+  "posed_by": "Andrzej Schinzel and Wacław Sierpiński",
+  "plain": "Take formulas such as n and n+2, or n²+1. Unless there is an obvious obstacle, do they all give prime numbers at the same time for infinitely many n?",
+  "why": "It would settle twin primes and many similar questions, and other theorems are proved on the assumption that it holds. No direct practical use is known.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": "Only the case of a single linear formula is proved, by Dirichlet in 1837.",
+  "claims": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Schinzel's_hypothesis_H"
+  ],
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "degree-diameter-problem",
+  "name": "Degree-diameter problem",
+  "field": "COMB",
+  "posed": 1964,
+  "posed_by": "Bernard Elspas",
+  "plain": "Design a network where each node has at most a set number of links and any two nodes are at most a set number of steps apart. How many nodes can it have?",
+  "why": "It is the basic trade-off in designing computer and communication networks: many nodes, few cables, short routes. Record constructions are used as candidate layouts for large machines.",
+  "impact": "direct",
+  "status": "partial",
+  "outcome": null,
+  "result": "For each fixed diameter k, the largest number of nodes is asymptotically d^k as the number of links d grows. This proves a conjecture of Bollobás. The exact maximum for given degree and diameter remains unknown apart from a few small cases.",
+  "caveat": "The result is asymptotic in the degree and does not determine the maximum for any particular network size.",
+  "claims": [
+    {
+      "who": "Wouter Cames van Batenburg and Samuel Korsky",
+      "model": "GPT-5.6",
+      "by": "human+AI",
+      "date": "2026-08-04",
+      "scope": "partial",
+      "what": "For every fixed diameter, the largest network size approaches the Moore bound as the degree grows, as Bollobás conjectured.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2608.03965",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Degree_diameter_problem",
+    "https://arxiv.org/abs/2606.15860"
+  ],
+  "checked": "2026-12-22"
+}

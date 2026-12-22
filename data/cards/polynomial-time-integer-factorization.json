@@ -1,0 +1,19 @@
+{
+  "id": "polynomial-time-integer-factorization",
+  "name": "Polynomial-time integer factorization",
+  "field": "CS",
+  "posed": 1977,
+  "posed_by": null,
+  "plain": "Multiplying two large primes is easy. Is there a method for ordinary computers that recovers them from the product, with running time growing only modestly as the number gets longer?",
+  "why": "The RSA encryption system, still widely used online, relies on factoring being hard. A fast method for ordinary computers would break it. Large quantum computers could already do it in theory, using Shor's algorithm.",
+  "impact": "direct",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": null,
+  "claims": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Integer_factorization#Time_complexity"
+  ],
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "artin-primitive-root-conjecture",
+  "name": "Artin primitive root conjecture",
+  "field": "NT",
+  "posed": 1927,
+  "posed_by": "Emil Artin",
+  "plain": "Write 1/7 as a decimal and the digits repeat with the longest possible cycle, six. Does this happen for infinitely many primes, in base 10 and in every other sensible base, and how often?",
+  "why": "Numbers with this maximal-cycle property are used in cryptography and digital signal design, but those uses never depended on the conjecture. Its interest is mainly theoretical.",
+  "impact": "theory",
+  "status": "lean",
+  "outcome": "proved",
+  "result": "OpenAI’s October paper proves infinitely many such primes for every allowed base, but not their frequency. In December, Prizmic combined Hooley’s 1967 conditional theorem with OpenAI’s Lean proof of the extended Riemann hypothesis, giving positive frequency for every allowed base and explicit formulas in several cases.",
+  "caveat": "The frequency result depends on a very new AI proof of the extended Riemann hypothesis, which machines have checked but mathematicians have not yet digested.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "partial",
+      "what": "Proves infinitely many primes for every integer other than −1 and squares, with a lower bound weaker than the predicted frequency.",
+      "links": {
+        "announcement": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+        "paper": "https://github.com/openai/math/blob/main/preprints/Primitive-roots-for-every-admissible-integer-base-October-4-2026/primitive-roots-all-integer-bases.pdf",
+        "code": null,
+        "lean": null
+      }
+    },
+    {
+      "who": "Yao Xu",
+      "model": null,
+      "by": "human+AI",
+      "date": "2026-10-09",
+      "scope": "partial",
+      "what": "Formalised OpenAI’s infinitude theorem in Lean.",
+      "links": {
+        "announcement": null,
+        "paper": null,
+        "code": "https://github.com/cadamcat/artin-primitive-roots-lean4",
+        "lean": "https://github.com/cadamcat/artin-primitive-roots-lean4/blob/main/Challenge.lean"
+      }
+    },
+    {
+      "who": "Vlado Vojdanovski",
+      "model": null,
+      "by": "human+AI",
+      "date": "2026-11-12",
+      "scope": "partial",
+      "what": "Shows that primes with given bases as simultaneous primitive roots have positive lower density, apart from two explicit obstructions.",
+      "links": {
+        "announcement": null,
+        "paper": "https://hexagonmath.org/2611.00341v1",
+        "code": null,
+        "lean": null
+      }
+    },
+    {
+      "who": "Mark Vladimir Prizmic, building on Skyler Niedzielski and OpenAI",
+      "model": null,
+      "by": "human+AI",
+      "date": "2026-12-15",
+      "scope": "full",
+      "what": "Lean proof, with no unproved hypotheses, of positive density and explicit density formulas.",
+      "links": {
+        "announcement": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-15-000073-v1.json",
+        "paper": null,
+        "code": "https://github.com/markprizmic1-source/artin-lean",
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://mathworld.wolfram.com/ArtinsSecondConjecture.html",
+    "https://data.palomar-registry.org/entries/PALOMAR-2026-12-09-000042-v1.json",
+    "https://math.mit.edu/~drew/",
+    "https://en.wikipedia.org/wiki/Artin%27s_conjecture_on_primitive_roots"
+  ],
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "manin-conjecture-rational-points",
+  "name": "Manin conjecture (rational points)",
+  "field": "NT",
+  "posed": 1989,
+  "posed_by": "Yuri Manin and collaborators",
+  "plain": "Some equations have infinitely many fraction solutions. If you list them by size, how fast does the list grow? Manin predicted a precise growth formula read off from the geometry of the equation.",
+  "why": "It would say not only whether equations have solutions but how many to expect. It is proved for many special families. No known practical use.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": null,
+  "claims": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Manin_conjecture"
+  ],
+  "checked": "2026-12-22"
+}

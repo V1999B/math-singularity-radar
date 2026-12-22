@@ -1,0 +1,67 @@
+{
+  "id": "baum-connes-conjecture",
+  "name": "Baum-Connes conjecture",
+  "field": "AN",
+  "posed": 1982,
+  "posed_by": "Paul Baum and Alain Connes",
+  "plain": "Every infinite system of symmetries has an algebra of wave-like operators attached to it. The conjecture says the main invariant of that hard analytic object can always be computed from the geometry of the symmetries.",
+  "why": "It links geometry and analysis, and where it holds it settles other questions about shapes and groups. It has no known practical use.",
+  "impact": "theory",
+  "status": "expert",
+  "outcome": "disproved",
+  "result": "Two separate counterexamples refute the reduced version without coefficients. For one torsion-free group the comparison map is not injective; for another group it is not surjective. Guoliang Yu published an extended construction of the second kind. The conjecture remains proved for many families of groups, and the Novikov conjecture is not refuted.",
+  "caveat": "There is no Lean proof and nothing is refereed. Yu's paper develops OpenAI's argument and concerns surjectivity only. Lück and Schick use the injectivity example in a survey without publishing a separate proof of it.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "full",
+      "what": "Constructs a finitely generated torsion-free group where the comparison map is not injective, even rationally.",
+      "links": {
+        "announcement": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+        "paper": "https://github.com/openai/math/blob/main/preprints/A-Torsion-Free-Counterexample-to-Reduced-Baum-Connes-Injectivity-September-23-2026/paper.pdf",
+        "code": null,
+        "lean": null
+      }
+    },
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "full",
+      "what": "Constructs a finitely generated group whose operator algebra has a projection of irrational trace, so the map is not surjective.",
+      "links": {
+        "announcement": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+        "paper": "https://github.com/openai/math/blob/main/preprints/An-Irrational-Trace-Counterexample-to-Reduced-Baum-Connes-September-23-2026/paper.pdf",
+        "code": null,
+        "lean": null
+      }
+    },
+    {
+      "who": "Guoliang Yu",
+      "model": "ChatGPT, Claude",
+      "by": "human+AI",
+      "date": "2026-10-26",
+      "scope": "full",
+      "what": "For every real number between 0 and 1, constructs a finitely generated group with a projection of that trace; irrational values contradict surjectivity.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2610.35674",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://github.com/openai/math/blob/main/CONTENTS.md",
+    "https://arxiv.org/abs/2611.36244",
+    "https://arxiv.org/abs/2612.16846",
+    "https://arxiv.org/abs/2610.17090",
+    "https://en.wikipedia.org/wiki/Baum%E2%80%93Connes_conjecture",
+    "https://arxiv.org/abs/2612.09636"
+  ],
+  "checked": "2026-12-22"
+}

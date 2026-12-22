@@ -1,0 +1,52 @@
+{
+  "id": "parity-game-problem",
+  "name": "Parity game problem",
+  "field": "CS",
+  "posed": 1991,
+  "posed_by": "E. Allen Emerson and Charanjit Jutla; Andrzej Mostowski",
+  "plain": "Two players move a token around a graph whose nodes carry numbers. The winner of an infinite play depends on whether the smallest number seen infinitely often is even. Can a computer always decide who wins in time polynomial in the graph's size?",
+  "why": "Solving parity games is equivalent to checking whether software or hardware meets specifications written in the modal mu-calculus, so faster algorithms would help automated verification tools.",
+  "impact": "direct",
+  "status": "expert",
+  "outcome": "proved",
+  "result": "Parity games can be solved deterministically in polynomial time. OpenAI obtained this from its strongly polynomial linear programming paper, which also covers games with random moves. Carlo Comin published self-contained proofs with explicit bounds, about n^163 steps in the worst case, or n^41 using a later search method. The Lean proof covers rational linear programming only.",
+  "caveat": "Neither independent account is refereed, both used AI assistance and both use OpenAI's search method. The games theorem has no formal proof. The proved bounds are far too large for practical use.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-11-24",
+      "scope": "full",
+      "what": "Deterministic polynomial-time algorithm for priority mean-payoff games, hence parity games, as a section of the strongly polynomial linear programming paper.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/history.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf",
+        "code": "https://github.com/openai/math/tree/main/preprints/Strongly-polynomial-linear-programming-November-24-2026",
+        "lean": null
+      }
+    },
+    {
+      "who": "Carlo Comin",
+      "model": "GPT-6.2 models",
+      "by": "human+AI",
+      "date": "2026-12-06",
+      "scope": "full",
+      "what": "Self-contained proofs of explicit strongly polynomial bounds for deterministic mean-payoff games and polynomial bounds for parity games.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2612.09645",
+        "code": "https://github.com/carlocomin/explicit-mpg-parity-bounds",
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://github.com/openai/math/blob/main/lean/docs/380.md",
+    "https://arxiv.org/abs/2612.15390",
+    "https://aiweekly.co/alerts/openai-preprint-claims-to-answer-smales-ninth-problem",
+    "https://en.wikipedia.org/wiki/Parity_game",
+    "https://arxiv.org/abs/2612.02217"
+  ],
+  "checked": "2026-12-22"
+}

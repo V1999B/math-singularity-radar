@@ -1,0 +1,21 @@
+{
+  "id": "syz-conjecture",
+  "name": "SYZ conjecture",
+  "field": "AG",
+  "posed": 1996,
+  "posed_by": "Andrew Strominger, Shing-Tung Yau and Eric Zaslow",
+  "plain": "String theory pairs up very different-looking six-dimensional spaces that give the same physics. The conjecture says each is built from doughnut-shaped layers, and swapping each layer for its “dual” produces the partner.",
+  "why": "It would give a geometric reason for mirror symmetry, which has let mathematicians count curves that were out of reach. No practical use is known.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": "A 2026 preprint by Yang Li proves a metric version under an extra assumption. The “hyperkähler SYZ conjecture”, which OpenAI claims to have proved, is a different statement.",
+  "claims": [],
+  "sources": [
+    "https://arxiv.org/abs/2605.00516",
+    "https://github.com/openai/math/blob/main/CONTENTS.md",
+    "https://en.wikipedia.org/wiki/SYZ_conjecture"
+  ],
+  "checked": "2026-12-22"
+}

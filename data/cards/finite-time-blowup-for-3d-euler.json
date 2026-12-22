@@ -1,0 +1,79 @@
+{
+  "id": "finite-time-blowup-for-3d-euler",
+  "name": "Finite-time blowup for 3D Euler",
+  "field": "PDE",
+  "posed": 1925,
+  "posed_by": "No single proposer; open since Lichtenstein's local existence theory (1925)",
+  "plain": "The Euler equations describe an ideal fluid with no friction. Starting from a perfectly smooth, finite swirl of fluid in ordinary 3D space with nothing stirring it, can the flow tear itself apart, with speeds changing infinitely sharply, in finite time?",
+  "why": "It is the frictionless cousin of the Navier–Stokes Millennium problem and tests whether the basic equations of fluid motion can break down. It does not change engineering flow simulations.",
+  "impact": "theory",
+  "status": "expert",
+  "outcome": "proved",
+  "result": "Yes: smooth, compactly supported, divergence-free initial data exist whose unforced solution blows up in finite time; OpenAI's statement has a Lean proof. Feng Shao, Dongyi Wei and Zhifei Zhang proved unforced blow-up for axisymmetric flows, and Fan Zheng wrote a full exposition of OpenAI's proof. Buckmaster and Alpöge had proved a version with an external force.",
+  "caveat": "These are unrefereed preprints. The axisymmetric proof builds on ideas from OpenAI's paper and used AI assistance. The first release was subject to a priority dispute with Buckmaster and Alpöge.",
+  "claims": [
+    {
+      "who": "OpenAI (about 100 agents)",
+      "model": "unnamed internal model; GPT-6 Astra for Lean",
+      "by": "AI",
+      "date": "2026-09-08",
+      "scope": "full",
+      "what": "Finite-time singularity for unforced 3D incompressible Euler from smooth compactly supported data, with a Lean formalization.",
+      "links": {
+        "announcement": "https://openai.com/index/navier-stokes-solution/",
+        "paper": "https://cdn.openai.com/pdf/315b36cd-ec98-4023-8342-93345194ece1/euler.pdf",
+        "code": "https://github.com/openai/NavierStokesAndEuler",
+        "lean": "https://github.com/openai/NavierStokesAndEuler/blob/main/ComparatorChallenges/Euler.lean"
+      }
+    },
+    {
+      "who": "Tristan Buckmaster and Levent Alpöge",
+      "model": "Claude, GPT-5.6 Sol, Codex",
+      "by": "human+AI",
+      "date": "2026-09-08",
+      "scope": "variant",
+      "what": "Finite-time blowup for 3D Euler with a smooth external force, Lean-verified on 22 August.",
+      "links": {
+        "announcement": "https://cims.nyu.edu/~tristanb/statement.pdf",
+        "paper": null,
+        "code": null,
+        "lean": null
+      }
+    },
+    {
+      "who": "Feng Shao, Dongyi Wei and Zhifei Zhang",
+      "model": "ChatGPT, Claude",
+      "by": "human+AI",
+      "date": "2026-12-07",
+      "scope": "full",
+      "what": "Any smooth axisymmetric flow without swirl can be given an arbitrarily small smooth swirl so that the unforced Euler solution blows up in finite time.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2612.10322",
+        "code": null,
+        "lean": null
+      }
+    },
+    {
+      "who": "Levent Alpöge, Tristan Buckmaster and Matei Coiculescu",
+      "model": null,
+      "by": "human+AI",
+      "date": "2026-11-19",
+      "scope": "variant",
+      "what": "Unforced finite-time blow-up on the periodic torus from smooth initial data, reported as formalised in Lean.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2611.26772",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://vibemathed.com/problem/finite-time-blowup-for-the-3d-incompressible-euler-equations-unforced",
+    "https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/",
+    "https://arxiv.org/abs/2603.26715",
+    "https://arxiv.org/abs/2610.02509"
+  ],
+  "checked": "2026-12-22"
+}

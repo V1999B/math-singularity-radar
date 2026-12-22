@@ -1,0 +1,41 @@
+{
+  "id": "landau-siegel-zero-problem",
+  "name": "Landau-Siegel zero problem",
+  "field": "NT",
+  "posed": 1935,
+  "posed_by": "Edmund Landau and Carl Ludwig Siegel",
+  "plain": "Certain functions encode how prime numbers spread among remainders, such as primes ending in 1, 3, 7 or 9. Could one of these functions vanish extremely close to a critical point, badly skewing the primes? The problem was to rule that out.",
+  "why": "For about ninety years this hypothetical exception weakened many theorems about primes, leaving constants nobody could compute. Removing it makes those results explicit, for instance complete lists of number systems with a given class number. No direct practical use known.",
+  "impact": "theory",
+  "status": "accepted",
+  "outcome": "proved",
+  "result": "There is an absolute constant keeping every such zero a definite distance away, exactly the standard statement. The direct proof is nine pages, and the standard statement is checked in Lean. Banks, Kerr, Green, Tao and Granville have all published their own accounts or simplifications. It does not prove the Riemann hypothesis.",
+  "caveat": "The original manuscript is AI-written and we found no journal publication yet. Acceptance rests on several experts re-deriving the short argument, plus the Lean proof.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "full",
+      "what": "Direct proof excluding Landau-Siegel zeros; a separate paper reaches the same conclusion through a wider zero-free region.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/README.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/Uniform-exclusion-of-Landau-Siegel-zeros-October-1-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/003.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/SiegelZeros.lean"
+      }
+    }
+  ],
+  "sources": [
+    "https://terrytao.wordpress.com/2026/10/19/a-sketch-of-the-proof-of-non-existence-of-siegel-zeroes/",
+    "https://hexagonmath.org/2610.00311v2",
+    "https://arxiv.org/abs/2610.15483",
+    "https://arxiv.org/abs/2610.21099",
+    "https://arxiv.org/abs/2611.40179",
+    "https://arxiv.org/abs/2610.21511",
+    "https://github.com/carlostoledo1891/cert-machine/blob/9814e4c06281e34a113ce853d7d99ccce160b750/certs/openai-math-kernel.json",
+    "https://en.wikipedia.org/wiki/Siegel_zero"
+  ],
+  "checked": "2026-12-22"
+}

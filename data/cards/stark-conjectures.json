@@ -1,0 +1,37 @@
+{
+  "id": "stark-conjectures",
+  "name": "Stark conjectures",
+  "field": "NT",
+  "posed": 1971,
+  "posed_by": "Harold Stark",
+  "plain": "Certain functions built from prime numbers (L-functions) behave in a specific way at one point. Stark predicted that this behaviour is governed by special numbers (units) in related number fields, giving explicit formulas for them.",
+  "why": "They would let one write down generators of field extensions explicitly, extending Kronecker's results (Hilbert's twelfth problem). Special cases feed into the 2026 construction of SIC quantum measurements.",
+  "impact": "theory",
+  "status": "partial",
+  "outcome": null,
+  "result": "Radchenko and Wheeler claim the rank-one abelian case over real quadratic fields: the conjectured Stark units are algebraic units in the predicted ray class fields with the predicted Galois action. The general conjectures stay open; the p-adic Brumer–Stark case was proved earlier by Dasgupta and Kakde.",
+  "caveat": "Recent preprints, the second written with heavy LLM help (the authors say they checked all arguments). A Lean formalization by Māris Ozols covers the resulting SIC existence, not the Stark statement itself.",
+  "claims": [
+    {
+      "who": "Danylo Radchenko and Campbell Wheeler",
+      "model": "an LLM (unnamed)",
+      "by": "human+AI",
+      "date": "2026-10-10",
+      "scope": "partial",
+      "what": "Stark units for real quadratic fields are algebraic units in the predicted ray class fields with predicted Galois action.",
+      "links": {
+        "announcement": null,
+        "paper": "https://hexagonmath.org/2610.00186v1",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://arxiv.org/abs/2609.21892",
+    "https://www.danrad.net/papers/stark-reciprocity.pdf",
+    "https://github.com/marozols/SIC-existence",
+    "https://en.wikipedia.org/wiki/Stark_conjectures"
+  ],
+  "checked": "2026-12-22"
+}

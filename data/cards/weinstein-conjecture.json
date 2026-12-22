@@ -1,0 +1,19 @@
+{
+  "id": "weinstein-conjecture",
+  "name": "Weinstein conjecture",
+  "field": "GEO",
+  "posed": 1978,
+  "posed_by": "Alan Weinstein",
+  "plain": "On certain odd-dimensional closed spaces with a 'contact' structure, there is a natural flow (the Reeb flow). The conjecture says this flow always has at least one closed orbit, a path that returns exactly to its start.",
+  "why": "It generalizes the search for periodic orbits on energy surfaces in classical mechanics. Proved in dimension three by Taubes (2007); open in higher dimensions. No known practical use.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": null,
+  "claims": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Weinstein_conjecture"
+  ],
+  "checked": "2026-12-22"
+}

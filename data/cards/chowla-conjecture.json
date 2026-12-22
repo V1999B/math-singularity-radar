@@ -1,0 +1,49 @@
+{
+  "id": "chowla-conjecture",
+  "name": "Chowla conjecture",
+  "field": "NT",
+  "posed": 1965,
+  "posed_by": "Sarvadaman Chowla",
+  "plain": "Give each whole number +1 or −1 according to whether it has an even or odd number of prime factors. The conjecture says these signs behave like coin flips, with no lasting link between neighbouring numbers.",
+  "why": "It expresses the idea that the primes hide no simple pattern, and is a simpler relative of the twin prime problem. It is also connected to the study of chaotic systems. No known practical use.",
+  "impact": "theory",
+  "status": "claimed",
+  "outcome": "proved",
+  "result": "Every finite set of distinct fixed shifts is covered: a December Lean proof directed by Vlado Vojdanovski derives the conjecture from the Generalised Riemann Hypothesis for Dirichlet L-functions, which has its own accepted Lean proofs. OpenAI had earlier proved the case of two shifts unconditionally, with a rate. Chowla's version for higher-degree polynomials is not covered.",
+  "caveat": "We found no single Lean file joining the two steps and no expert check; the repository says independent human review has not been established. No rate of decay is given for three or more shifts.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "partial",
+      "what": "Two-point Chowla conjecture with a logarithmic saving, plus a two-function generalisation (the corrected Elliott conjecture).",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/README.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/007.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/OrdinaryTwoPointCorrelations.lean"
+      }
+    },
+    {
+      "who": "Vlado Vojdanovski, directing OpenAI Codex agents",
+      "model": "OpenAI Codex",
+      "by": "human+AI",
+      "date": "2026-12-14",
+      "scope": "full",
+      "what": "Lean proof, assuming the Generalised Riemann Hypothesis for Dirichlet L-functions, that the averages tend to zero for every finite set of fixed shifts.",
+      "links": {
+        "announcement": null,
+        "paper": "https://github.com/Vlado-V/ordinary-chowla/blob/main/paper/chowla.pdf",
+        "code": "https://github.com/Vlado-V/ordinary-chowla",
+        "lean": "https://github.com/Vlado-V/ordinary-chowla/blob/main/Challenge.lean"
+      }
+    }
+  ],
+  "sources": [
+    "https://arxiv.org/abs/2611.28392",
+    "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/ExtendedRiemannHypothesis.lean"
+  ],
+  "checked": "2026-12-22"
+}

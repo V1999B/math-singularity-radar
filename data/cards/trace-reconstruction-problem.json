@@ -1,0 +1,48 @@
+{
+  "id": "trace-reconstruction-problem",
+  "name": "Trace reconstruction problem",
+  "field": "CS",
+  "posed": 2004,
+  "posed_by": "Tuğkan Batu, Sampath Kannan, Sanjeev Khanna and Andrew McGregor",
+  "plain": "A hidden string of zeros and ones is copied many times, and each copy randomly loses some symbols. How many damaged copies do you need to recover the original, even in the worst case?",
+  "why": "It is a clean model of reading back data from faulty copies, and is studied in connection with storing information in DNA, where reads lose letters. The worst-case answer shows the limits.",
+  "impact": "indirect",
+  "status": "lean",
+  "outcome": "resolved",
+  "result": "With any fixed deletion rate, the worst case needs more copies than any fixed power of the length: at least n^(c log log n). So polynomially many never suffice. Quasipolynomial upper bounds are also claimed, by OpenAI and earlier by Burudgunte, Valiant and Wang.",
+  "caveat": "The exact growth rate is still open: a gap remains between the lower and upper bounds. We found no independent rerun of the Lean proof or specialist comment. Typical random strings are far easier.",
+  "claims": [
+    {
+      "who": "Arnav Burudgunte, Paul Valiant and Hongao Wang",
+      "model": null,
+      "by": "human",
+      "date": "2026-07-05",
+      "scope": "partial",
+      "what": "Upper bound: a quasipolynomial number of traces is enough.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2607.04073",
+        "code": null,
+        "lean": null
+      }
+    },
+    {
+      "who": "OpenAI",
+      "model": "unreleased internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "full",
+      "what": "Superpolynomial lower bound for worst-case reconstruction at every fixed deletion rate, answering the polynomial question negatively.",
+      "links": {
+        "announcement": null,
+        "paper": "https://github.com/openai/math/blob/main/preprints/quantitative-lower-bounds-for-trace-reconstruction-September-24-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/122.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/TraceReconstruction.lean#L79"
+      }
+    }
+  ],
+  "sources": [
+    "https://github.com/openai/math/blob/main/CONTENTS.md"
+  ],
+  "checked": "2026-12-22"
+}

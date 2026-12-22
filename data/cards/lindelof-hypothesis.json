@@ -1,0 +1,53 @@
+{
+  "id": "lindelof-hypothesis",
+  "name": "Lindelöf hypothesis",
+  "field": "NT",
+  "posed": 1908,
+  "posed_by": "Ernst Lindelöf",
+  "plain": "The Riemann zeta function encodes how prime numbers are spread out. Along one special line, does it grow more slowly than any fixed power of the height, however small that power is?",
+  "why": "It controls gaps between primes and many counting estimates, often as well as the Riemann hypothesis does. It matters inside number theory; no direct practical use is known.",
+  "impact": "theory",
+  "status": "lean",
+  "outcome": "proved",
+  "result": "Nobody published a separate proof. It follows by a classical argument from the Riemann hypothesis, for which two different Lean proofs exist, from Alpöge with Claude and from OpenAI. The step from Riemann to Lindelöf was not itself formalised, as far as we found.",
+  "caveat": "Rests entirely on the new Riemann hypothesis proofs. Their Lean files passed independent checks, but Baiying Liu's 698-page written account has no published independent check, and mathematicians are still working to understand the argument.",
+  "claims": [
+    {
+      "who": "Levent Alpöge (Anthropic)",
+      "model": "Claude",
+      "by": "human+AI",
+      "date": "2026-11-20",
+      "scope": "full",
+      "what": "Lean proof of the Riemann hypothesis, which implies Lindelöf.",
+      "links": {
+        "announcement": "https://alpo.ge/remark.pdf",
+        "paper": null,
+        "code": "https://github.com/homeowmorphism/riemann-hypothesis-original",
+        "lean": "https://github.com/homeowmorphism/riemann-hypothesis-original/blob/main/src/Main.lean"
+      }
+    },
+    {
+      "who": "OpenAI",
+      "model": "unreleased internal model",
+      "by": "AI",
+      "date": "2026-12-12",
+      "scope": "full",
+      "what": "Paper and Lean proof of the extended Riemann hypothesis for all number fields, which implies Lindelöf.",
+      "links": {
+        "announcement": null,
+        "paper": "https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/384.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/ExtendedRiemannHypothesis.lean#L58"
+      }
+    }
+  ],
+  "sources": [
+    "https://math.mit.edu/~drew/grh/",
+    "https://math.mit.edu/~drew/erh/",
+    "https://en.wikipedia.org/wiki/Riemann_hypothesis",
+    "https://en.wikipedia.org/wiki/Lindel%C3%B6f_hypothesis",
+    "https://arxiv.org/abs/2612.09198",
+    "https://arxiv.org/abs/2611.38136"
+  ],
+  "checked": "2026-12-22"
+}

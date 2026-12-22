@@ -1,0 +1,19 @@
+{
+  "id": "littlewood-conjecture-diophantine-approximation",
+  "name": "Littlewood conjecture (Diophantine approximation)",
+  "field": "NT",
+  "posed": 1930,
+  "posed_by": "John Edensor Littlewood",
+  "plain": "Fractions can approximate any number. For any two numbers, can you always find one denominator that approximates both so well that the product of the errors, times the denominator, gets as close to zero as you like?",
+  "why": "It tests how well two numbers can be approximated at the same time, and has driven links between number theory and the study of motion on curved spaces. No known practical use.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": "Einsiedler, Katok and Lindenstrauss showed that the possible exceptions form an extremely thin set, but not that there are none.",
+  "claims": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Littlewood_conjecture"
+  ],
+  "checked": "2026-12-22"
+}

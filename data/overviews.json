@@ -1,0 +1,79 @@
+[
+ {
+  "title": "Mathematicians in the age of AI",
+  "author": "Jeremy Avigad",
+  "date": "2026-03-04",
+  "url": "https://arxiv.org/abs/2603.03684",
+  "says": "The essay accepts that AI can prove research-level theorems, formally and informally. It advises mathematicians to follow the technology, consider its effect on their practice and respond to both the opportunities and the difficulties."
+ },
+ {
+  "title": "What happens when AI starts checking mathematicians' work",
+  "author": "Manon Bischoff, Scientific American",
+  "date": "2026-03-26",
+  "url": "https://www.scientificamerican.com/article/what-happens-when-ai-starts-checking-mathematicians-work",
+  "says": "The article describes the AI-assisted formalisation of the sphere packing theorems and explains why some participants in the original project had reservations about how it was completed."
+ },
+ {
+  "title": "The AI Revolution in Math Has Arrived",
+  "author": "Konstantin Kakaes, Quanta Magazine",
+  "date": "2026-04-13",
+  "url": "https://www.quantamagazine.org/the-ai-revolution-in-math-has-arrived-20260413/",
+  "says": "The article surveys new results obtained with AI up to April 2026. Mathematicians including Terence Tao and Daniel Litt expect AI to change how research is carried out."
+ },
+ {
+  "title": "Leiden Declaration on Artificial Intelligence and Mathematics (report)",
+  "author": "The Next Web",
+  "date": "2026-06-02",
+  "url": "https://thenextweb.com/news/leiden-declaration-ai-mathematics-proof-attribution",
+  "says": "The declaration, endorsed by the International Mathematical Union, warns of plausible but incorrect proofs, inadequate attribution and premature announcements. It calls for responsible use of AI in mathematics."
+ },
+ {
+  "title": "How AI Tore Through a Mathematical Community",
+  "author": "Konstantin Kakaes, Quanta Magazine",
+  "date": "2026-08-03",
+  "url": "https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/",
+  "says": "The article examines why the Erdős problems have been well suited to AI systems and how AI might change the rest of mathematics."
+ },
+ {
+  "title": "AI solved one of math's hardest problems. Humanity learned nothing (so far)",
+  "author": "Geoff Brumfiel, NPR",
+  "date": "2026-09-22",
+  "url": "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little",
+  "says": "The report covers OpenAI's Navier–Stokes result. Mathematicians interviewed say that the solution has so far contributed little to their understanding of the problem."
+ },
+ {
+  "title": "General Guidelines",
+  "author": "Advisory Group on Mathematics and AI",
+  "date": "2026-09-29",
+  "url": "https://agmai.org/",
+  "says": "The guidelines for the release of AI-generated mathematics by AI laboratories draw on more than six hundred survey responses. They state that human understanding should develop openly and be led by the community."
+ },
+ {
+  "title": "On OpenAI's Release of Mathematical Results",
+  "author": "Advisory Group on Mathematics and AI",
+  "date": "2026-10-06",
+  "url": "https://agmai.org/",
+  "says": "The statement calls the release an important event for mathematics. It adds that the group's advisory role is not an endorsement, and that only the mathematical community can carry out the assessment needed."
+ },
+ {
+  "title": "Bring on the mathpocalypse",
+  "author": "Ananyo Bhattacharya, UnHerd",
+  "date": "2026-12-05",
+  "url": "https://unherd.com/2026/12/bring-on-the-mathpocalypse/",
+  "says": "The essay criticises large releases that lack expert vetting and readable explanations, and notes retractions and revisions. It argues that human mathematicians remain necessary for understanding the results."
+ },
+ {
+  "title": "The AI Avalanche Continues to Sweep Over Math",
+  "author": "Konstantin Kakaes, Quanta Magazine",
+  "date": "2026-12-11",
+  "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+  "says": "The article reviews results announced since the start of December in analysis, topology, algebraic geometry and number theory, including the anonymous proof of resolution of singularities."
+ },
+ {
+  "title": "Accountability for Results Obtained with Internal Models",
+  "author": "Advisory Group on Mathematics and AI",
+  "date": "2026-12-15",
+  "url": "https://agmai.org/",
+  "says": "The group states that announcements of results obtained with Anthropic's internal models, including the Riemann hypothesis, did not meet basic standards of scientific communication. Its recommendations apply equally to all companies."
+ }
+]

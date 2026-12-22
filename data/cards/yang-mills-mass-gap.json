@@ -1,0 +1,55 @@
+{
+  "id": "yang-mills-mass-gap",
+  "name": "Yang–Mills existence and mass gap",
+  "field": "MP",
+  "posed": 2000,
+  "posed_by": "Arthur Jaffe and Edward Witten (Clay Mathematics Institute)",
+  "plain": "Physicists describe the force inside atomic nuclei with equations that work superbly but lack a firm mathematical foundation. The problem asks to build the theory rigorously and to prove that its lightest particle has a mass above zero.",
+  "why": "The theory underlies the Standard Model of particle physics. A proof would put it on solid mathematical ground and explain why the nuclear force has such short range. Physicists already use the theory without it.",
+  "impact": "theory",
+  "status": "partial",
+  "outcome": null,
+  "result": "Clay asks for two things: that the quantum theory exists, and that it has a mass gap. OpenAI claims only existence, for every compact simple gauge group. A committee chaired by David Gross judged that the Lean code proves existence. The mass gap is not claimed, so the problem remains open.",
+  "caveat": "The committee says it does not yet fully understand the proof, that OpenAI’s first formal statement was too weak, and that earlier work was not properly credited. Uniqueness of the infinite-volume limit is also unproved.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-26",
+      "scope": "partial",
+      "what": "Lean construction of pure four-dimensional Yang–Mills theory as a limit of lattice theories, for every compact simple gauge group; no mass gap.",
+      "links": {
+        "announcement": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+        "paper": "https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/main/continuum-yang-mills-theory.pdf",
+        "code": "https://github.com/yang-mills-group/YM",
+        "lean": "https://github.com/yang-mills-group/OpenAI-YM-20261028"
+      }
+    },
+    {
+      "who": "Levent Alpöge (Anthropic) and Ethan Sussman (Northwestern)",
+      "model": "Claude",
+      "by": "human+AI",
+      "date": "2026-11-15",
+      "scope": "partial",
+      "what": "Separate existence result, reported as not covering the mass gap; listed by the committee as received on 15 November, with the assessment still in progress.",
+      "links": {
+        "announcement": null,
+        "paper": null,
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf",
+    "https://www.claymath.org/millennium/yang-mills-the-maths-gap/",
+    "https://github.com/yang-mills-group/YM/blob/main/docs/assessment-1.pdf",
+    "https://www.kitp.ucsb.edu/sites/default/files/3rd-Statement-About-Quantum-YangMills-Theory_Nov-9.pdf",
+    "https://www.kitp.ucsb.edu/sites/default/files/4th-Statement-About-Quantum-YangMills-Theory_Nov-25.pdf",
+    "https://github.com/yang-mills-group/submissions/blob/main/docs/assessments/november-4-assessment.pdf",
+    "https://ncatlab.org/nlab/files/YM-Mass-Gap-Status_2026-11-30.pdf",
+    "https://pasqualepillitteri.it/en/news/32547/openai-yang-mills-proof-confirmed-mass-gap-open"
+  ],
+  "checked": "2026-12-22"
+}

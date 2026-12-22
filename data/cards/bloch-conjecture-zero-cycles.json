@@ -1,0 +1,35 @@
+{
+  "id": "bloch-conjecture-zero-cycles",
+  "name": "Bloch conjecture (zero-cycles)",
+  "field": "AG",
+  "posed": 1975,
+  "posed_by": "Spencer Bloch",
+  "plain": "On a surface cut out by polynomial equations, study collections of points, treating two as equal if one can be slid to the other along curves. For surfaces lacking a certain geometric feature, does this bookkeeping become as simple as possible?",
+  "why": "It says that a surface's overall shape controls its finest arithmetic of points, one of the main tests of a grand theory of shapes called motives. It had been proved only for scattered families of surfaces. No known practical use.",
+  "impact": "theory",
+  "status": "claimed",
+  "outcome": "proved",
+  "result": "A written proof for all smooth complex projective surfaces of geometric genus zero. The new paper handles the hard remaining case, where a second invariant also vanishes, and combines it with the classical theorem of Bloch, Kas and Lieberman for the rest.",
+  "caveat": "No Lean proof and no published independent verification. François Charles, who studied the paper, describes it as understandable and outlines its strategy, without stating that every step was checked. OpenAI warns that its unformalised results may contain errors.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "full",
+      "what": "Proof that the degree-zero point classes are captured by the Albanese variety for every complex surface with geometric genus zero.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/README.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/Blochs-Conjecture-for-Surfaces-with-pg-equals-q-equals-0-September-24-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/CONTENTS.md",
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/OpenAI_bulk_release_of_mathematical_papers",
+    "https://serfatysylvia.github.io/AI-proofs-commentary/charles-irrationality-bloch.html"
+  ],
+  "checked": "2026-12-22"
+}

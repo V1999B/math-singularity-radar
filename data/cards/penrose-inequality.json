@@ -1,0 +1,50 @@
+{
+  "id": "penrose-inequality",
+  "name": "Penrose inequality",
+  "field": "GEO",
+  "posed": 1973,
+  "posed_by": "Roger Penrose",
+  "plain": "A black hole's boundary has a certain area. Penrose argued that the total mass of the surrounding space must be at least a fixed amount set by that area. The question is whether Einstein's equations really force this.",
+  "why": "It is a test of whether our picture of black holes is consistent: a violation would suggest singularities that are not hidden behind horizons. It matters to the mathematics of general relativity; there is no known practical use.",
+  "impact": "theory",
+  "status": "claimed",
+  "outcome": "proved",
+  "result": "A written proof of the inequality for general, non-static initial data in three or more space dimensions, under standard energy, decay and trapping assumptions. \"Area\" means the smallest area enclosing the trapped region, now the usual formulation. The version using the apparent horizon's own area has been known to be false since Ben-Dov's 2004 example.",
+  "caveat": "No Lean proof and no published expert check. Bray, Dolmen, Khuri and Schmidt say the paper appears to complete their own programme, that it is poorly explained, and that they cannot know whether their private notes influenced it.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "full",
+      "what": "Proof of the spacetime inequality with minimum enclosing area in every space dimension from three up; companion papers treat equality, charge and rotation.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/README.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/The-spacetime-Penrose-inequality-and-enclosing-area-September-27-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/CONTENTS.md",
+        "lean": null
+      }
+    },
+    {
+      "who": "Hubert Bray, Tuan Dolmen, Marcus Khuri and David Schmidt",
+      "model": "Claude (algebra and checking)",
+      "by": "human+AI",
+      "date": "2026-10-14",
+      "scope": "partial",
+      "what": "Proof for a large class of \"maximally parameterized\" initial data, in all dimensions from three up.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2610.20559",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://hexagonmath.org/2612.05468v1",
+    "https://arxiv.org/html/2610.20559",
+    "https://en.wikipedia.org/wiki/Riemannian_Penrose_inequality#Penrose_conjecture"
+  ],
+  "checked": "2026-12-22"
+}

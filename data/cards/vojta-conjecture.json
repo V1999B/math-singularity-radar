@@ -1,0 +1,53 @@
+{
+  "id": "vojta-conjecture",
+  "name": "Vojta conjecture",
+  "field": "NT",
+  "posed": 1987,
+  "posed_by": "Paul Vojta",
+  "plain": "How complicated can the fraction solutions of an equation be? Vojta proposed one inequality limiting this for equations in any number of variables, apart from solutions on a small exceptional part of the shape.",
+  "why": "One statement that implies many others, including the abc conjecture and the finiteness of solutions on complicated curves. It matters within number theory; there is no known practical use.",
+  "impact": "theory",
+  "status": "lean",
+  "outcome": "proved",
+  "result": "Both releases prove the inequality for smooth shapes over number fields and solutions of bounded degree, in a stronger form that counts each prime of contact only once. OpenAI also shows how to compute the exceptional set and the constant.",
+  "caveat": "Independent machine checks passed, but they do not settle whether the formal statement matches the intended one. Number theorist Minhyong Kim’s public praise is qualified “assuming correctness”.",
+  "claims": [
+    {
+      "who": "Levent Alpöge (Anthropic) and an unnamed colleague",
+      "model": "Claude",
+      "by": "human+AI",
+      "date": "2026-12-07",
+      "scope": "full",
+      "what": "Announced with formal statements on 7 December; Lean proofs followed on 12 December.",
+      "links": {
+        "announcement": "https://x.com/__alpoge__/status/2130080183470411888",
+        "paper": null,
+        "code": "https://github.com/AndrewVSutherland/alpoge-anon-claude",
+        "lean": "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/main/projects/06-vojta/src/Statements/VojtaConjectureProved.lean"
+      }
+    },
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-12-12",
+      "scope": "full",
+      "what": "Proves an effective, truncated form of the inequality for points of bounded degree, with a paper and Lean proof.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/history.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf",
+        "code": null,
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/TruncatedVojta.lean#L282"
+      }
+    }
+  ],
+  "sources": [
+    "https://github.com/openai/math/blob/main/lean/docs/383.md",
+    "https://math.mit.edu/~drew/vojta/",
+    "https://math.mit.edu/~drew/alpoge-anon-claude/",
+    "https://github.com/lsernau/abc-lean",
+    "https://golem.ph/category/2026/12/vojtas_conjecture.html",
+    "https://en.wikipedia.org/wiki/Vojta's_conjecture"
+  ],
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "sarnak-conjecture",
+  "name": "Sarnak conjecture",
+  "field": "DS",
+  "posed": 2010,
+  "posed_by": "Peter Sarnak",
+  "plain": "Mark each number plus, minus or zero according to its prime factors. The conjecture says this sequence looks random to any simple, predictable process: no such process keeps in step with it.",
+  "why": "It gives precise meaning to the idea that prime factors behave like random noise. It is known for many specific processes. No known practical use.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": null,
+  "claims": [],
+  "sources": [],
+  "checked": "2026-12-22"
+}

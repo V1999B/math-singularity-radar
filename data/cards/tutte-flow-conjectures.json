@@ -1,0 +1,19 @@
+{
+  "id": "tutte-flow-conjectures",
+  "name": "Tutte flow conjectures",
+  "field": "COMB",
+  "posed": 1954,
+  "posed_by": "W. T. Tutte",
+  "plain": "Put a direction and a nonzero whole number on each edge of a network so that at every node inflow equals outflow. Tutte conjectured that networks with no single critical edge allow this using numbers up to 4, and special networks need fewer.",
+  "why": "Flows are dual to map colouring, so these conjectures generalize the four-colour theorem to all networks. Seymour's 6-flow theorem (1981) is the best general bound. No known practical use.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": null,
+  "claims": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nowhere-zero_flow"
+  ],
+  "checked": "2026-12-22"
+}

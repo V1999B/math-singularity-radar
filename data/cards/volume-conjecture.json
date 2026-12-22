@@ -1,0 +1,19 @@
+{
+  "id": "volume-conjecture",
+  "name": "Volume conjecture",
+  "field": "TOP",
+  "posed": 1997,
+  "posed_by": "Rinat Kashaev; reformulated by Hitoshi and Jun Murakami (2001)",
+  "plain": "A knot can be described by a sequence of polynomials computed from diagrams (colored Jones polynomials). The conjecture says their growth rate recovers a geometric quantity: the volume of the space around the knot when given its natural curved geometry.",
+  "why": "It would tie quantum invariants from physics-inspired knot theory to classical hyperbolic geometry. Proved only for some knots. No known practical use.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": null,
+  "claims": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Volume_conjecture"
+  ],
+  "checked": "2026-12-22"
+}

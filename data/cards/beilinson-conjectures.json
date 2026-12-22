@@ -1,0 +1,19 @@
+{
+  "id": "beilinson-conjectures",
+  "name": "Beilinson conjectures",
+  "field": "NT",
+  "posed": 1984,
+  "posed_by": "Alexander Beilinson",
+  "plain": "Functions built from counting an equation's solutions take values at whole numbers that are not understood in general. Can those values, up to a fraction, always be computed as volumes coming from the geometry of the equation?",
+  "why": "It explains in one stroke many classical formulas, such as those linking pi to infinite sums, and guides the search for new ones. No known practical use.",
+  "impact": "theory",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": null,
+  "claims": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Special_values_of_L-functions"
+  ],
+  "checked": "2026-12-22"
+}

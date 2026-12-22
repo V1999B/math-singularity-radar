@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math singularity radar</title>
+<meta name="description" content="Long-standing open problems in mathematics for which solutions were announced in 2026, with the verification status of each result.">
+<meta property="og:title" content="Math singularity radar">
+<meta property="og:description" content="Long-standing open problems in mathematics for which solutions were announced in 2026, with the verification status of each result.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital@0;1&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="band hero">
+  <div class="say">
+    <p class="site">Math singularity radar</p>
+    <h1>AI and open problems in mathematics: results and their verification in 2026</h1>
+    <p class="lede" id="lede">Loading the data.</p>
+    <dl class="figures" id="figures"></dl>
+    <p class="small" id="asof"></p>
+  </div>
+  <figure class="radar">
+    <div id="radar"></div>
+    <figcaption>
+      <ul class="key" id="key"></ul>
+      <p class="small">Centre: the seven Millennium Prize Problems. Middle ring: the 100 most-studied problems that were open in January 2026, ordered outwards by rank. Outer ring: other named problems with a full or partial solution announced since October 2025. Select a mark to open its record.</p>
+    </figcaption>
+  </figure>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+  <a href="#pace">Results by year</a><a href="#releases">Releases</a><a href="#millennium">Millennium problems</a><a href="#standing">Open problems</a><a href="#library">Library</a><a href="#context">Method</a>
+</nav>
+
+<main>
+<section class="band" id="pace">
+  <h2>Accepted and announced solutions of named problems per year, 1975–2026</h2>
+  <div class="bars" id="bars" role="img" aria-label="Accepted and announced solutions of named problems per year, 1975 to 2026"></div>
+  <p class="small wide" id="pacenote"></p>
+</section>
+
+<section class="band" id="releases">
+  <h2>Releases by research group</h2>
+  <p class="lede" id="releaselede"></p>
+  <div class="lanes" id="lanes"></div>
+  <p class="small">Each circle is one release. Its area corresponds to the number of results reported by the source. Hollow circles are platforms and evaluations. Updates and formalisations of earlier results are drawn at the smallest size. Select a circle to open its record in the list.</p>
+  <div class="filters two">
+    <label>Research group <select id="rlab"></select></label>
+    <label>Type of release <select id="rkind"></select></label>
+  </div>
+  <p class="small" id="rcount" aria-live="polite"></p>
+  <div class="rows" id="rlist"></div>
+  <button class="more" type="button" id="rmore">Show all releases</button>
+
+  <h3 class="sub" id="openai">The OpenAI collection, result by result</h3>
+  <p class="lede" id="oailede"></p>
+  <div class="mix" id="mix"></div>
+  <div class="filters three">
+    <label class="find">Search <input id="oq" type="search" placeholder="Conjecture, author or subject" autocomplete="off"></label>
+    <label>Type of result <select id="oclass"></select></label>
+    <label>Subject <select id="osubject"></select></label>
+    <label>Formal proof <select id="olean"><option value="">Any</option><option value="1">Available</option><option value="0">Not available</option></select></label>
+  </div>
+  <p class="small" id="ocount" aria-live="polite"></p>
+  <div class="rows" id="olist"></div>
+  <button class="more" type="button" id="omore">Show all results</button>
+
+  <h3 class="sub" id="anthropic">The Anthropic number theory statements, result by result</h3>
+  <p class="lede" id="anlede"></p>
+  <div class="rows" id="anlist"></div>
+  <button class="more" type="button" id="anmore">Show all statements</button>
+</section>
+
+<section class="band" id="millennium">
+  <h2>Millennium Prize Problems: current status</h2>
+  <p class="lede">The Clay Mathematics Institute selected these seven problems in 2000. For each problem, the right-hand column states which part of the official problem has been claimed and which part has not. Clay has recognised one solution, Perelman’s proof of the Poincaré conjecture.</p>
+  <div class="seven" id="seven"></div>
+</section>
+
+<section class="band blue" id="standing">
+  <h2>Most-studied problems without a complete solution</h2>
+  <p class="lede">The 16 highest-ranked problems for which no complete solution has been published. Problems marked “partial result” have been solved in special cases only.</p>
+  <ol id="open"></ol>
+</section>
+
+<section class="band" id="library">
+  <h2>Problem library</h2>
+  <form class="filters" id="filters">
+    <label class="find">Search <input id="q" type="search" placeholder="Riemann, graph colouring, Anthropic" autocomplete="off"></label>
+    <label>Verification <select id="fstatus"></select></label>
+    <label>Field <select id="farea"></select></label>
+    <label>Group <select id="fring"></select></label>
+    <label>Order <select id="fsort">
+      <option value="rank">Most studied</option><option value="new">Most recent result</option><option value="age">Oldest problem</option><option value="name">Name</option></select></label>
+  </form>
+  <p class="small" id="count" aria-live="polite"></p>
+  <div class="rows" id="list"></div>
+</section>
+
+<section class="band" id="context">
+  <h2>Method and sources</h2>
+  <div class="cols" id="contextbody"></div>
+</section>
+</main>
+
+<footer class="band ink">
+  <p>Math singularity radar is an open research project. Corrections can be submitted through the <a href="https://github.com/V1999B/math-singularity-radar">project repository</a>, where each problem has its own file. The complete data set is available as <a href="data.json">data.json</a>.</p>
+</footer>
+
+<div id="tip" role="status" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

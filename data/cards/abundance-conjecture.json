@@ -1,0 +1,52 @@
+{
+  "id": "abundance-conjecture",
+  "name": "Abundance conjecture",
+  "field": "AG",
+  "posed": 1985,
+  "posed_by": "Yujiro Kawamata, Yoichi Miyaoka, Miles Reid and others (minimal model program)",
+  "plain": "Algebraic geometers simplify shapes defined by polynomial equations step by step. Abundance predicts that, once a shape is simplified as far as possible, a natural ingredient called the canonical class has enough polynomial functions to map it onto a simpler shape.",
+  "why": "It is one of the last major pieces of the classification program for algebraic varieties in all dimensions; together with other results it would complete the minimal model program. No known practical use.",
+  "impact": "theory",
+  "status": "expert",
+  "outcome": "proved",
+  "result": "Log abundance for projective log canonical pairs in every dimension, over algebraically closed fields of characteristic zero. Zhengyu Hu, Yunkai Ji and Kefeng Liu published a shorter proof over the complex numbers, combining OpenAI's nonvanishing argument with an extension theorem of Cao and Păun. Positive characteristic and compact Kähler versions are only partial or conditional.",
+  "caveat": "All proofs are unrefereed preprints and none is formalised in Lean. The new proof reuses OpenAI's nonvanishing argument. OpenAI's version also depends on its separate Iitaka subadditivity theorem. Some specialists still cite the result as claimed.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "full",
+      "what": "Every nef log canonical divisor on a projective log canonical pair with effective rational boundary is semiample, in characteristic zero.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/history.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/Log-abundance-in-characteristic-zero-September-24-2026/paper.pdf",
+        "code": "https://github.com/openai/math",
+        "lean": null
+      }
+    },
+    {
+      "who": "Zhengyu Hu, Yunkai Ji and Kefeng Liu",
+      "model": null,
+      "by": "human+AI",
+      "date": "2026-12-15",
+      "scope": "full",
+      "what": "Every pseudo-effective log canonical pair over the complex numbers has a good minimal model, which gives nonvanishing and log abundance.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2612.25116",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://github.com/openai/math/blob/main/CONTENTS.md",
+    "https://en.wikipedia.org/wiki/Abundance_conjecture",
+    "https://arxiv.org/abs/2612.21064",
+    "https://arxiv.org/abs/2611.03225",
+    "https://arxiv.org/abs/2612.28601"
+  ],
+  "checked": "2026-12-22"
+}

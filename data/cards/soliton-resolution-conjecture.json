@@ -1,0 +1,34 @@
+{
+  "id": "soliton-resolution-conjecture",
+  "name": "Soliton resolution conjecture",
+  "field": "PDE",
+  "posed": 1975,
+  "posed_by": null,
+  "plain": "Some waves, such as certain pulses in water or optical fibre, hold their shape as they travel. The conjecture says that any complicated wave in a broad class of equations eventually separates into a few such pulses plus fading ripples.",
+  "why": "It would explain why orderly pulses keep emerging from messy waves, first noticed in computer experiments. The equations describe optics, water and plasma, but the conjecture itself is a theoretical statement.",
+  "impact": "theory",
+  "status": "partial",
+  "outcome": null,
+  "result": "Chen, Holmer and Shen built a solution of one standard wave equation in three dimensions whose central pulse never settles on one fixed shape. This contradicts the usual fixed-shape form of the conjecture for that equation. They propose a looser form, allowing slowly changing shapes, which remains open, as do other equations.",
+  "caveat": "An unrefereed preprint. It refutes one strict formulation for one equation; earlier proofs for highly symmetric waves are unaffected.",
+  "claims": [
+    {
+      "who": "Xuwen Chen, Justin Holmer and Shunlin Shen",
+      "model": "ChatGPT Astra 6.2 (assistance)",
+      "by": "human+AI",
+      "date": "2026-11-12",
+      "scope": "variant",
+      "what": "Counterexample to fixed-profile soliton resolution for the three-dimensional energy-critical wave equation.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2611.17291",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://arxiv.org/html/2611.17291"
+  ],
+  "checked": "2026-12-22"
+}

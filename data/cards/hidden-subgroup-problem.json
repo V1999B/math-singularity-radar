@@ -1,0 +1,19 @@
+{
+  "id": "hidden-subgroup-problem",
+  "name": "Hidden subgroup problem",
+  "field": "CS",
+  "posed": 1995,
+  "posed_by": null,
+  "plain": "A function repeats itself according to a hidden pattern of symmetry. Can a quantum computer find that pattern quickly? It can when the order of combining symmetries does not matter; the question is what happens when it does.",
+  "why": "Shor's code-breaking quantum algorithm is the simple case. Harder cases are tied to comparing networks and to the lattice problems behind new encryption standards, so the answer bears on what quantum computers could break.",
+  "impact": "indirect",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": null,
+  "claims": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hidden_subgroup_problem"
+  ],
+  "checked": "2026-12-22"
+}

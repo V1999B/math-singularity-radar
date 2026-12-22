@@ -1,0 +1,66 @@
+{
+  "id": "kakeya-conjecture",
+  "name": "Kakeya conjecture",
+  "field": "AN",
+  "posed": 1971,
+  "posed_by": "Roy Davies (after Sōichi Kakeya’s 1917 needle problem)",
+  "plain": "A set that contains a unit needle pointing in every direction can have zero volume. The conjecture says it still cannot be truly thin: its fractal dimension must equal that of the whole space.",
+  "why": "It limits how tightly thin beams pointing in different directions can overlap, which underlies questions about waves and about prime numbers. No direct practical use is known.",
+  "impact": "theory",
+  "status": "lean",
+  "outcome": "proved",
+  "result": "Every such set in n-dimensional space has full dimension n, for every n, together with the stronger maximal function estimate, and this has a Lean proof. Xiangyu Wang published an exposition of the local smoothing theorem that implies it. Dimension two was proved in 1971 and dimension three by Hong Wang and Joshua Zahl in 2025.",
+  "caveat": "Wang's write-up of the underlying local smoothing theorem is one unrefereed note, prepared with AI assistance. Larry Guth reports having only begun to understand the paper. We found no independent re-run of the Lean check.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-26",
+      "scope": "full",
+      "what": "Proves the set and maximal conjectures in all dimensions as a consequence of local smoothing.",
+      "links": {
+        "announcement": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+        "paper": "https://github.com/openai/math/blob/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf",
+        "code": null,
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/LocalSmoothing.lean#L129"
+      }
+    },
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "partial",
+      "what": "Earlier paper treating dimension four only.",
+      "links": {
+        "announcement": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+        "paper": "https://github.com/openai/math/blob/main/preprints/Every-four-dimensional-Kakeya-set-has-full-Hausdorff-dimension-September-24-2026/paper.pdf",
+        "code": null,
+        "lean": null
+      }
+    },
+    {
+      "who": "Hong Wang and Joshua Zahl",
+      "model": null,
+      "by": "human",
+      "date": "2025-02-24",
+      "scope": "partial",
+      "what": "Proved the three-dimensional case.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2502.17655",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://github.com/openai/math/blob/main/lean/docs/079.md",
+    "https://arxiv.org/abs/2611.30274",
+    "https://www.quantamagazine.org/updates/transformation/openai-releases-three-landmark-results-in-math-physics-and-computer-science/",
+    "https://en.wikipedia.org/wiki/Kakeya_set",
+    "https://serfatysylvia.github.io/AI-proofs-commentary/guth-kakeya-restriction.html"
+  ],
+  "checked": "2026-12-22"
+}

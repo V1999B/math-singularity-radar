@@ -1,0 +1,37 @@
+{
+  "id": "novikov-conjecture",
+  "name": "Novikov conjecture",
+  "field": "TOP",
+  "posed": 1965,
+  "posed_by": "Sergei Novikov",
+  "plain": "A closed manifold is a shape with no edges, possibly with many dimensions. Certain numbers computed from its shape and its loops, called higher signatures, are conjectured to stay the same under any continuous deformation-like equivalence, including those that are not smooth.",
+  "why": "It is a key test case for how far the loops of a space control its geometry, and links topology, operator algebras and K-theory. No known practical use.",
+  "impact": "theory",
+  "status": "claimed",
+  "outcome": "proved",
+  "result": "A written proof for every discrete group, through the L-theory of the Banach algebra ℓ¹G rather than the usual C*-algebra route. No formal proof. Posted 18 December; its repository record says no part has been checked and understood by a human.",
+  "caveat": "Unchecked by anyone, including its poster. The same weeks saw OpenAI claim counterexamples to the stronger Baum–Connes injectivity and to the coarse Novikov conjecture, so the route used matters and needs expert scrutiny.",
+  "claims": [
+    {
+      "who": "Qiyuan Gu (University of Chicago), directing AI",
+      "model": "GPT-6.3 Astra; Claude Opus 5.5 also listed",
+      "by": "AI",
+      "date": "2026-12-18",
+      "scope": "full",
+      "what": "Claims homotopy invariance of higher signatures for every discrete group; primarily AI-generated text.",
+      "links": {
+        "announcement": null,
+        "paper": "https://hexagonmath.org/2612.04025v2",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://hexagonmath.org/2612.04025v2",
+    "https://github.com/openai/math/blob/main/preprints/A-counterexample-to-the-coarse-Novikov-conjecture-September-23-2026/paper.pdf",
+    "https://github.com/openai/math/blob/main/preprints/A-Torsion-Free-Counterexample-to-Reduced-Baum-Connes-Injectivity-September-23-2026/paper.pdf",
+    "https://en.wikipedia.org/wiki/Novikov_conjecture"
+  ],
+  "checked": "2026-12-22"
+}

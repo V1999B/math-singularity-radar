@@ -1,0 +1,37 @@
+{
+  "id": "schanuel-conjecture",
+  "name": "Schanuel conjecture",
+  "field": "NT",
+  "posed": 1966,
+  "posed_by": "Stephen Schanuel",
+  "plain": "Numbers like e and pi satisfy no polynomial equation with whole-number coefficients. Do numbers and their exponentials ever have further algebraic relations, beyond those the basic rules of exponentials force?",
+  "why": "It would settle most questions about whether numbers built from e, pi and logarithms are related, for example that e + pi is not a fraction. No known practical use.",
+  "impact": "theory",
+  "status": "lean",
+  "outcome": "proved",
+  "result": "The full conjecture over the complex numbers, in the same wording as the public Formal Conjectures library. It gives the algebraic independence of e and pi. A version for p-adic numbers, inside the disc where the exponential converges, is also claimed.",
+  "caveat": "Andrew Sutherland (MIT) reran the Lean proof and every challenge check passed. That tests the formal proof, not the 21-page paper; no specialist has yet said they checked the argument.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unreleased internal model",
+      "by": "AI",
+      "date": "2026-12-12",
+      "scope": "full",
+      "what": "Short paper proving the conjecture from new estimates on periods, with a Lean proof.",
+      "links": {
+        "announcement": null,
+        "paper": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/382.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/Schanuel.lean#L40"
+      }
+    }
+  ],
+  "sources": [
+    "https://math.mit.edu/~drew/schanuel/",
+    "https://en.wikipedia.org/wiki/Schanuel's_conjecture",
+    "https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/",
+    "https://www.neoteo.com/en/what-openais-lean-proof-checks-actually-verified"
+  ],
+  "checked": "2026-12-22"
+}

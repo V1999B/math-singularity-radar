@@ -1,0 +1,20 @@
+{
+  "id": "graph-isomorphism-problem",
+  "name": "Graph isomorphism problem",
+  "field": "CS",
+  "posed": 1970,
+  "posed_by": "Folklore; prominent in complexity theory since Richard Karp’s 1972 paper",
+  "plain": "Given two networks drawn differently, are they secretly the same network with the points relabelled? Is there a method that always decides this in a reasonable (polynomial) amount of time?",
+  "why": "Matching networks appears in chemistry databases and circuit checking, where existing programs usually work well. In theory, it is one of few natural problems not known to be either easy or among the hardest.",
+  "impact": "indirect",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": "Best proved method is László Babai’s, slightly slower than polynomial. A 20 December 2026 preprint claims the related group isomorphism problem is polynomial, removing a known obstacle but not solving this one.",
+  "claims": [],
+  "sources": [
+    "https://arxiv.org/abs/2612.33273",
+    "https://en.wikipedia.org/wiki/Graph_isomorphism_problem"
+  ],
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "exponential-time-hypothesis",
+  "name": "Exponential time hypothesis",
+  "field": "CS",
+  "posed": 1999,
+  "posed_by": "Russell Impagliazzo and Ramamohan Paturi",
+  "plain": "Take a puzzle of yes/no variables with simple three-part rules (3-SAT). Is there a fixed floor on difficulty, so that each extra variable always multiplies the worst-case solving time by at least some constant factor?",
+  "why": "Hundreds of \"no much faster algorithm exists\" results in computer science were built on this assumption. Those results now need other justification; practical solvers are unaffected.",
+  "impact": "indirect",
+  "status": "expert",
+  "outcome": "disproved",
+  "result": "Two labs separately gave deterministic algorithms that count 3-SAT solutions in time 2 to a power slightly smaller than proportional to n, refuting the hypothesis. Lean proofs cover the refutation itself; OpenAI’s formal time bound is slightly weaker than its paper’s. Faster 3-SAT algorithms remain far from polynomial, so the result does not bear on P versus NP.",
+  "caveat": "No referee report yet. Follow-up papers calculate that the proved bounds beat existing methods only at input sizes that could never be written down.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-26",
+      "scope": "full",
+      "what": "Counts satisfying assignments of any fixed-width formula in subexponential time and polynomial space.",
+      "links": {
+        "announcement": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+        "paper": "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf",
+        "code": null,
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/SubexponentialSAT.lean"
+      }
+    },
+    {
+      "who": "Anthropic",
+      "model": "internal research Claude model",
+      "by": "AI",
+      "date": "2026-10-26",
+      "scope": "full",
+      "what": "Gives a different subexponential counting algorithm, by contracting tensor networks, and states in Lean that the hypothesis is false.",
+      "links": {
+        "announcement": "https://github.com/anthropics/formal-math/blob/main/eth/README.md",
+        "paper": "https://github.com/anthropics/formal-math/blob/main/eth/paper.pdf",
+        "code": "https://github.com/anthropics/formal-math/tree/main/eth",
+        "lean": "https://github.com/anthropics/formal-math/blob/main/eth/Challenge.lean"
+      }
+    },
+    {
+      "who": "Noam Mazor and Rafael Pass",
+      "model": "ChatGPT (assistance)",
+      "by": "human+AI",
+      "date": "2026-11-30",
+      "scope": "full",
+      "what": "Report giving an alternative elementary refutation; seen only through citations, and dated by its first citation because the archive was down.",
+      "links": {
+        "announcement": null,
+        "paper": "https://eccc.weizmann.ac.il/report/2026/347/",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Exponential_time_hypothesis",
+    "https://vasekrozhon.substack.com/p/ryan-odonnell-on-the-exponential",
+    "https://www.cs.cmu.edu/~odonnell/some_eth_false_exposition.pdf",
+    "https://arxiv.org/abs/2611.02650",
+    "https://arxiv.org/abs/2610.41622",
+    "https://arxiv.org/abs/2611.00517",
+    "https://arxiv.org/abs/2611.41330",
+    "https://www.quantamagazine.org/updates/transformation/openai-releases-three-landmark-results-in-math-physics-and-computer-science/",
+    "https://github.com/openai/math/blob/main/lean/docs/378.md"
+  ],
+  "checked": "2026-12-22"
+}

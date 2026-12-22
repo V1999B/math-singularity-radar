@@ -1,0 +1,49 @@
+{
+  "id": "hilbert-s-sixteenth-problem",
+  "name": "Hilbert's sixteenth problem",
+  "field": "DS",
+  "posed": 1900,
+  "posed_by": "David Hilbert",
+  "plain": "A flow in the plane given by polynomial formulas can have isolated closed loops that nearby paths spiral toward or away from. How many such loops can a degree-n flow have, and how are they arranged? Even a maximum was unknown for degree two.",
+  "why": "Limit cycles model self-sustaining oscillations such as heartbeats, predator–prey cycles and electrical circuits; bounding them is a central question of dynamical systems. A bound alone gives no practical tool.",
+  "impact": "theory",
+  "status": "partial",
+  "outcome": null,
+  "result": "OpenAI claims that for each degree the number of limit cycles is bounded by a finite constant. Alex Gerko claims that the maximum for degree two is four. Explicit bounds for higher degrees, the arrangements, and the first part (ovals of real curves) remain open.",
+  "caveat": "Neither result is refereed. OpenAI’s Lean file covers only a special case. Gerko reports a Lean proof and states that no part of the text was checked by a person. Aleksandr Gulkanov studied the finiteness proof and considers it correct.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "partial",
+      "what": "For every degree n the number of limit cycles of a planar polynomial vector field is bounded by a constant depending only on n.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/CONTENTS.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/143.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/QuinticLienard.lean"
+      }
+    },
+    {
+      "who": "Alex Gerko",
+      "model": "OpenAI Codex, Gemini Neon",
+      "by": "human+AI",
+      "date": "2026-12-14",
+      "scope": "partial",
+      "what": "Quadratic systems have at most four limit cycles, and four occur.",
+      "links": {
+        "announcement": null,
+        "paper": "https://hexagonmath.org/2612.01431",
+        "code": "https://github.com/agerko1729/hilbert-16-quadratic",
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://arxiv.org/abs/2612.11525",
+    "https://en.wikipedia.org/wiki/Hilbert's_sixteenth_problem"
+  ],
+  "checked": "2026-12-22"
+}

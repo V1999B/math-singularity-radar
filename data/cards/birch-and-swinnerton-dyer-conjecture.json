@@ -1,0 +1,39 @@
+{
+  "id": "birch-and-swinnerton-dyer-conjecture",
+  "name": "Birch and Swinnerton-Dyer conjecture",
+  "field": "NT",
+  "posed": 1965,
+  "posed_by": "Bryan Birch and Peter Swinnerton-Dyer",
+  "plain": "Elliptic curves are equations whose fraction solutions can be combined to make new ones. The conjecture says that a function built by counting solutions in simple remainder arithmetic reveals how many independent fraction solutions the equation has.",
+  "why": "It would tell us when such equations have infinitely many solutions, a question with no known general method. Elliptic curves are also used in encryption, but this conjecture has no known direct effect on its security.",
+  "impact": "theory",
+  "status": "lean",
+  "outcome": "proved",
+  "result": "Claimed: for every elliptic curve over the rationals, the rank equals the order of vanishing at s = 1. That is the conjecture as worded in Clay’s official description. Not claimed: the refined formula for the leading coefficient, which many mathematicians count as part of the full conjecture and Clay’s text puts in a remark.",
+  "caveat": "Posted three days before this check: about 900 pages, not refereed, no named expert vouching for the argument. The outside checks confirm the Lean proof of the rank statement, not the written paper. Clay still lists it as unsolved.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-12-19",
+      "scope": "full",
+      "what": "Rank equality for every elliptic curve over the rationals, with a Lean proof; the leading coefficient is left undetermined in general.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/history.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf",
+        "code": "https://github.com/openai/math",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/BSD.lean"
+      }
+    }
+  ],
+  "sources": [
+    "https://www.claymath.org/wp-content/uploads/2022/05/birchswin.pdf",
+    "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/",
+    "https://math.mit.edu/~drew/openai-bsd/",
+    "https://github.com/openai/math/blob/main/lean/docs/386.md",
+    "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
+    "https://xenospectrum.com/en/openai-bsd-rank-conjecture-lean-proof/"
+  ],
+  "checked": "2026-12-22"
+}

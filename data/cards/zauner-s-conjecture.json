@@ -1,0 +1,38 @@
+{
+  "id": "zauner-s-conjecture",
+  "name": "Zauner's conjecture",
+  "field": "MP",
+  "posed": 1999,
+  "posed_by": "Gerhard Zauner",
+  "plain": "In a d-dimensional complex space, can you always place d² directions so that every pair makes exactly the same angle? Such a maximally even set (a SIC) had been found numerically or exactly only in finitely many dimensions.",
+  "why": "A SIC is the most symmetric quantum measurement: one fixed measurement fully determines an unknown quantum state. It is studied in quantum information and signal design; existence alone does not make it practical to build.",
+  "impact": "indirect",
+  "status": "lean",
+  "outcome": "proved",
+  "result": "SICs exist in every dimension, built as an orbit of the Weyl–Heisenberg group, following Appleby–Flammia–Kopp's Stark-unit construction completed by Radchenko and Wheeler. Māris Ozols's Lean proof checks existence in every dimension; the group-orbit form and Zauner's extra symmetry are not in its formal statement.",
+  "caveat": "The key number-theory papers are recent preprints, one written with heavy LLM help (authors say they checked it). Lean covers existence, not the full symmetry claims of Zauner's original conjecture.",
+  "claims": [
+    {
+      "who": "Danylo Radchenko and Campbell Wheeler",
+      "model": "an LLM (unnamed) for the reciprocity paper",
+      "by": "human+AI",
+      "date": "2026-10-10",
+      "scope": "full",
+      "what": "Proved the twisted convolution identity and algebraicity of Stark units (September), then their unit and reciprocity properties (October), completing the conditional SIC construction; Ozols formalized the result in Lean.",
+      "links": {
+        "announcement": null,
+        "paper": "https://www.danrad.net/papers/stark-reciprocity.pdf",
+        "code": "https://github.com/marozols/SIC-existence",
+        "lean": "https://github.com/marozols/SIC-existence/blob/main/MainResults.lean"
+      }
+    }
+  ],
+  "sources": [
+    "https://arxiv.org/abs/2609.21892",
+    "https://hexagonmath.org/2610.00186v1",
+    "https://arxiv.org/abs/2609.39192",
+    "https://arxiv.org/abs/2501.03970",
+    "https://en.wikipedia.org/wiki/SIC-POVM"
+  ],
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "falconer-distance-conjecture",
+  "name": "Falconer distance conjecture",
+  "field": "AN",
+  "posed": 1985,
+  "posed_by": "Kenneth Falconer",
+  "plain": "Take a fractal-like set of points in the plane or in higher dimensions. If the set is 'thick' enough (its fractal dimension exceeds half the space's dimension), do the distances between its points fill out a set of positive length on the number line?",
+  "why": "It is a continuous version of Erdős's distinct-distances problem and a test case for Fourier-analytic and incidence-geometry methods. No known practical use.",
+  "impact": "theory",
+  "status": "expert",
+  "outcome": "proved",
+  "result": "Proved in every dimension d ≥ 2, exactly as usually stated, with a Lean proof. Will Burstein, Alex Iosevich and Alexia Yavicoli published a complete proof that modifies OpenAI's argument and gives a slightly stronger conclusion. A second group, including Bochen Liu, published another version. Endpoint and pinned-distance versions are not covered.",
+  "caveat": "The independent versions are unrefereed preprints and follow OpenAI's main ideas. The second group says it could not verify OpenAI's own text line by line. We found no outside run of the Lean check.",
+  "claims": [
+    {
+      "who": "OpenAI",
+      "model": "unnamed internal model",
+      "by": "AI",
+      "date": "2026-10-06",
+      "scope": "full",
+      "what": "Distance sets of compact sets in R^d with Hausdorff dimension above d/2 have positive Lebesgue measure, for all d ≥ 2, with a Lean proof.",
+      "links": {
+        "announcement": "https://github.com/openai/math/blob/main/history.md",
+        "paper": "https://github.com/openai/math/blob/main/preprints/The-Falconer-distance-conjecture-in-all-dimensions-September-23-2026/paper.pdf",
+        "code": "https://github.com/openai/math/blob/main/lean/docs/073.md",
+        "lean": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/FalconerAllDimensions.lean"
+      }
+    },
+    {
+      "who": "Will Burstein, Alex Iosevich and Alexia Yavicoli",
+      "model": null,
+      "by": "human",
+      "date": "2026-11-11",
+      "scope": "full",
+      "what": "Complete proof in all dimensions following and modifying OpenAI's argument; the distance set also has positive Fourier dimension.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2611.14867",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://arxiv.org/abs/2610.22222",
+    "https://arxiv.org/abs/2610.05500",
+    "https://mathworld.wolfram.com/FalconerDistanceConjecture.html",
+    "https://github.com/openai/math/blob/main/lean/OAI/MeasureTheory/Falconer/Campaign123PlanarFurstenbergProof.lean",
+    "https://en.wikipedia.org/wiki/Falconer's_conjecture",
+    "https://arxiv.org/abs/2611.13789"
+  ],
+  "checked": "2026-12-22"
+}

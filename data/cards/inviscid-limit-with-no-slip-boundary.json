@@ -1,0 +1,19 @@
+{
+  "id": "inviscid-limit-with-no-slip-boundary",
+  "name": "Inviscid limit with no-slip boundary",
+  "field": "PDE",
+  "posed": 1984,
+  "posed_by": "Tosio Kato, in a mathematical form; the boundary-layer question goes back to Ludwig Prandtl",
+  "plain": "Real fluids stick to walls; idealised frictionless ones slide along them. As a fluid's stickiness shrinks to zero, does its motion approach the frictionless motion, or does the thin layer at the wall spoil this?",
+  "why": "Air and water have very low viscosity, and the thin layer near a surface governs drag and flow separation. The answer would say when frictionless models can be trusted near walls.",
+  "impact": "indirect",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": "Kato gave a test in 1984: convergence holds exactly when energy loss in a very thin layer at the wall vanishes. Whether it does is unknown in general.",
+  "claims": [],
+  "sources": [
+    "https://arxiv.org/pdf/1803.05416"
+  ],
+  "checked": "2026-12-22"
+}

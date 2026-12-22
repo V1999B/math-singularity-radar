@@ -1,0 +1,17 @@
+{
+  "id": "minimum-circuit-size-problem",
+  "name": "Minimum circuit size problem",
+  "field": "CS",
+  "posed": 2000,
+  "posed_by": "Named by Valentine Kabanets and Jin-Yi Cai; studied earlier in the Soviet Union",
+  "plain": "Given the full table of answers of a yes-or-no function, find out whether a small electronic circuit could compute it. Is this task as hard as the hardest puzzles whose solutions are easy to check?",
+  "why": "It asks how hard it is to recognise simplicity itself. The answer is closely tied to whether secure cryptography can exist and to how well machines can learn compact rules from data.",
+  "impact": "indirect",
+  "status": "open",
+  "outcome": null,
+  "result": null,
+  "caveat": "Several restricted or modified versions are known to be NP-hard; the original question is not settled.",
+  "claims": [],
+  "sources": [],
+  "checked": "2026-12-22"
+}

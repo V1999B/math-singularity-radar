@@ -1,0 +1,49 @@
+{
+  "id": "kothe-conjecture",
+  "name": "Köthe conjecture",
+  "field": "ALG",
+  "posed": 1930,
+  "posed_by": "Gottfried Köthe",
+  "plain": "In some number-like systems, certain elements vanish when multiplied by themselves enough times. If you add two one-sided families made only of such elements, does the result still contain only such elements?",
+  "why": "It was one of the best-known open questions about rings, the basic systems of addition and multiplication in algebra, and had many equivalent forms. No known practical use.",
+  "impact": "theory",
+  "status": "accepted",
+  "outcome": "disproved",
+  "result": "There is a ring with an ideal of vanishing elements and a two-by-two matrix over that ideal that never vanishes when multiplied by itself. This refutes a form known since 1972 to be equivalent to Köthe's, so the conjecture itself is false.",
+  "caveat": "Lean checks the matrix form only; the link to Köthe's original wording is a short standard argument outside Lean. The papers are recent preprints, though ring theorists have re-derived and simplified the example.",
+  "claims": [
+    {
+      "who": "Tom Adamczewski (Epoch AI)",
+      "model": "GPT-6 Astra (pre-release)",
+      "by": "AI",
+      "date": "2026-09-03",
+      "scope": "full",
+      "what": "Counterexample found autonomously, written directly in Lean, during a test on open problems.",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2609.07996",
+        "code": "https://github.com/tadamcz/koethe",
+        "lean": "https://github.com/tadamcz/koethe/blob/main/Challenge.lean#L56"
+      }
+    },
+    {
+      "who": "Be'eri Greenfeld, B. King and Leandro Vendramin",
+      "model": "GPT-6 Astra (some assistance)",
+      "by": "human+AI",
+      "date": "2026-09-14",
+      "scope": "full",
+      "what": "Second, short counterexample using a different method (point modules).",
+      "links": {
+        "announcement": null,
+        "paper": "https://arxiv.org/abs/2609.15080",
+        "code": null,
+        "lean": null
+      }
+    }
+  ],
+  "sources": [
+    "https://arxiv.org/abs/2612.04921",
+    "https://en.wikipedia.org/wiki/K%C3%B6the_conjecture"
+  ],
+  "checked": "2026-12-22"
+}
