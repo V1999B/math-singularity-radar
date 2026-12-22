@@ -40,11 +40,6 @@ entry in `data/openai_families.json`.
 Whether a problem has the status `lean` depends on OpenAI's scope notes in `lean/docs/`, which state what each formal proof
 covers. The index `lean/formalization.yaml` is incomplete and is not used.
 
-## Writing style
-
-Plain, professional English. Headings describe their content. State what was proved, under which assumptions, and how it
-was verified. Avoid dramatic wording and evaluative adjectives.
-
 ## Sources
 
 The list of named problems, the ranking of the top 100 (by mentions in papers indexed in zbMATH Open) and the solution
@@ -64,6 +59,6 @@ original sources; these entries have `"from": "vibemathed"` in `data/notable.jso
 - `data/source/binder_*.json` contains the problem list, ranking and solution years published by Damon Binder in
   [Quantifying the mathocalypse](https://defensesindepth.bio/quantifying-the-mathocalypse/) and the
   [tracker](https://defensesindepth.bio/mathocalypse-tracker/). Descriptions and notes from these pages are not copied.
+- Entries marked `"from": "vibemathed"` were located through [VibeMathed](https://vibemathed.com), CC BY 4.0. Their descriptions were written for this project.
 
 If you are the author of any of this data and would like something changed or removed, please open an issue.
-- Entries marked `"from": "vibemathed"` were located through [VibeMathed](https://vibemathed.com), CC BY 4.0. Their descriptions were written for this project.
